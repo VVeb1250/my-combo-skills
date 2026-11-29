@@ -9,6 +9,7 @@ import json
 import os
 import re
 import subprocess
+import sys
 import tempfile
 import time
 from pathlib import Path
@@ -30,6 +31,12 @@ ADAPTER_TARGET = "agents/combo-worker.toml"  # legacy ownership/migration
 SUBCOMBO_ROLES = ("research", "implement", "verify")
 ADAPTER_TARGETS = {ADAPTER_TARGET, *(f"agents/subcombo-{r}.toml" for r in SUBCOMBO_ROLES)}
 OWNERSHIP_INDEX = "skills/combo/.combo-owned.json"
+REWORK_PACKAGES = frozenset({"combo", "combo-assurance", "combo-author", "combo-diagnose", "combo-engineering", "combo-learning", "combo-maintain", "combo-production", "combo-research", "combo-retro", "combo-wiki"})
+LEGACY_PACKAGES = frozenset({"combo", "combo-author", "combo-business", "combo-content", "combo-debug", "combo-deliver", "combo-investigate", "combo-learning", "combo-maintain", "combo-media", "combo-plan", "combo-productivity", "combo-research", "combo-review", "combo-verify"})
+
+
+def is_rework(manifest: dict) -> bool:
+    return manifest.get("profile") in {"codex-combo-rework", "claude-combo-rework"}
 
 # BEGIN/END are kept as compatibility aliases for callers of the v0 helper.
 BEGIN = "# BEGIN COMBO SKILL OVERRIDES"
@@ -140,6 +147,13 @@ def _manifest_package_roots(manifest: dict) -> dict[str, str]:
         roots[name] = source
     if "combo" not in roots:
         raise ValueError("source_roots must include the combo package")
+    if is_rework(manifest) and set(roots) != REWORK_PACKAGES:
+        raise ValueError("Rework manifest must declare the exact candidate package set")
+    if manifest.get("profile") == "codex-combo-rework" and (
+        manifest.get("disable_local") != []
+        or manifest.get("config", {}).get("disable_plugins") != []
+    ):
+        raise ValueError("Rework must preserve unrelated skills and plugins")
     return roots
 
 
@@ -158,6 +172,8 @@ def _manifest_owned_relative(path: str, manifest: dict) -> bool:
     if path == _manifest_ownership_index(manifest):
         return False
     if path in ADAPTER_TARGETS:
+        return True
+    if is_rework(manifest) and any(path.startswith(f"skills/{name}/") for name in LEGACY_PACKAGES):
         return True
     return any(path.startswith(prefix) for prefix in _manifest_owned_prefixes(manifest))
 
@@ -294,13 +310,25 @@ def render_config(raw: bytes, manifest: dict, home: Path) -> bytes:
 
     stripped = tomllib.loads(text)
     unmanaged = stripped.get("skills", {}).get("config", [])
+    retained = []
+    if is_rework(manifest):
+        # The old managed block owns disabled overrides. Retiring the block
+        # must not silently re-enable skills that the user previously disabled.
+        remaining = list(unmanaged)
+        for row in before.get("skills", {}).get("config", []):
+            if row in remaining:
+                remaining.remove(row)
+            else:
+                if not isinstance(row, dict) or set(row) != {"path", "enabled"} or row["enabled"] is not False or not isinstance(row["path"], str):
+                    raise ValueError("Cannot safely preserve managed skill override")
+                retained.append(row["path"])
     unmanaged_paths = {
         str(Path(row["path"])).lower()
         for row in unmanaged
         if isinstance(row, dict) and row.get("path")
     }
     disabled = sorted(
-        {str(path) for path in _manifest_disable_paths(manifest, home)},
+        {str(path) for path in _manifest_disable_paths(manifest, home)} | set(retained),
         key=str.lower,
     )
     if any(path.lower() in unmanaged_paths for path in disabled):
@@ -357,11 +385,13 @@ def render_config(raw: bytes, manifest: dict, home: Path) -> bytes:
 
 
 def _combo_global_block(manifest: dict | None = None) -> str:
+    manifest = manifest or _load_manifest()
+    if is_rework(manifest):
+        return (ROOT / "rework/POLICY.md").read_text(encoding="utf-8").strip()
     policy_path = ROOT / "POLICY.md"
     policy = (
         policy_path.read_text(encoding="utf-8").strip() if policy_path.exists() else ""
     )
-    manifest = manifest or _load_manifest()
     architecture = manifest.get("architecture", {})
     pointer = manifest.get("global_pointer")
     if pointer is None and isinstance(architecture, dict):
@@ -571,6 +601,8 @@ def _manifest_worker_roles(manifest: dict) -> list[dict]:
 
 def build_plan(home: Path, manifest: dict | None = None) -> list[dict]:
     manifest = manifest or _load_manifest()
+    if is_rework(manifest) and manifest.get("profile") != "codex-combo-rework":
+        raise ValueError("Rework manifest is for a different host")
     package_roots = _manifest_package_roots(manifest)
     home = Path(home).resolve()
     root = _codex_root(home)
@@ -579,7 +611,7 @@ def build_plan(home: Path, manifest: dict | None = None) -> list[dict]:
     for source_rel in package_roots.values():
         source = source_rel
         target_root = source_rel
-        source_root = ROOT / source
+        source_root = ROOT / ("rework" if is_rework(manifest) else ".") / source
         if not source_root.is_dir() or source_root.is_symlink():
             raise ValueError(f"Missing package source directory: {source_root}")
         for source_file in sorted(source_root.rglob("*")):
@@ -595,6 +627,18 @@ def build_plan(home: Path, manifest: dict | None = None) -> list[dict]:
             if target in target_bytes:
                 raise ValueError(f"Duplicate package target: {target}")
             target_bytes[target] = source_file.read_bytes()
+
+    if is_rework(manifest):
+        # Keep the project-local routing entrypoint used by existing projects.
+        for name in ("project_kb.py", "project_kb_v3.py"):
+            source = ROOT / "skills/combo/tools" / name
+            if not source.is_file() or source.is_symlink():
+                raise ValueError(f"Missing or unsafe compatibility source: {source}")
+            target = root / "skills/combo/tools" / name
+            _assert_target(target, home)
+            if target in target_bytes:
+                raise ValueError(f"Duplicate package target: {target}")
+            target_bytes[target] = source.read_bytes()
 
     for entry in _manifest_adapters(manifest):
         source = ROOT / entry["source"]
@@ -630,16 +674,12 @@ def build_plan(home: Path, manifest: dict | None = None) -> list[dict]:
         if data is not None
     }
     for relative, expected_hash in previous.items():
+        current = existing(root / relative)
+        if digest(current) != expected_hash:
+            raise ValueError(f"Owned package file drifted; refusing update/removal: {root / relative}")
         if relative in desired:
             continue
         stale = root / relative
-        current = existing(stale)
-        if current is None:
-            continue
-        if digest(current) != expected_hash:
-            raise ValueError(
-                f"Owned package file drifted; refusing stale removal: {stale}"
-            )
         _assert_target(stale, home)
         target_bytes[stale] = None
 
@@ -656,6 +696,8 @@ def build_plan(home: Path, manifest: dict | None = None) -> list[dict]:
         _assert_target(path, home)
         before = existing(path)
         relative = path.relative_to(root).as_posix()
+        if is_rework(manifest) and relative.startswith("skills/") and relative != OWNERSHIP_INDEX and before is not None and before != after and relative not in previous:
+            raise ValueError(f"Unowned file collides with Combo package: {path}")
         if relative in ADAPTER_TARGETS and before is not None and before != after:
             if relative not in previous:
                 raise ValueError(f"Unowned agent adapter collision: {path}")
@@ -873,6 +915,7 @@ def main() -> None:
     parser.add_argument("action", choices=["plan", "apply", "verify", "rollback"])
     parser.add_argument("--home", type=Path, default=REAL_HOME)
     parser.add_argument("--receipt", type=Path)
+    parser.add_argument("--manifest", type=Path)
     args = parser.parse_args()
     if args.action == "rollback":
         if not args.receipt:
@@ -883,7 +926,10 @@ def main() -> None:
 
     subprocess.run(["node", str(ROOT / "scripts/validate-curated.cjs")], check=True)
     home = args.home.resolve()
-    changes = build_plan(home)
+    manifest = json.loads(args.manifest.read_text(encoding="utf-8")) if args.manifest else None
+    if manifest and is_rework(manifest):
+        subprocess.run([sys.executable, "-B", "-m", "unittest", "discover", "-s", str(ROOT / "rework/tests"), "-q"], check=True)
+    changes = build_plan(home, manifest)
     if args.action == "plan":
         out = ROOT / "audit" / "v2" / "install-plan.json"
         out.parent.mkdir(parents=True, exist_ok=True)

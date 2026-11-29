@@ -1,6 +1,19 @@
 # Integration and migration
 
-Candidate files are staged in `rework/` to avoid changing active skills, install manifests or the original GitHub repository without a full checkout. This is a source implementation, not an installed or behavior-validated release. It is intentionally additive as a patch against the original repo. Draft PR 16 contains the staged candidate; no live installation or user machine mutation occurred. The v2 snapshot is `8de6a2e579ed2ec383a9d02316c05574d5289c27`.
+Candidate files remain in `rework/`; the default manifests still install the legacy pack. Use the explicit candidate manifests below for both initial installation and later updates. Behavioral pilot evidence is scoped to the evaluated tasks; it does not establish universal improvement. The v2 snapshot is `8de6a2e579ed2ec383a9d02316c05574d5289c27`.
+
+## Isolated installer integration
+
+The existing installers accept the candidate manifests without changing default installation. They use the candidate skill sources and common policy, preserve unrelated plugin settings, recognize legacy owned paths for retirement, and retain transactional receipts. Test migration, drift rejection and rollback with `python -B -m unittest discover -s tests -p test_rework_integration.py -v`. Use a disposable home for CLI plans:
+
+```text
+python scripts/setup.py plan --home <disposable-home> --manifest rework/install-manifest.json
+python scripts/setup-claude.py plan --home <disposable-home> --manifest rework/claude-install-manifest.json
+```
+
+The Codex home needs `.codex/config.toml`. The installer keeps backups and rejects owned-file drift; it does not establish native discovery or behavioral quality. Live host migration and behavioral acceptance remain gated by the checks below.
+
+Candidate installation retains existing managed disabled-skill settings and installs the project knowledge helper for existing callers. The helper delegates schema 3 reads to the frozen implementation from commit `672b8cb`; an explicit `index` command migrates to schema 4. Installation and read commands do not rewrite project knowledge. The helper is a compatibility bridge while projects still depend on it.
 
 ## Existing owners to preserve
 

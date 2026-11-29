@@ -10,6 +10,21 @@ setup=importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(setup)
 
 class SetupTests(unittest.TestCase):
+    def test_owned_current_file_drift_blocks_update(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            root = Path(tmp)
+            home, codex = self._fake_codex_home(root)
+            setup.apply(setup.build_plan(home), root / 'backup', codex)
+            installed = codex / 'skills/combo/SKILL.md'
+            installed.write_bytes(b'user edit that must be preserved')
+            with self.assertRaisesRegex(ValueError, 'drifted'):
+                setup.build_plan(home)
+            self.assertEqual(installed.read_bytes(), b'user edit that must be preserved')
+            installed.unlink()
+            with self.assertRaisesRegex(ValueError, 'drifted'):
+                setup.build_plan(home)
+            self.assertFalse(installed.exists())
+
     def test_manifest_package_roots_accept_declared_combo_siblings(self):
         manifest = {
             'source_roots': [

@@ -1,0 +1,78 @@
+{
+  "version": 1,
+  "profile": "claude-combo-rework",
+  "source_roots": [
+    {
+      "source": "skills/combo",
+      "target": "skills/combo"
+    },
+    {
+      "source": "skills/combo-assurance",
+      "target": "skills/combo-assurance"
+    },
+    {
+      "source": "skills/combo-author",
+      "target": "skills/combo-author"
+    },
+    {
+      "source": "skills/combo-diagnose",
+      "target": "skills/combo-diagnose"
+    },
+    {
+      "source": "skills/combo-engineering",
+      "target": "skills/combo-engineering"
+    },
+    {
+      "source": "skills/combo-learning",
+      "target": "skills/combo-learning"
+    },
+    {
+      "source": "skills/combo-maintain",
+      "target": "skills/combo-maintain"
+    },
+    {
+      "source": "skills/combo-production",
+      "target": "skills/combo-production"
+    },
+    {
+      "source": "skills/combo-research",
+      "target": "skills/combo-research"
+    },
+    {
+      "source": "skills/combo-retro",
+      "target": "skills/combo-retro"
+    },
+    {
+      "source": "skills/combo-wiki",
+      "target": "skills/combo-wiki"
+    }
+  ],
+  "override_root": "adapters/claude/overrides",
+  "policy_source": "adapters/claude/POLICY.md",
+  "ownership_index": "skills/combo/.combo-owned.json",
+  "settings_file": "settings.json",
+  "claude_file": "CLAUDE.md",
+  "claude_markers": {
+    "begin": "<!-- BEGIN COMBO -->",
+    "end": "<!-- END COMBO -->"
+  },
+  "legacy_owned_section": "## Skill discipline\nScan available skills before any non-trivial task; read every plausibly relevant\nSKILL.md before writing code or creating files. Multiple skills may apply.\nReading is cheap, skipping is not. Never use recalled knowledge over a skill's contents.",
+  "settings": {
+    "disable_plugins": [],
+    "skill_overrides": {}
+  },
+  "agent_files": [
+    {
+      "source": "adapters/claude/agents/subcombo-research.md",
+      "target": "agents/subcombo-research.md"
+    },
+    {
+      "source": "adapters/claude/agents/subcombo-implement.md",
+      "target": "agents/subcombo-implement.md"
+    },
+    {
+      "source": "adapters/claude/agents/subcombo-verify.md",
+      "target": "agents/subcombo-verify.md"
+    }
+  ]
+}

@@ -13,6 +13,7 @@ import subprocess
 import sys
 import tempfile
 import time
+import uuid
 from concurrent.futures import ThreadPoolExecutor
 from pathlib import Path
 from typing import Any
@@ -33,6 +34,25 @@ if SMOKE_SPEC is None or SMOKE_SPEC.loader is None:
     raise RuntimeError("cannot import smoke helpers")
 SMOKE = importlib.util.module_from_spec(SMOKE_SPEC)
 SMOKE_SPEC.loader.exec_module(SMOKE)
+
+
+def make_eval_directory(prefix: str, parent: Path) -> Path:
+    """Create a synthetic fixture directory accessible to the Windows sandbox.
+
+    Python 3.14's Windows mkdtemp uses an owner-only DACL. A restricted token
+    cannot traverse that directory even after Codex grants the workspace SID.
+    Inherit the caller's evaluation-root ACL instead; do not use for secrets.
+    """
+    if os.name != "nt":
+        return Path(tempfile.mkdtemp(prefix=prefix, dir=parent))
+    for _ in range(10):
+        path = parent / (prefix + uuid.uuid4().hex)
+        try:
+            path.mkdir()
+            return path
+        except FileExistsError:
+            continue
+    raise FileExistsError(f"Cannot allocate evaluation directory under {parent}")
 
 
 def load_suite() -> dict[str, Any]:
@@ -200,6 +220,14 @@ def command(
     rows: list[dict[str, Any]],
     mcp: list[str],
 ) -> list[str]:
+    sandbox = suite.get("sandbox", "danger-full-access")
+    permission_profile = suite.get("permission_profile")
+    config_profile = suite.get("config_profile")
+    for profile in (permission_profile, config_profile):
+        if profile and not re.fullmatch(r"[a-zA-Z0-9_-]+", profile):
+            raise ValueError("Invalid evaluation profile name")
+    if sandbox not in {"read-only", "workspace-write", "danger-full-access"}:
+        raise ValueError(f"Unsupported evaluation sandbox: {sandbox}")
     cmd = [
         str(cli),
         "exec",
@@ -226,11 +254,19 @@ def command(
         skills_override(rows),
         "-c",
         trust_override(cwd),
-        "-s",
-        "danger-full-access",
         "-C",
         str(cwd),
     ]
+    if permission_profile:
+        cmd += ["-c", f'default_permissions="{permission_profile}"']
+    else:
+        cmd += ["-s", sandbox]
+    if config_profile:
+        cmd += ["-p", config_profile]
+    if suite.get("windows_sandbox"):
+        if suite["windows_sandbox"] not in {"unelevated", "elevated"}:
+            raise ValueError("Unsupported Windows sandbox mode")
+        cmd += ["-c", f'windows.sandbox="{suite["windows_sandbox"]}"']
     for name in mcp:
         cmd += ["-c", f"mcp_servers.{name}.enabled=false"]
     return cmd
@@ -317,7 +353,7 @@ def run_arm(
 ) -> dict[str, Any]:
     cid = case["id"]
     started = time.monotonic()
-    cwd = Path(tempfile.mkdtemp(prefix=f"combo-ab-{cid}-{variant}-", dir=work_root))
+    cwd = make_eval_directory(f"combo-ab-{cid}-{variant}-", work_root)
     copy_fixture(variant_root, case["fixture"], cwd)
     before = snapshot(cwd)
     instruction_hashes = {
@@ -475,7 +511,7 @@ def run_arm(
         "first_arm": first,
         "fixture": case["fixture"],
         "requested_sandbox": case["sandbox"],
-        "effective_sandbox": "danger-full-access",
+        "effective_sandbox": (f'permission-profile:{suite["permission_profile"]}' if suite.get("permission_profile") else suite.get("sandbox", "danger-full-access")),
         "model": suite["model"],
         "reasoning_effort": suite["reasoning_effort"],
         "command": cmd,
@@ -604,6 +640,10 @@ def args() -> argparse.Namespace:
     p.add_argument("--cli")
     p.add_argument("--timeout", type=int, default=240)
     p.add_argument("--max-parallel", type=int, default=2)
+    p.add_argument("--sandbox", choices=("read-only", "workspace-write", "danger-full-access"), default="danger-full-access")
+    p.add_argument("--windows-sandbox", choices=("unelevated", "elevated"))
+    p.add_argument("--permission-profile")
+    p.add_argument("--config-profile")
     p.add_argument("--cleanup-workdirs", action="store_true")
     return p.parse_args()
 
@@ -611,6 +651,10 @@ def args() -> argparse.Namespace:
 def main() -> int:
     a = args()
     suite = load_suite()
+    suite["sandbox"] = a.sandbox
+    suite["windows_sandbox"] = a.windows_sandbox
+    suite["permission_profile"] = a.permission_profile
+    suite["config_profile"] = a.config_profile
     all_cases = {x["id"]: x for x in suite["cases"]}
     if a.case_ids:
         unknown = set(a.case_ids) - set(all_cases)
@@ -715,7 +759,7 @@ def main() -> int:
                 "error": repr(e),
                 "path": str(dpath),
             }
-    root = Path(tempfile.mkdtemp(prefix="combo-ab-run-", dir=work))
+    root = make_eval_directory("combo-ab-run-", work)
     results = []
 
     def execute(case, variant, index, first):
@@ -765,8 +809,9 @@ def main() -> int:
         "reasoning_effort": suite["reasoning_effort"],
         "timeout_seconds": a.timeout,
         "max_parallel": a.max_parallel,
-        "effective_sandbox": "danger-full-access",
-        "environment_note": "Identical bundled PowerShell runtime and isolated full-access fixture execution for both arms.",
+        "effective_sandbox": (f'permission-profile:{suite["permission_profile"]}' if suite.get("permission_profile") else suite["sandbox"]),
+        "windows_sandbox": suite["windows_sandbox"],
+        "environment_note": "Identical process configuration and synthetic fixtures for both arms.",
         "global_combo_path": str(global_combo),
         "variants": str(stage_root),
         "discovery": discoveries,

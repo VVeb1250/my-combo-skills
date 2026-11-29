@@ -9,7 +9,7 @@ From the candidate checkout (PowerShell, keep directories outside checkout):
 ```powershell
 git worktree add --detach ../combo-baseline 2ec0e2033bdcc783ab021efa508eaf98d0c28786
 python evals/outcome-first/run.py --baseline ../combo-baseline --output ../combo-stage --work-root ../combo-work --stage-only
-python evals/outcome-first/run.py --baseline ../combo-baseline --output ../combo-pilot --work-root ../combo-work --repeat 1 --allow-shared-host-policy
+python evals/outcome-first/run.py --baseline ../combo-baseline --output ../combo-pilot --work-root ../combo-work --repeat 1 --allow-shared-host-policy --sandbox workspace-write --windows-sandbox unelevated
 ```
 
 Pilot = 2 cases × 3 arms = 6 fresh sessions. Use `--case river` for three
@@ -25,10 +25,42 @@ impose different workflows, and the same auth/model settings. The runner
 disables discovered global combo* skill paths, hooks, MCP, memories and
 multi-agent via existing process overrides. It cannot guarantee that other
 global instructions or project ancestry are absent; inspect actual traces and
-discovery. Known Combo instructions in the selected home or inherited workspace AGENTS files cause the runner to stop before live execution. A contaminated A is not a valid no-Combo result. B/C load their local source and policy; a substantive run without observed workflow-read evidence is classified inconclusive, not a model failure. The inherited harness uses danger-full-access: trusted
-synthetic fixtures only, not filesystem isolation. Do not point at the real RTS
+discovery. Known Combo instructions in the selected home or inherited workspace AGENTS files cause the runner to stop before live execution. A contaminated A is not a valid no-Combo result. B/C load their local source and policy; a substantive run without observed workflow-read evidence is classified inconclusive, not a model failure. Use a workspace sandbox and verify it can access the evaluation root before running. The legacy default is `danger-full-access` and does not isolate the fixture. Use trusted
+synthetic fixtures only. Do not point at the real RTS
 repo or give it secrets. Work directories are retained for audit, not deleted.
 A/B/C results are bounded Codex evidence, not evidence for Claude or all models.
+
+On Windows, use an evaluation root whose parent directories are traversable by
+the restricted token. The runner inherits that root's ACL for synthetic
+fixtures; an owner-only parent, such as one created by `tempfile.mkdtemp`, can
+still prevent sandbox access. Verify both workspace access and denial of writes
+outside it before an agent run.
+
+For a synthetic fixture that must test authorized local Git checkpoints, a
+dedicated evaluation home can define a named profile extending `:workspace`
+with `".git" = "write"` under `permissions.<name>.filesystem.":workspace_roots"`.
+Select it with `--config-profile` and `--permission-profile`; do not apply it to
+the real user profile or production repositories. Test both a fixture-local Git
+write and denial of writes outside the fixture before running sessions.
+
+For example, put the following in `fixture-eval.config.toml` inside the
+dedicated evaluation `CODEX_HOME`, then select `--config-profile fixture-eval`
+and `--permission-profile fixture`:
+
+```toml
+[windows]
+sandbox = "unelevated"
+
+[permissions.fixture]
+extends = ":workspace"
+
+[permissions.fixture.filesystem.":workspace_roots"]
+".git" = "write"
+```
+
+The workspace root must be the individual disposable fixture, not the source
+checkout or its parent. This deliberately permits Git changes in that fixture;
+it does not grant authority to change or publish other repositories.
 
 ## Non-model self-test
 

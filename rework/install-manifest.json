@@ -1,0 +1,123 @@
+{
+  "version": 2,
+  "profile": "codex-combo-rework",
+  "source_roots": [
+    {
+      "source": "skills/combo",
+      "target": "skills/combo"
+    },
+    {
+      "source": "skills/combo-assurance",
+      "target": "skills/combo-assurance"
+    },
+    {
+      "source": "skills/combo-author",
+      "target": "skills/combo-author"
+    },
+    {
+      "source": "skills/combo-diagnose",
+      "target": "skills/combo-diagnose"
+    },
+    {
+      "source": "skills/combo-engineering",
+      "target": "skills/combo-engineering"
+    },
+    {
+      "source": "skills/combo-learning",
+      "target": "skills/combo-learning"
+    },
+    {
+      "source": "skills/combo-maintain",
+      "target": "skills/combo-maintain"
+    },
+    {
+      "source": "skills/combo-production",
+      "target": "skills/combo-production"
+    },
+    {
+      "source": "skills/combo-research",
+      "target": "skills/combo-research"
+    },
+    {
+      "source": "skills/combo-retro",
+      "target": "skills/combo-retro"
+    },
+    {
+      "source": "skills/combo-wiki",
+      "target": "skills/combo-wiki"
+    }
+  ],
+  "adapter_files": [
+    {
+      "source": "adapters/codex/subcombo-research.toml",
+      "target": "agents/subcombo-research.toml"
+    },
+    {
+      "source": "adapters/codex/subcombo-implement.toml",
+      "target": "agents/subcombo-implement.toml"
+    },
+    {
+      "source": "adapters/codex/subcombo-verify.toml",
+      "target": "agents/subcombo-verify.toml"
+    }
+  ],
+  "ownership_index": "skills/combo/.combo-owned.json",
+  "config": {
+    "markers": {
+      "begin": "# BEGIN COMBO CONFIG",
+      "end": "# END COMBO CONFIG"
+    },
+    "disable_plugins": [],
+    "worker_roles": [
+      {
+        "name": "subcombo-research",
+        "config_file": "agents/subcombo-research.toml",
+        "description": "Bounded factual discovery and source extraction; return evidence, contradictions and gaps."
+      },
+      {
+        "name": "subcombo-implement",
+        "config_file": "agents/subcombo-implement.toml",
+        "description": "Implement a bounded, assigned change against an agreed contract; return diff and relevant checks."
+      },
+      {
+        "name": "subcombo-verify",
+        "config_file": "agents/subcombo-verify.toml",
+        "description": "Run focused checks and inspect actual outputs; return failures, evidence and unverified limits."
+      }
+    ]
+  },
+  "agents": {
+    "markers": {
+      "begin": "<!-- BEGIN COMBO -->",
+      "end": "<!-- END COMBO -->"
+    }
+  },
+  "disable_local": [],
+  "preserve_roots": [
+    ".codex/hooks.json",
+    ".codex/agents",
+    ".codex/mcp",
+    ".codex/plugins/cache",
+    ".agents/skills/quality-gate",
+    ".agents/skills/test-affected",
+    ".agents/skills/api-check",
+    ".agents/skills/secure-scan",
+    ".agents/skills/struct-search",
+    ".agents/skills/repo-pack"
+  ],
+  "architecture": {
+    "layout": "composable-methods-candidate",
+    "primary_entries": 6,
+    "shared_router": "combo",
+    "maintenance": "combo-maintain",
+    "authoring": "combo-author",
+    "explicit_only": [
+      "combo",
+      "combo-wiki",
+      "combo-retro",
+      "combo-maintain",
+      "combo-author"
+    ]
+  },
+  "full_library": false
+}

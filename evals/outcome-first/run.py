@@ -1,7 +1,7 @@
 """Three-arm behavioral experiment using the existing Codex A/B runner.
 
-A: no staged Combo; B: pinned main; C: this candidate. Trusted synthetic
-fixtures only: the inherited runner uses danger-full-access, not isolation.
+A: no staged Combo; B: pinned main; C: this candidate. Use trusted synthetic
+fixtures, and select a workspace sandbox where the native host supports it.
 """
 import argparse
 import hashlib
@@ -11,7 +11,6 @@ import os
 import shutil
 import subprocess
 import sys
-import tempfile
 from pathlib import Path
 
 HERE = Path(__file__).resolve().parent
@@ -148,6 +147,10 @@ def main():
     p.add_argument("--model",default="gpt-5.6-luna")
     p.add_argument("--effort",default="max")
     p.add_argument("--timeout",type=int,default=300)
+    p.add_argument("--sandbox", choices=("read-only", "workspace-write", "danger-full-access"), default="danger-full-access")
+    p.add_argument("--windows-sandbox", choices=("unelevated", "elevated"))
+    p.add_argument("--permission-profile")
+    p.add_argument("--config-profile")
     p.add_argument("--stage-only",action="store_true")
     p.add_argument("--cli",help="native Codex executable or npm codex.js wrapper")
     p.add_argument("--codex-home",type=Path,help="prepared evaluation home; does not install or edit settings")
@@ -180,14 +183,14 @@ def main():
         check_known_host_contamination(a.work_root)
     a.output.mkdir(parents=True)
     a.work_root.mkdir(parents=True,exist_ok=True)
-    root=Path(tempfile.mkdtemp(prefix="outcome-first-",dir=a.work_root))
+    ab=load_harness()
+    root=ab.make_eval_directory("outcome-first-", a.work_root)
     selected=[c for c in CASES if not a.case or c["id"] in a.case]
-    suite={"model":a.model,"reasoning_effort":a.effort}
+    suite={"model":a.model,"reasoning_effort":a.effort,"sandbox":a.sandbox,"windows_sandbox":a.windows_sandbox,"permission_profile":a.permission_profile,"config_profile":a.config_profile}
     manifest={"baseline":BASE,"candidate":revision(ROOT),"suite":suite,"timeout":a.timeout,
               "repeat":a.repeat,"work_root":str(root),"stage_only":a.stage_only,
               "cases":selected,"limitations":"synthetic 2D proxy; shared global policy; not filesystem isolation"}
     save_json(a.output/"run.json",manifest)
-    ab=load_harness()
     ab.ACCEPTANCE=HERE/"acceptance"
     original_rows=ab.rows_for
     def rows(variant,global_combo):
