@@ -786,6 +786,23 @@ def main(argv=None):
     look.add_argument("--include-superseded", action="store_true")
     args = parser.parse_args(argv)
     root = args.root.resolve()
+    if args.cmd in ("check", "areas", "route", "hop", "lookup"):
+        # Schema 3 projects remain usable without rewriting their index. Use
+        # the original validator and router; explicit `index` migrates to v4.
+        legacy_index = root / ".combo" / "index.json"
+        try:
+            schema = json.loads(legacy_index.read_text(encoding="utf-8")).get("schema")
+        except (OSError, ValueError, UnicodeError, AttributeError):
+            schema = None
+        if schema == 3:
+            import importlib.util
+
+            spec = importlib.util.spec_from_file_location("combo_project_kb_v3", Path(__file__).with_name("project_kb_v3.py"))
+            if spec is None or spec.loader is None:
+                raise RuntimeError("Cannot load schema 3 compatibility helper")
+            legacy = importlib.util.module_from_spec(spec)
+            spec.loader.exec_module(legacy)
+            return legacy.main(argv)
     try:
         if args.cmd == "init":
             if (root / ".combo").exists() and (root / ".combo" / "index.json").exists():

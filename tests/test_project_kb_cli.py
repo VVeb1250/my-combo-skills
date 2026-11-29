@@ -90,6 +90,28 @@ summary = "Old targeting rules"
         checked = self.cli("check")
         self.assertEqual(checked.returncode, 0, checked.stderr)
 
+    def test_schema_3_check_routes_and_rejects_stale_without_rewriting(self):
+        legacy = TOOL.with_name("project_kb_v3.py")
+        def old(*args):
+            return subprocess.run([sys.executable, str(legacy), "--root", str(self.root), *args],
+                                  capture_output=True, text=True, encoding="utf-8", check=False)
+        self.assertEqual(old("init").returncode, 0)
+        self.fixture()
+        indexed = old("index")
+        self.assertEqual(indexed.returncode, 0, indexed.stderr)
+        index = self.root / ".combo/index.json"
+        before = index.read_bytes()
+        checked = self.cli("check")
+        self.assertEqual(checked.returncode, 0, checked.stderr)
+        self.assertIn("schema 3", checked.stdout)
+        routed = self.cli("route", "--query", "target")
+        self.assertEqual(routed.returncode, 0, routed.stderr)
+        self.assertEqual(index.read_bytes(), before)
+        self.write("specs/target.md", "modified after indexing")
+        stale = self.cli("check")
+        self.assertNotEqual(stale.returncode, 0)
+        self.assertEqual(index.read_bytes(), before)
+
     def test_route_accepts_flag_and_positional_query_identically(self):
         self.build()
         flag = self.cli("route", "--path", "src/ai/commander/a.ts",

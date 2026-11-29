@@ -156,7 +156,8 @@ def _manifest_package_roots(manifest: dict) -> dict[str, str]:
         if name in roots:
             raise ValueError(f"Duplicate Combo package root: {name}")
         roots[name] = source
-    if set(roots) != set(EXPECTED_PACKAGES):
+    expected = _helpers.REWORK_PACKAGES if _helpers.is_rework(manifest) else set(EXPECTED_PACKAGES)
+    if set(roots) != expected:
         raise ValueError(
             f"Claude source_roots must contain exactly the {len(EXPECTED_PACKAGES)} declared Combo packages"
         )
@@ -171,6 +172,10 @@ def _manifest_settings(manifest: dict) -> tuple[tuple[str, ...], dict[str, str]]
     settings = manifest.get("settings", {})
     if not isinstance(settings, dict):
         raise TypeError("settings manifest section must be an object")
+    if _helpers.is_rework(manifest):
+        if settings != {"disable_plugins": [], "skill_overrides": {}}:
+            raise ValueError("Rework must preserve unrelated settings")
+        return (), {}
     plugins = settings.get(
         "disable_plugins", manifest.get("disable_plugins", list(DISABLE_PLUGINS))
     )
@@ -312,6 +317,8 @@ def _read_file(path: Path) -> bytes | None:
 
 
 def _policy_text(manifest: dict) -> str:
+    if _helpers.is_rework(manifest):
+        return (ROOT / "rework/POLICY.md").read_text(encoding="utf-8").strip()
     policy_source = ROOT / _manifest_path(manifest, "policy_source", POLICY_SOURCE)
     _assert_source(policy_source)
     if not policy_source.is_file():
@@ -428,6 +435,8 @@ def render_settings(
             raise ValueError("Claude settings.json is not valid UTF-8 JSON") from exc
         if not isinstance(before, dict):
             raise ValueError("Claude settings.json must contain an object")
+    if _helpers.is_rework(manifest):
+        return raw if raw is not None else b"{}\n"
     after = copy.deepcopy(before)
     enabled = after.get("enabledPlugins")
     if enabled is not None and not isinstance(enabled, dict):
@@ -535,8 +544,8 @@ def _validate_links(files: dict[str, bytes]) -> None:
                 raise ValueError(f"Missing Markdown link: {relative} -> {target}")
 
 
-def _validate_rendered(files: dict[str, bytes], overrides: set[str]) -> None:
-    required = {f"skills/{name}/SKILL.md" for name in EXPECTED_PACKAGES}
+def _validate_rendered(files: dict[str, bytes], overrides: set[str], packages=None) -> None:
+    required = {f"skills/{name}/SKILL.md" for name in (packages or EXPECTED_PACKAGES)}
     if not required.issubset(files):
         raise ValueError(
             f"Missing skill entrypoints: {sorted(required - files.keys())}"
@@ -644,7 +653,7 @@ def _collect_sources(
     target: dict[str, bytes] = {}
     override_paths: set[str] = set()
     for source_rel in packages.values():
-        source_root = ROOT / source_rel
+        source_root = ROOT / ("rework" if _helpers.is_rework(manifest) else ".") / source_rel
         _assert_source(source_root)
         for source_file in _walk_files(source_root):
             relative = source_file.relative_to(source_root).as_posix()
@@ -661,8 +670,18 @@ def _collect_sources(
                 raise ValueError(f"Duplicate package target: {target_rel}")
             target[target_rel] = source_file.read_bytes()
 
+    if _helpers.is_rework(manifest):
+        for name in ("project_kb.py", "project_kb_v3.py"):
+            source = ROOT / "skills/combo/tools" / name
+            _assert_source(source)
+            target_rel = f"skills/combo/tools/{name}"
+            _assert_target(target_root / PurePosixPath(target_rel), target_root)
+            if target_rel in target:
+                raise ValueError(f"Duplicate package target: {target_rel}")
+            target[target_rel] = source.read_bytes()
+
     override_root = ROOT / _manifest_path(manifest, "override_root", OVERRIDE_ROOT)
-    if override_root.exists():
+    if override_root.exists() and not _helpers.is_rework(manifest):
         _assert_source(override_root)
         for child in sorted(override_root.iterdir(), key=lambda p: p.name.lower()):
             if _is_link(child) or not child.is_dir() or child.name not in packages:
@@ -683,6 +702,8 @@ def _collect_sources(
 
 def build_plan(home: Path, manifest: dict | None = None) -> list[dict]:
     manifest = manifest or load_manifest()
+    if _helpers.is_rework(manifest) and manifest.get("profile") != "claude-combo-rework":
+        raise ValueError("Rework manifest is for a different host")
     packages = _validate_manifest(manifest)
     home = Path(home).expanduser().resolve()
     if _is_link(home):
@@ -700,7 +721,7 @@ def build_plan(home: Path, manifest: dict | None = None) -> list[dict]:
             raise ValueError(f"Missing Claude worker agent: {agent_source}")
         target[row["target"]] = agent_source.read_bytes()
 
-    _validate_rendered(target, overrides)
+    _validate_rendered(target, overrides, packages)
 
     settings_rel = _manifest_path(manifest, "settings_file", SETTINGS_FILE)
     settings_path = target_root / PurePosixPath(settings_rel)
@@ -714,7 +735,10 @@ def build_plan(home: Path, manifest: dict | None = None) -> list[dict]:
     index_rel = _manifest_path(manifest, "ownership_index", OWNERSHIP_INDEX)
     index_path = target_root / PurePosixPath(index_rel)
     _assert_target(index_path, target_root)
-    previous = _read_owned_index(index_path, target_root, packages, manifest)
+    previous_packages = dict(packages)
+    if _helpers.is_rework(manifest):
+        previous_packages.update({name: f"skills/{name}" for name in _helpers.LEGACY_PACKAGES})
+    previous = _read_owned_index(index_path, target_root, previous_packages, manifest)
     if AGENT_TARGET not in target and _read_file(target_root / AGENT_TARGET) is not None and AGENT_TARGET not in previous:
         raise ValueError("Unowned legacy combo-worker agent; reconcile before migration")
 
