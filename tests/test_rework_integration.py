@@ -101,6 +101,57 @@ class CandidateInstallation(unittest.TestCase):
                     self.assertEqual(unrelated.read_bytes(), b"preserve")
                     self.assertEqual(installer.build_plan(home), [])
 
+    def test_worker_adapter_isolation_and_profile_parity(self):
+        codex = load("worker_codex_setup", "scripts/setup.py")
+        claude = load("worker_claude_setup", "scripts/setup-claude.py")
+        with tempfile.TemporaryDirectory() as tmp:
+            home = Path(tmp)
+            (home / ".codex").mkdir()
+            (home / ".codex/config.toml").write_text('model = "keep"\n')
+            for installer, host, legacy, candidate, ext, source_dir in (
+                (codex, ".codex", "install-manifest.json", "rework/install-manifest.json", "toml", "adapters/codex"),
+                (claude, ".claude", "adapters/claude/install-manifest.json", "rework/claude-install-manifest.json", "md", "adapters/claude/agents"),
+            ):
+                with self.subTest(host=host):
+                    def rendered(path):
+                        manifest = json.loads((ROOT / path).read_text())
+                        return {Path(c["path"]).relative_to(home / host).as_posix(): c["after"]
+                                for c in installer.build_plan(home, manifest)}
+                    before, after = rendered(legacy), rendered(candidate)
+                    for role in ("research", "implement", "verify"):
+                        name = f"subcombo-{role}.{ext}"
+                        target = f"agents/{name}"
+                        source = ROOT / source_dir / name
+                        new_source = ROOT / "rework" / source_dir / name
+                        self.assertEqual(before[target], source.read_bytes())
+                        self.assertEqual(after[target], new_source.read_bytes())
+                        self.assertNotEqual(before[target], after[target])
+                        if ext == "toml":
+                            old_cfg = codex.tomllib.loads(before[target].decode())
+                            new_cfg = codex.tomllib.loads(after[target].decode())
+                            for key in ("model", "model_reasoning_effort"):
+                                self.assertEqual(old_cfg[key], new_cfg[key])
+                        else:
+                            self.assertEqual(before[target].split(b"---", 2)[1],
+                                             after[target].split(b"---", 2)[1])
+                        self.assertIn(b"Own the assigned outcome", after[target])
+                        self.assertIn(b"Do not recursively delegate", after[target])
+                        self.assertIn(b"skills/combo/SKILL.md", after[target])
+                    self.assertIn("skills/combo/methods/delegation.md", after)
+
+    def test_worker_shared_core_parity(self):
+        cores = []
+        for role in ("research", "implement", "verify"):
+            for path in (
+                ROOT / "rework/adapters/codex" / f"subcombo-{role}.toml",
+                ROOT / "rework/adapters/claude/agents" / f"subcombo-{role}.md",
+            ):
+                text = path.read_text()
+                start = text.index("Own the assigned outcome")
+                end = text.index("The parent owns global intent, integration and final acceptance.", start)
+                cores.append(text[start:end])
+        self.assertTrue(all(core == cores[0] for core in cores))
+
     def test_both_hosts_plan_candidate_entry_and_policy(self):
         codex = load("rework_codex_setup", "scripts/setup.py")
         claude = load("rework_claude_setup", "scripts/setup-claude.py")

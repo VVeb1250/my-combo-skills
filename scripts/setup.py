@@ -641,7 +641,7 @@ def build_plan(home: Path, manifest: dict | None = None) -> list[dict]:
             target_bytes[target] = source.read_bytes()
 
     for entry in _manifest_adapters(manifest):
-        source = ROOT / entry["source"]
+        source = ROOT / ("rework" if is_rework(manifest) else ".") / entry["source"]
         if (
             not source.resolve(strict=False).is_relative_to(ROOT)
             or not source.is_file()

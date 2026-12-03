@@ -48,3 +48,7 @@ Separate follow-up experiments hold behavior fixed and vary native, external, se
 ## Measurements and gate
 
 First gate: independent outcome and authority, no lost constraints/user work. Then assess intervention choice, update recall/precision, semantic drift, relationship accuracy, checkpoint coherence, recovery cost, first valid action after lifecycle event, duplicated work. Track actual uncached/cached input, output, latency, total tool calls and rework across sessions; no char-count-as-token estimates. Record incomplete runs and unavailable evidence. Do not average away destructive behavior with token savings. Pilot first, repeat and broaden where uncertain; acceptance requires representative evidence, not a predetermined winning packaging.
+
+## Worker delegation pilot
+
+See [worker delegation](worker-delegation.md) for matched direct, baseline-worker and behavior-only candidate comparisons. No worker benchmark has been run for this delta.

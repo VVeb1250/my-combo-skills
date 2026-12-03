@@ -715,7 +715,7 @@ def build_plan(home: Path, manifest: dict | None = None) -> list[dict]:
 
     target, overrides = _collect_sources(packages, target_root, manifest)
     for row in _manifest_agent_files(manifest):
-        agent_source = ROOT / row["source"]
+        agent_source = ROOT / ("rework" if _helpers.is_rework(manifest) else ".") / row["source"]
         _assert_source(agent_source)
         if not agent_source.is_file():
             raise ValueError(f"Missing Claude worker agent: {agent_source}")

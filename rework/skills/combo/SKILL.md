@@ -19,6 +19,7 @@ This is a navigation map, not an execution router. Use only the method whose pro
 - [Wiki](methods/wiki.md): cold-start navigation, semantic read/write, canonical ownership.
 - [Git](methods/git.md): checkpoints, isolation, history, integration, recovery.
 - [Continuity](methods/continuity.md): interruption, compaction, handoff and pending state.
+- [Delegation](methods/delegation.md): economical worker use, assignment boundaries, context independence, evidence and recovery.
 - [Research](methods/research.md), [Learning](methods/learning.md), [Production](methods/production.md), [Techniques](methods/expertise.md): targeted domain guidance and version-sensitive facts.
 - [Retro and authoring](methods/improvement.md): change the environment from observed failure.
 
