@@ -20,6 +20,10 @@ Common obligation belongs in policy; skill description identifies a distinct pro
 
 User design discussion on AX, shortcut evolution, question-driven logging and Caveman-inspired communication informed this delta. Extend the existing necessity/reuse, causal observation and context-efficiency mechanisms without importing a persona, compression engine, external tool inventory or new runtime. The proposed economy and interface strategy remain hypotheses for matched evaluation, not measured savings.
 
+## Persistent environment integrity provenance
+
+The user discussion of Lauren Tan's [All Code Is Slop (Except Mine)](https://www.youtube.com/watch?v=O_zcc6Xl12g) and the pinned pstack [`correct` mechanism](https://github.com/cursor/plugins/blob/b7b93c36be9bcc36a74db438e0fd385d660bc559/pstack/skills/correct/SKILL.md) informed this refinement. Retain the causal preference for architecture, types, actionable checks and independent behavioral evidence; replay past mistakes, remove obsolete examples and prune redundant rules. Do not import a blanket comment ban, fixed recurrence threshold, automatic correction-triggered retro, mandatory rule table or a prescribed intervention ladder. Preserve necessary rationale and project-native mechanisms; the proposed benefit is a hypothesis pending matched multi-session evaluation.
+
 ## Outstanding audit
 
 Inspect full installer, native discovery and host versions. Review current upstream selectively for uncovered consequential mechanisms and verify licenses before copying. The legacy 331 references and 27 specialist notes are historical source inventory, not a target coverage quota. No claims of benchmark superiority.
