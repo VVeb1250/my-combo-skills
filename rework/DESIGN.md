@@ -17,6 +17,10 @@ Improve correct autonomous outcomes, judgment, creative exploration, understandi
 
 Combo owns judgment, not the implementation of every interaction surface. Use native, project, external or agent-authored interfaces independently; no required third-party tool, interface abstraction, registry, universal compressor, logging schema or shortcut subsystem. Improve the total cost of correct work through semantic economy, direct observation and validated shortcuts. Choose reuse, discovery, synthesis or composition by actual need, fidelity, risk, setup and lifecycle cost, not a fixed search/build order. Avoid speculative or out-of-scope environment changes. Preserve useful project-specific improvements in existing canonical knowledge; retire them when invalid or uneconomic. User outcomes take priority over optimizing the environment.
 
+## Persistent environment integrity
+
+Treat code, comments, docs and checks as fallible inherited context. Integrate scoped root-cause repair, removal of superseded artifacts and proportionate recurrence prevention into ordinary execution and assurance. Prefer project-native architecture and enforceable checks over repeated instructions when warranted; prove a check against failure and valid cases, and retire superseded safeguards only when protection remains adequate. Preserve necessary rationale, compatibility, user ownership, read-only and hard-stop boundaries. Explicit Combo retro stays explicit. No additional runtime, mandatory cleanup phase, skill, worker or hook is required.
+
 ## Evidence required
 
 Independent acceptance and authority first; then comprehension, documentation update recall/precision, checkpoint quality and recovery, lifecycle cost. Compare native/current/one-skill/cluster/atomic candidates under matched settings. Test with and without wiki and hooks, multi-session read-write-read, real interruptions/compaction, dirty Git, negative controls, noncoding. Static checks do not prove behavior. See [eval protocol](evals/README.md).
