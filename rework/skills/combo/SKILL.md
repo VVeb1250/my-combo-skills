@@ -8,30 +8,34 @@ user-invocable: true
 
 # Combo
 
-Use this map when the route is unknown or explicitly requested. Enter at the missing condition within the authorized outcome. Hop directly between methods; return bounded findings to their caller. Do not require a central invocation or fixed lifecycle.
+Use this index only when a route is unknown or explicitly requested. For substantial software changes, follow the [engineering progression](../combo-engineering/SKILL.md): understand, design, specify when needed, plan, realize, assure. For other work, start with its own process below. If you already know the needed method, read it directly and carry on; do not walk this map as a checklist.
 
-- [Intake](methods/intake.md): raw external requests and proposed changes; [custom workflow](methods/custom-workflow.md): substantial work with no fitting process.
-- [Work control](methods/work.md): coordinated work, readiness transitions, bounded calls, blocked frontier and changed premises.
-- [Alignment](methods/alignment.md): uncertain user-owned intent, terminology; [grilling](methods/grilling.md): explicit interview or consequential human-owned decision frontier.
-- [Wayfinding](methods/wayfinding.md): long uncertain decision exploration; [domain modeling](methods/domain-modeling.md): changing terminology and domain semantics.
-- [Stakeholder questions](methods/stakeholder.md): knowledge held by another person; [human-assisted execution](methods/human-assisted.md): human-only prerequisites.
-- [Design](methods/design.md): reuse, ownership, structure, intervention and interaction choices.
-- [Specification](methods/specification.md): human-reviewable design contract, gaps and approval.
-- [Planning](methods/planning.md): dependencies, verifiable outcomes and next ready task.
-- [Implementation](methods/implementation.md): behavioral tests and vertical slices.
-- [Gardening](methods/gardening.md): structural friction, obsolete attempts, scoped pre/post maintenance.
-- [Architecture survey](methods/architecture-survey.md): material cross-module friction and deepening opportunities.
-- [Diagnosis](methods/diagnosis.md): unexplained failure, cause, regression, missing diagnostic evidence.
-- [Experiment](methods/experiment.md): uncertain mechanism or quality.
-- [Assurance](methods/assurance.md): review, verification, actual acceptance.
-- [Formal verification](methods/formal-verification.md): high-risk invariants beyond examples; [benchmark](methods/benchmark.md): measured performance claims and fair comparisons.
-- [Delivery](methods/delivery.md): requested handoff, PR, release and destination verification.
-- [Ecosystem](methods/ecosystem.md): absent or unclear project index, artifact ownership, work records and integration.
-- [Knowledge I/O](methods/wiki.md): decision-driven navigation, grounded knowledge admission, semantic read/write and reconciliation.
-- [Capability engineering](methods/capability.md): interaction or evidence gaps, costly repeated work, reusable tools; [runtime verification](methods/runtime-verification.md) for faithful user-path control and feature-map maintenance.
-- [Git](methods/git.md): checkpoints, isolation, history, integration, recovery.
-- [Continuity](methods/continuity.md): interruption, compaction, handoff and pending state.
-- [Research](methods/research.md), [Learning](methods/learning.md), [Production](methods/production.md), [Techniques](methods/expertise.md): targeted domain guidance and version-sensitive facts.
-- [Retro and authoring](methods/improvement.md): ordinary correction, selective process-level retrospective and skill improvement; [maintenance](methods/maintenance.md): authorized installation, migration and rollback.
+## Start or continue the requested work
 
-Do not load all references or re-read this map when the appropriate method is already known.
+- [Work control](methods/work.md): materially changed premise/scope, blocked plan or difficult coordination; not routine task management.
+- [Intake](methods/intake.md): raw external issue/report/proposal; establish disposition and readiness.
+- [Alignment](methods/alignment.md): discover intent, domain and hidden decisions; [grilling](methods/grilling.md): unresolved consequential human choice or explicit interview.
+- [Design](methods/design.md): establish mechanism, structure and responsibilities; [specification](methods/specification.md): human-reviewable contract, gaps and approval.
+- [Planning](methods/planning.md): derive verifiable outcomes/dependencies and prepare the ready task.
+- [Implementation](methods/implementation.md): realize ready software behavior via actual mechanisms and feedback.
+- [Diagnosis](methods/diagnosis.md): explain observed symptom/regression; [assurance](methods/assurance.md): review or prove actual outcome at the required scope.
+- [Research](methods/research.md): factual/technical inquiry, decisions, business and productivity; [learning](methods/learning.md): understanding and transfer; [production](methods/production.md): actual written/visual/media artifacts.
+- [Custom workflow](methods/custom-workflow.md): requested recurring/unattended work or substantive work without a fitting process; [delivery](methods/delivery.md): requested handoff, publication, PR or operational verification.
+
+## Hops at the point of need
+
+- [Wayfinding](methods/wayfinding.md): large unresolved decision space; [domain modeling](methods/domain-modeling.md): changing domain meanings and boundaries.
+- [Stakeholder questions](methods/stakeholder.md): knowledge held by someone else; [human-assisted execution](methods/human-assisted.md): human-only action.
+- [Experiment](methods/experiment.md): uncertainty requiring actual probe or alternative candidates.
+- [Gardening](methods/gardening.md): structural friction, obsolete attempts, pre/post maintenance; [architecture survey](methods/architecture-survey.md): material cross-module friction or explicit architecture review.
+- [Formal verification](methods/formal-verification.md): consequential invariants beyond examples; [benchmark](methods/benchmark.md): measured performance/cost or sustained empirical improvement.
+- [Techniques](methods/expertise.md): version-specific behavior or problem-specific risks/checks.
+- [Capability engineering](methods/capability.md): missing or costly operation/observation; [runtime verification](methods/runtime-verification.md): faithful real user-path driving and feature-map maintenance.
+
+## Persistent environment and improvement
+
+- [Ecosystem](methods/ecosystem.md): absent/unclear index, artifact owners, work records or integration.
+- [Knowledge I/O](methods/wiki.md): locate/ground required knowledge, admit and reconcile changed claims.
+- [Git](methods/git.md): owned checkpoints, isolation, history, integration and recovery; [continuity](methods/continuity.md): interruption, compaction, handoff and actual resume state.
+- [Improvement](methods/improvement.md): ordinary causal correction; [selective retrospective](methods/improvement.md#selective-retrospective): requested or material process-level weakness; [skill authoring](methods/improvement.md#skill-authoring): improve agent mechanisms.
+- [Maintenance](methods/maintenance.md): authorized Combo installation, migration and rollback.

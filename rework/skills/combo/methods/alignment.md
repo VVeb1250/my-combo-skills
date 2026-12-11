@@ -10,7 +10,7 @@ For long, uncertain multi-session work without an active decision map, load [way
 2. Explore what must be true for the outcome: representative and contrasting scenarios, relationships, dependencies, boundaries, failure modes, quality and acceptance. Find interpretations that could satisfy the wording but miss intent. Keep unformed areas coarse.
 3. Map consequential decisions with prerequisites and owners. Investigate facts via [research](research.md); test feasibility via [experiment](experiment.md); decide delegated mechanisms; grill human-owned choices. If another stakeholder holds information, use [external knowledge acquisition](stakeholder.md) instead of inventing facts or repeatedly asking the current user.
 4. Reconcile material decisions and their rationale into the living human-facing draft; update the unresolved frontier. Preserve a discoverable decision map in work state when reconstruction would be costly. Distinguish change of intent from correction of a misunderstanding.
-5. Continue until the next requested scoped work has no unresolved consequential prerequisite. If the request ends at discovery, stop there; otherwise hand the established domain and remaining uncertainty to [design](design.md) or the relevant ready method. Do not treat discovery permission as production authority.
+5. Continue until the intended behavior and consequential decisions needed for the requested scope are settled. Stop for a discovery-only request. Otherwise use the established understanding to design the still-unresolved mechanism with [design](design.md), or continue the existing step if the question was local. Do not treat discovery permission as production authority.
 
 ## Domain model
 

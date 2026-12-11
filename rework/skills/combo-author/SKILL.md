@@ -8,4 +8,4 @@ user-invocable: true
 
 # Author
 
-Use [improvement](../combo/methods/improvement.md) and [maintenance](../combo/methods/maintenance.md). Re-examine original sources and evidence; synthesize mechanisms, choose placement and test activation. Preserve existing source provenance and compatibility where justified. Do not merely add another rule, router, or runtime tool.
+Use the shared causal discipline and [skill authoring](../combo/methods/improvement.md#skill-authoring) branch. Re-examine original sources and evidence; synthesize mechanisms, choose placement and test activation. Use [maintenance](../combo/methods/maintenance.md) when installation, migration or host integration is in scope, not for prompt-only refinement. Preserve existing source provenance and compatibility where justified. Do not merely add another rule, router, or runtime tool.

@@ -8,12 +8,8 @@ user-invocable: true
 
 # Diagnose
 
-Get a discriminating feedback signal before speculative repairs. Trace the actual failing path and compare plausible causes; test a supported architectural contradiction immediately.
+Follow [diagnosis](../combo/methods/diagnosis.md): reproduce or observe the symptom, discriminate plausible causes, trace the first violated invariant, and report the supported cause and limits. Test a supported architectural contradiction immediately rather than accumulate patches.
 
-- [Diagnosis](../combo/methods/diagnosis.md): reproduction, instrumentation, non-determinism and causal probes.
-- [Design](../combo/methods/design.md): repair vs refactor vs rework at the responsible boundary.
-- [Git techniques](../combo/methods/git.md): known-good/bad revisions, bisect, history and safe recovery.
-- [Techniques](../combo/methods/expertise.md): hidden resource, concurrency, data or domain-specific causes.
-- [Experiment](../combo/methods/experiment.md): uncertain mechanisms and performance comparisons.
+When a historical regression can be isolated, use [Git techniques](../combo/methods/git.md). For hidden resource, concurrency, data or platform risk, use [techniques](../combo/methods/expertise.md); for an unresolved empirical hypothesis use [experiment](../combo/methods/experiment.md). Continue the diagnosis with what you learned.
 
-Correct false project understanding as it is established. Diagnosis-only requests stop before edits.
+Correct false project understanding as established within authority. For diagnosis-only, stop at the causal finding. For an authorized repair, choose the justified intervention through [design](../combo/methods/design.md) when needed, verify the original symptom, and return to the work that was interrupted.

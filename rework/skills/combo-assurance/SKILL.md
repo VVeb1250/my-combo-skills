@@ -8,12 +8,8 @@ user-invocable: true
 
 # Assurance
 
-Identify the requested acceptance target and revision. Read the connected code or actual artifact and its contract; determine what evidence could falsify success.
+Follow [assurance](../combo/methods/assurance.md): identify the actual target and binding contract, recover applicable evidence, inspect the artifact and affected callers, then acquire only the missing evidence. Judge engineering quality and intended behavior, not test count or completion claims.
 
-- [Assurance](../combo/methods/assurance.md): risk-based review, behavioral, visual and integrated verification.
-- [Techniques](../combo/methods/expertise.md): specialized evidence when ordinary checks miss the risk.
-- [Implementation](../combo/methods/implementation.md): evaluate independent test oracles and seam coverage.
-- [Wiki](../combo/methods/wiki.md): check known drift and authority conflicts.
-- [Git](../combo/methods/git.md): compare patch series, affected scope and recoverability.
+When ordinary checks cannot distinguish a material risk, use [techniques](../combo/methods/expertise.md). For test-oracle or seam questions use the relevant part of [implementation](../combo/methods/implementation.md); for knowledge drift inspect [wiki](../combo/methods/wiki.md); for revision or ownership questions use [Git](../combo/methods/git.md). Continue the original review with the evidence.
 
-Report concrete failures, consequences, evidence and unverified gaps. Do not change files on review-only or verify-only requests.
+Report concrete findings, consequences, verification and remaining gaps. Review-only or verify-only stops at findings/evidence; repair only when separately within scope.

@@ -1,0 +1,22 @@
+# AX / context / behavior refinement
+
+Base: `333b992f7cd2ccf806bc8b27817cf79f6be493a9`. Source-level review of the current policy, 11 native entries, 33 shared methods and 5 focused techniques (plus map, design and integration/evaluation constraints). Historic upstream and evaluation artifacts remain separate; this is not exhaustive re-review of every historical source or a live agent run.
+
+## Findings and changes
+
+| Finding | Causal owner / intervention | Expected distinguishing behavior (desk scenario, not executed agent result) |
+| --- | --- | --- |
+| Routing lists repeat across policy, entry, map and work control; choice of next operation can obscure parent outcome | Policy and entries own activation cues; map grouped by work owner/local hops/environment; work owns selection and return semantics | Build request encounters bug: diagnose bounded question, return cause/evidence to realization; diagnosis-only request stops at findings. If defect changes binding premise, invalidate only affected work. |
+| Explicit-only entry can be unreachable on a natural-language request if agent relies on native metadata | Policy directly points to retro, skill authoring, project knowledge, maintenance; use installed combo root; no new flags | "Refine this skill" follows authoring without requiring explicit invocation or installing it; normal product bug does not invoke retro. |
+| Recurring-work section can be missed if an existing method fits one run | Policy/map/work/custom workflow route explicitly requested recurrence even with a fitting run owner | Weekly research uses research per run plus requested trigger/identity/authority/stop design; one-off research does not schedule anything. |
+| Wayfinding can imply grilling for any consequential ambiguity | Charting routes facts and delegated choices without human interview; human-owned frontier or explicit interview only | Large technical uncertainty gets research/design, not questionnaire; meaningful product trade-off still gets full grilling. |
+| Task prep, knowledge reads and hops risk reloading unchanged context | Work/planning/wiki/continuity: reuse grounded facts, retrieve delta, preserve constraints, refresh only stale/missing claims and retain parent return point | Next task after verified slice reads only new relevant mechanism; changed dependency or compaction causes appropriate reconciliation. |
+| Tool output is an agent interface, not merely a valid operation | Capability: stable handles, bounded useful output, actionable failures, provenance/raw fallback; wiki explicit cold-agent AX audit | A filtered trace preserves rare failures/ordering and permits raw inspection; a small ordinary query needs no new tool or audit. |
+| Learning lead-in demands exercise while later text respects read-only learning | Learning entry/method select mode first; practice conditional, complete read-only lesson | Read-only request receives self-contained explanation, not a forced question; practice request still diagnoses transfer. |
+| Author entry invokes maintenance even for prompt-only authoring; dense procedural text obscures branches | Author entry makes maintenance conditional, improvement marks branches; assurance and implementation emphasize action/feedback boundaries | Refine prompt without installation; verification preserves valid gates and evidence, implementation still distinguishes real mechanism from fixture shortcut. |
+
+## Preservation and evaluation
+
+No new native entry, method, technique, runtime, dependency, hook, manifest, installer or gate. No fixed process order, task file, mandatory context reset, extra worker, new controller, or global permission. Keep deep design/verification, full human grilling, authority, wiki integrity, continuous correction/gardening and selective retro. Policy is reduced by removing repeated detail, not by deleting the owner loops. Selective local method detail may grow where a decision or actionable failure needs it; no inferred token/runtime gain from character counts.
+
+Before release run unchanged candidate and full repository/installer suites, then native discovery/recovery and a matched pilot; compare actual accepted results, route precision, missed prerequisites, unnecessary reads/re-reads, parent return, user intervention and total cost. Use organic tasks with independent checks, negative controls and same host/model/effort. No claim of native invocation, token savings or regression pass on this change until observed. Candidate remains unapproved for live installation or merge.
