@@ -6,6 +6,8 @@
 
 **Post-I5 automation and evaluation fidelity delta:** see [automation review](AUTOMATION-FIDELITY.md). Targeted source comparison and proposed controls only; the prior structural and native evidence has not been rerun on this delta.
 
+**Whole-system AX refinement:** see [AX refinement review](AX-REFINEMENT.md). Policy, navigation and selected method interfaces were refined against the current prompt corpus; proposed scenario checks and source-level observations are not measured agent behavior. Re-run existing suites and native/matched evaluation against the exact new revision.
+
 ## Historical evidence
 
 Candidate checks: `python -B -m unittest discover -s rework/tests -v` passed (7 tests), including metadata, local links, method discoverability, static recovery hook command, selective technique discovery/no legacy catalog dependency, and baseline oracle discrimination. First pass rejected a semicolon in the static echo command; removed it, reran the check. Public fixture baseline: `cd rework/evals/fixtures/commander && python -B -m unittest discover -s tests -v` passed (5 tests). Independent oracle baseline passes and smoke/threshold target phases reject the unchanged baseline. The oracle also accepts synthetic corrected variants and rejects a manual-order regression. This is not a live agent result or host hook delivery test.

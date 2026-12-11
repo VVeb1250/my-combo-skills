@@ -1,6 +1,6 @@
 # Custom process composition
 
-Use when no existing process owns an ambitious, unusual or mixed work request. Prefer extending a fitting method with a bounded local call rather than designing another workflow.
+Use for a requested recurring/unattended workflow, or when no existing process owns an ambitious, unusual or mixed work request. For a recurring request load the recurring-workflow section even if an existing method can own each individual run; reuse that method rather than redesigning its loop. For ordinary work prefer extending a fitting method with a bounded local call.
 
 Frame the requested outcome as falsifiable or human-reviewable acceptance; establish current reality, scope, dependencies, uncertain premises, authority, risk, reversibility and available evidence. Choose proportionate rigor; a high-impact irreversible decision requires more independent evidence than a reversible edit. Explain consequential framing/trade-offs when the human owns them.
 

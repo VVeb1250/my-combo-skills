@@ -8,23 +8,12 @@ user-invocable: true
 
 # Engineering
 
-Ground the desired behavior in accepted contracts and real callers. Enter at the missing condition below, respecting the requested stopping point. Resolve local uncertainties and return to the parent work. Choose the smallest complete intervention; do not preserve a disproven model. Establish independent expectations before production edits.
+Own the requested engineering outcome. Ground intent and actual callers; choose the smallest complete intervention, not a patch on a disproven model. Use the direct path for a tiny understood edit and focused verification. For substantive work follow the relevant method, then resume the parent outcome; these are alternatives/hops, not a lifecycle checklist.
 
-- [Intake](../combo/methods/intake.md): raw external requests or proposed changes whose readiness is unknown.
-- [Work control](../combo/methods/work.md): coordinated work, blocked frontier or material design/scope change; no mandatory central hop.
-- [Align](../combo/methods/alignment.md): substantial discovery, hidden decisions, consequential user choices or conflicting intent; full grilling only for unresolved consequential human-owned choices or explicit grilling requests. Investigate facts and decide delegated mechanisms without interviewing.
-- [Wayfinding](../combo/methods/wayfinding.md): large uncertain decision exploration; [domain modeling](../combo/methods/domain-modeling.md): changing domain semantics.
-- [Design](../combo/methods/design.md): unresolved mechanisms, system composition, responsibility, state, interfaces or structural changes.
-- [Specification](../combo/methods/specification.md): design requires a human-reviewable contract or material changes to accepted intent.
-- [Planning](../combo/methods/planning.md): coordinated outcomes, dependencies and task readiness.
-- [Diagnosis](../combo/methods/diagnosis.md): unexplained failure during construction; return causal findings to the responsible owner.
-- [Behavioral implementation](../combo/methods/implementation.md): ready task construction, behavioral feedback, test seams, vertical slices and regression.
-- [Gardening](../combo/methods/gardening.md): structural friction, obsolete attempts, scoped pre/post maintenance.
-- [Architecture survey](../combo/methods/architecture-survey.md): material cross-module friction or explicit structural review.
-- [Experiment](../combo/methods/experiment.md): uncertain mechanism or expensive-to-reverse choices.
-- [Techniques](../combo/methods/expertise.md): unresolved platform behavior or hidden domain risks.
-- [Assurance](../combo/methods/assurance.md): actual outcome and affected callers.
-- [Wiki](../combo/methods/wiki.md) and [Git](../combo/methods/git.md): relevant project context, semantic updates, safe checkpoints or isolated changes.
-- [Improvement](../combo/methods/improvement.md): consequential recurrence risk or material process-level failure; ordinary fixes do not require retro.
+- **Unready work:** [intake](../combo/methods/intake.md) for raw requests; [alignment](../combo/methods/alignment.md) for hidden decisions or conflicting intent. Grilling only for unresolved consequential human-owned choices or explicit request; investigate facts and decide delegated mechanisms. [Wayfinding](../combo/methods/wayfinding.md) for large foggy decisions, [domain modeling](../combo/methods/domain-modeling.md) for changing semantics.
+- **Design and preparation:** [design](../combo/methods/design.md) for unresolved mechanisms, architecture and ownership; [specification](../combo/methods/specification.md) for human contract/approval gaps; [planning](../combo/methods/planning.md) for dependencies and task readiness.
+- **Realization:** [implementation](../combo/methods/implementation.md) for ready behavior with independent expectations and actual feedback; [diagnosis](../combo/methods/diagnosis.md) for unexplained failures; [experiment](../combo/methods/experiment.md) for feasibility/quality uncertainty.
+- **Quality and structure:** [assurance](../combo/methods/assurance.md) for actual results/affected callers; [gardening](../combo/methods/gardening.md) for obsolete paths or structural friction; [architecture survey](../combo/methods/architecture-survey.md) for material cross-module issues; [techniques](../combo/methods/expertise.md) for version-sensitive or hidden domain risk.
+- **Control and continuity:** [work control](../combo/methods/work.md) for coordinated work, blockers or premise changes; [wiki](../combo/methods/wiki.md) for relevant knowledge, [Git](../combo/methods/git.md) for owned checkpoints; [improvement](../combo/methods/improvement.md) for credible recurrence or material process weakness, not routine retro.
 
-Reconcile changed knowledge and checkpoint meaningful progress during implementation, not as a separate final task. For a tiny understood edit, use the existing seam and focused check.
+Reconcile knowledge and checkpoint meaningful progress during work. Respect the requested stopping point; no design or review request silently becomes implementation.

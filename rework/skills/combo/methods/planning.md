@@ -18,7 +18,7 @@ Map actual prerequisites: human decision, design/mechanism, data/environment, ca
 
 ## Prepare next task just in time
 
-Recover only the decision-relevant context through [wiki](wiki.md), actual source and evidence. Read cross-domain constraints that govern the change, not every wiki page. Establish:
+Prepare the delta from the already established work context. Use [wiki](wiki.md), actual source and evidence to fill missing or stale decision-relevant context; preserve governing cross-domain constraints even when outside the immediate files. Do not reconstruct the entire plan or spec for each task. Establish:
 - outcome and intended observable result; requested authority and stopping point;
 - relevant binding design, mechanism, constraints/valid behavior and owner/callers;
 - actual baseline/ownership, dependency readiness, outside-scope work;
