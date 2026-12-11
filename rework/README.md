@@ -6,21 +6,17 @@ An agent-oriented, AI-first work environment for Codex and Claude Code. Follow t
 
 ## Execution model
 
-For substantial engineering, follow the [engineering entry](skills/combo-engineering/SKILL.md):
+For substantial engineering, follow the [engineering entry](skills/combo-engineering/SKILL.md). The diagram is the normal progression, not a mandatory checklist.
 
-```text
-Understand → Design → Specify (when needed) → Plan
-                          ↓
-          Prepare next ready task → Realize → Verify
-                          ↑                    ↓
-                          └──── Update plan ────┘
-                          ↓
-                Integrated assurance
-```
+![Engineering progression with local hops](../docs/readme/engineering-process.svg)
 
 Start at the first unfinished part, skip established results and stop at the requested scope. A small understood change follows inspect → change → focused check. Research, learning, production, diagnosis and assurance have their own processes. Local uncertainty/failure uses the relevant method and returns to the work; a materially invalid premise or blocker invokes [work control](skills/combo/methods/work.md) to revise only affected work.
 
 Four cooperating loops, not four mandatory phases: product (intent → design → realize → accept), engineering (observe → hypothesize → act → verify → adapt), continuity (checkpoint → recover → reconcile → resume), improvement (finding → causal owner → improve → validate).
+
+## Use it
+
+Ask for the intended result in normal language. For example, "Add draft autosave and verify that reopening the app restores the saved data" requests implementation and verification; "Design autosave, do not implement" stops at design. A failure during implementation calls diagnosis and returns to the task; an invalid binding premise reopens only affected work. These are illustrative behaviors, not measured agent traces. For practical prompts and disposable-home setup, see the [main README](../README.md).
 
 ## Structure
 
@@ -36,6 +32,8 @@ Four cooperating loops, not four mandatory phases: product (intent → design �
 Six implicitly discoverable entries: engineering, diagnosis, assurance, research, learning and production. Five explicit-only entries: combo, wiki, retro, author and maintain. One main agent by default; bounded assistance only when quality, risk or total cost warrants it. No required controller, new runtime, database, tracker or per-action record.
 
 For authorized writable managed projects, maintain a minimal `.combo/INDEX.md`; add other artifacts as needed, retain existing canonical owners. Human specs preserve design authority; agent wiki provides grounded working knowledge; plans prepare tasks just in time from actual state and relevant context. RTCC is optional context organization, not a correctness gate. Reuse applicable evidence and context, reconcile changes and checkpoint meaningful progress during work.
+
+![Just-in-time task context from spec, plan, wiki and actual state](../docs/readme/task-context.svg)
 
 ## Installation and verification
 
