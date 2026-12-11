@@ -1,141 +1,229 @@
-# .combo — Agent-oriented work environment
+# .combo
 
-สำหรับ **Codex และ Claude Code** ให้ Agent ทำงานตามเจตนาของผู้ใช้ สร้างผลลัพธ์จริง ตรวจสอบได้ และดูแลสภาพแวดล้อมของโปรเจกต์ไปพร้อมกัน โดยใช้ต้นทุนรวมอย่างเหมาะสม
+**Agent-oriented work environment for Codex & Claude Code**
 
-แนวคิดหลักคือ **ให้ AI คิดเรื่องตัวงาน ไม่ใช่คิดเรื่องว่าจะใช้ Combo อย่างไร** พัฒนาจากกลไกของ Karpathy, Ponytail, Matt Pocock, ECC และ Lauren (pstack) โดยสกัดพฤติกรรมที่มีประโยชน์มาใช้ร่วมกัน ไม่บังคับให้โหลดต้นฉบับทั้งหมดหรือใช้หลาย Agent ทุกงาน
+ให้ AI รับผิดชอบผลลัพธ์จริงตั้งแต่เข้าใจเจตนา ลงมือทำ ตรวจสอบ ไปจนถึงรักษาความต่อเนื่องของโปรเจกต์ โดยไม่ต้องให้ผู้ใช้คอยกำกับทุกขั้นตอน
 
-## สถานะปัจจุบัน
+[วิธีใช้งาน](#ใช้งานอย่างไร) · [ติดตั้งและทดลอง](#ติดตั้งและทดลอง) · [Process Model](#process-model) · [Design Contract](rework/DESIGN.md) · [สถานะหลักฐาน](rework/evals/STATUS.md)
 
-**Process-aware I5 และ Process-guided Execution อยู่ใน `main` แล้ว** ผ่าน [PR #19](https://github.com/VVeb1250/my-combo-skills/pull/19) และ [PR #20](https://github.com/VVeb1250/my-combo-skills/pull/20) (11 ธันวาคม 2026)
+> **ให้ AI คิดเรื่องตัวงาน ไม่ใช่คิดเรื่องว่าจะใช้ Combo อย่างไร**
 
-Repository ยังมีสอง installation profiles ที่ต้องแยกให้ชัด:
+## Combo ช่วยอะไร
 
-| Profile | Source | การติดตั้ง |
+ลองนึกถึงการขอให้ AI เพิ่มระบบบันทึก Draft อัตโนมัติในแอปเดิม งานไม่ได้จบเมื่อเห็นข้อความ “Saved” บนหน้าจอ แต่ข้อมูลต้องถูกบันทึกจริง เปิดใหม่แล้วยังอยู่ และไม่ทำลายข้อมูลที่มีอยู่
+
+| สิ่งที่ต้องการ | พฤติกรรมที่ Combo ออกแบบให้เกิด |
+| --- | --- |
+| ไม่ต้องสั่งทีละขั้น | เข้าใจงาน วางแผนเมื่อจำเป็น ลงมือ และตรวจผลตามขอบเขต |
+| ไม่เดาเจตนา | ค้นข้อเท็จจริงเอง ตัดสินใจเรื่องที่มอบหมาย ถามเฉพาะทางเลือกสำคัญของมนุษย์ |
+| ไม่ได้แค่ผลลัพธ์ที่ดูดี | สร้างกลไกจริง ตรวจพฤติกรรมด้วยหลักฐานที่ตรวจจับความผิดพลาดได้ |
+| ไม่แก้ปัญหาวนหรือทิ้งหนี้ | หาสาเหตุ แก้ที่เจ้าของกลไก รักษาโครงสร้างและความรู้ระหว่างทำงาน |
+| กลับมาทำงานต่อได้ | เก็บการตัดสินใจ งานที่เหลือ และหลักฐาน ณ จุดที่มีความหมาย |
+
+Combo เป็นชุด native skills, shared methods และ project practices ไม่ใช่โมเดล AI ใหม่หรือ workflow engine ที่เข้าควบคุมทุก Action ผลลัพธ์ยังขึ้นกับโมเดล เครื่องมือ สิทธิ์ และการตรวจสอบจริง
+
+## ใช้งานอย่างไร
+
+**สั่งงานตามปกติได้เลย** เมื่อใช้ profile Rework ที่ติดตั้งและตรวจสอบแล้ว ไม่ต้องเรียก Skill ทุกตัวหรือเขียน Prompt แบบพิเศษ
+
+| พิมพ์คำขอแบบนี้ | Agent ควรทำอะไร |
+| --- | --- |
+| “เพิ่มระบบ autosave ให้ Draft ทำจนเสร็จ” | เข้าใจ Design/Plan ตามความจำเป็น สร้างกลไก ตรวจพฤติกรรม |
+| “ออกแบบก่อน ยังไม่แก้โค้ด” | สำรวจ intent และกลไก จัดทำ Design/Spec ตามขอบเขต แล้วหยุด |
+| “หาสาเหตุ Draft หาย ยังไม่แก้” | Reproduce หาสาเหตุและรายงานหลักฐาน ไม่แก้ไฟล์โดยพลการ |
+| “ตรวจว่าของที่ทำตรงกับ Spec ไหม” | ตรวจ artifact, contract และหลักฐาน ไม่ถือว่ามีสิทธิ์แก้ |
+| “ทำต่อจากที่ค้างไว้” | ตรวจสถานะจริงและหลักฐานเดิม แล้วทำงานถัดไป |
+| “ช่วยเปรียบเทียบทางเลือก” | Research และประเมินทางเลือก โดยไม่บังคับ Engineering Lifecycle |
+
+### ใครตัดสินใจอะไร
+
+ตัวอย่าง autosave: หากยังไม่ได้กำหนดว่าจะจัดการ Draft ที่เปิดหลายอุปกรณ์อย่างไร และแต่ละทางเลือกส่งผลต่อข้อมูลผู้ใช้ Agent ควรเสนอทางเลือกให้มนุษย์ตัดสินใจ แต่รายละเอียดเชิงเทคนิคที่อยู่ในขอบเขตมอบหมาย เช่น วิธีจัดการ timer ที่เหมาะสม ให้ Agent ตรวจและเลือกเอง
+
+เมื่อเป้าหมายชัดเจนแล้ว ไม่ต้องขออนุมัติซ้ำทุก Task การขอ review, design-only หรือ diagnosis-only ก็ไม่ใช่การอนุญาตให้ implement หรือ publish
+
+<details>
+<summary><b>Native skills และการเรียกโดยตรง</b></summary>
+
+Rework มี 6 ทางเข้าที่รองรับ implicit discovery และ 5 ทางเข้าที่เป็น explicit-only
+
+| งาน | Entry |
+| --- | --- |
+| ออกแบบ / พัฒนา / refactor | [combo-engineering](rework/skills/combo-engineering/SKILL.md) |
+| หาสาเหตุ failure / regression | [combo-diagnose](rework/skills/combo-diagnose/SKILL.md) |
+| Review / verify / acceptance | [combo-assurance](rework/skills/combo-assurance/SKILL.md) |
+| Research / business analysis | [combo-research](rework/skills/combo-research/SKILL.md) |
+| อธิบายและพัฒนาความเข้าใจ | [combo-learning](rework/skills/combo-learning/SKILL.md) |
+| สร้างเอกสาร งานภาพ สื่อ | [combo-production](rework/skills/combo-production/SKILL.md) |
+| ค้น Method | [combo](rework/skills/combo/SKILL.md) |
+| จัดการ Project Knowledge | [combo-wiki](rework/skills/combo-wiki/SKILL.md) |
+| Retrospective | [combo-retro](rework/skills/combo-retro/SKILL.md) |
+| ปรับ Combo หรือ Skill | [combo-author](rework/skills/combo-author/SKILL.md) |
+| ติดตั้ง อัปเดต rollback | [combo-maintain](rework/skills/combo-maintain/SKILL.md) |
+
+เรียกโดยตรงได้ด้วย `$combo-engineering` ใน Codex หรือ `/combo-engineering` ใน Claude Code ตามการรองรับของ host คำขอภาษาธรรมชาติยังสามารถเข้าถึง Method ที่เกี่ยวข้องผ่าน Policy แม้ native entry เป็น explicit-only
+
+</details>
+
+## Process Model
+
+งานเล็กใช้ inspect → change → focused check งาน Engineering ที่ซับซ้อนใช้เส้นทางปกติด้านล่าง และข้ามส่วนที่พร้อมแล้วได้ทันที
+
+![Engineering process: understand, design, specify if needed, plan, realize task by task, assure; local hops and affected replan](docs/readme/engineering-process.svg)
+
+### ตัวอย่าง: เพิ่ม autosave ในแอปเดิม
+
+| Process | สิ่งที่เกิดขึ้นในงานตัวอย่าง |
+| --- | --- |
+| Understand | ตรวจวิธีเก็บ Draft เดิมและเงื่อนไขที่ผู้ใช้ต้องการ |
+| Design | ออกแบบ state, storage, lifecycle และ failure handling |
+| Specify | ระบุพฤติกรรมที่ต้องรักษา เช่น reload แล้วข้อมูลยังอยู่; ขอการตัดสินใจเมื่อจำเป็น |
+| Plan | แบ่งงานตามผลลัพธ์และ dependencies จริง |
+| Realize | เตรียม Task ถัดไป สร้างกลไก storage ตรวจ reload และ error cases |
+| Assure | ตรวจพฤติกรรมรวมบน surface จริง รวมถึงข้อจำกัดที่ยังพิสูจน์ไม่ได้ |
+
+หากทดสอบแล้ว Draft หาย Agent ใช้ Diagnosis เพื่อหาสาเหตุ อาจทดลองแยก hypothesis แล้วกลับไปแก้งานเดิม หากพบว่าการออกแบบ storage ผิดตั้งแต่ต้น จึงแก้ Design และ Plan เฉพาะส่วนที่ได้รับผลกระทบ ไม่เริ่มทุกอย่างใหม่
+
+การสร้างข้อความ “Saved” หรือ test ที่ตรวจแค่ข้อความนั้นไม่เพียงพอ ต้องมีหลักฐานว่ากลไกบันทึกและกู้ข้อมูลทำงานจริง ตัวอย่างนี้อธิบาย behavior ที่ออกแบบไว้ ไม่ใช่ผลการทดลอง Agent ที่รันแล้ว
+
+### 4 Loops — ไม่ใช่ 4 ขั้นตอน
+
+| Loop | หน้าที่ | เส้นทาง |
 | --- | --- | --- |
-| Legacy | [`skills/`](skills/) | ค่าเริ่มต้นของ installer เดิม: 15 native entries |
-| Rework | [`rework/`](rework/) | เลือก manifest โดยตรง: 11 native entries, 33 shared methods, 5 techniques |
+| Product | ทำให้ผลตรงเจตนา | Intent → Design → Realize → Accept |
+| Engineering | สร้างและปรับกลไกจากหลักฐาน | Observe → Hypothesize → Act → Verify → Adapt |
+| Continuity | ทำงานต่อข้าม Context | Checkpoint → Recover → Reconcile → Resume |
+| Improvement | ป้องกันปัญหาซ้ำ | Finding → Causal owner → Improve → Validate |
 
-การ Merge source ไม่ได้เปลี่ยน default installation และไม่ได้ติดตั้งลงเครื่องผู้ใช้โดยอัตโนมัติ Rework เป็น candidate สำหรับทดสอบ/ตรวจรับก่อนเปลี่ยน default หรือใช้งานจริงตามขอบเขตที่ได้รับอนุญาต
+Knowledge I/O, gardening, correction, capability engineering และ Git checkpoint เกิดระหว่างงานเมื่อมีเหตุผล Retro เป็นวงจรเฉพาะเมื่อพบปัญหาระดับวิธีทำงานหรือผู้ใช้ขอ ไม่ใช่พิธีหลังทุก bug
 
-## ทำงานอย่างไร
+Research, Learning, Production และ Assurance มีวงจรของตัวเอง ไม่ต้องผ่านขั้นตอนสร้าง Software ทุกงาน
 
-งานเล็กที่เข้าใจแล้วให้ตรวจส่วนที่เกี่ยวข้อง ลงมือ และตรวจผลโดยตรง งานขนาดใหญ่มีเส้นทางปกติตามประเภทงาน พร้อมเลือกใช้ Method เฉพาะเมื่อจำเป็น
+## Context Engineering & Agent Experience
 
-```mermaid
-flowchart TD
-    A[User intent] --> B[Understand]
-    B --> C[Design]
-    C --> D[Specify if needed]
-    D --> E[Plan]
-    E --> F[Prepare next ready task]
-    F --> G[Realize and verify]
-    G --> H[Update plan and evidence]
-    H -->|More ready work| F
-    H -->|Requested scope ready| I[Assure integrated outcome]
-    I --> J[Requested result]
-    G -. Local failure .-> K[Diagnosis or experiment]
-    K -. Continue task .-> G
-    I -. Invalid earlier premise .-> L[Revise affected design and plan]
-    L --> F
-```
+Agent ไม่ต้องอ่าน Spec, Wiki และ Plan ทั้งหมดซ้ำในทุก Task แต่ดึงข้อมูลที่เกี่ยวข้องกับงานถัดไปและรักษาข้อจำกัดข้ามระบบที่มีผลจริง
 
-เส้นทางนี้เป็น Engineering Process ไม่ใช่ checklist บังคับ เริ่มได้จากจุดที่งานค้างอยู่ ข้ามสิ่งที่พร้อมแล้ว ย้อนแก้เฉพาะส่วนที่เสียความถูกต้อง และหยุดเมื่อถึงขอบเขตที่ผู้ใช้ขอ งาน research, learning, production และ review มีวงจรของตัวเอง
+![Just-in-time context: human spec, plan, wiki and actual state provide the next task context; update only what changed](docs/readme/task-context.svg)
 
-### สี่วงจรที่ทำงานร่วมกัน
+กลับมาที่ autosave: Task สำหรับตรวจ reload ต้องรู้ contract ของ Draft, storage owner, state ที่ต้องรักษา และวิธีตรวจผลจริง ไม่จำเป็นต้องอ่านส่วนที่ไม่เกี่ยวข้องของทั้งโปรเจกต์ หาก storage contract เปลี่ยนจึง refresh ข้อมูลและ evidence ที่ได้รับผลกระทบ
 
-| Loop | กระบวนการ |
+Task Spec หรือ RTCC ใช้จัดข้อมูลเมื่อมีประโยชน์ ไม่ใช่ฟอร์มบังคับ ความรู้ที่ยังมีหลักฐานรองรับใช้ต่อได้ การจัดอายุ Context เป็นหลักการทำงาน ไม่ใช่คำสั่งลบ native context window
+
+### Project environment ที่ Agent ใช้ร่วมกัน
+
+| Artifact | ใช้ตอบคำถาม |
 | --- | --- |
-| Product | Intent → Design → Realize → Accept |
-| Engineering | Observe → Hypothesize → Act → Verify → Adapt |
-| Continuity | Checkpoint → Recover → Reconcile → Resume |
-| Improvement | Finding → Causal owner → Improve → Validate |
+| `.combo/INDEX.md` | ข้อมูลและเจ้าของแต่ละเรื่องอยู่ที่ไหน |
+| Human Spec | ระบบควรทำงานอย่างไร และอะไรเป็นเจตนาที่อนุมัติแล้ว |
+| Wiki | Agent ต้องรู้อะไรเพื่อทำงานและตัดสินใจ |
+| Plan / Work | ทำอะไรแล้ว เหลืออะไร และอะไรทำได้ต่อ |
+| Code / Evidence | กลไกและผลที่สังเกตได้จริงคืออะไร |
+| Capabilities | ใช้เครื่องมือใดเพื่อทำงานและตรวจผลอย่างมีประสิทธิภาพ |
 
-ไม่ใช่สี่ขั้นตอนที่ต้องรันเรียงกัน การดูแลความรู้, gardening, correction, capability engineering และ Git checkpoint เกิดในจังหวะงานจริงเมื่อมีประโยชน์ ส่วน retro ใช้เมื่อพบปัญหาระดับกระบวนการหรือผู้ใช้ขอ ไม่ใช่หลังทุก bug
+Rework ต้องมี INDEX ขั้นต่ำสำหรับ managed project ที่ได้รับอนุญาตให้เขียน ส่วนโฟลเดอร์อื่นและ artifacts สร้างเท่าที่ต้องใช้ โดยอ้าง canonical owner เดิมก่อน งาน read-only หรือคำถามทั่วไปไม่ต้อง bootstrap ระบบใหม่
 
-## ใช้งาน Rework
-
-สั่งงานตามปกติได้ทั้งภาษาไทยและอังกฤษ ไม่จำเป็นต้องจำชื่อ Method:
-
-| งาน | Native entry |
-| --- | --- |
-| ออกแบบระบบ พัฒนา feature หรือ refactor | [`combo-engineering`](rework/skills/combo-engineering/SKILL.md) |
-| วิเคราะห์ต้นเหตุของ bug หรือ regression | [`combo-diagnose`](rework/skills/combo-diagnose/SKILL.md) |
-| Review, verification และตรวจ acceptance | [`combo-assurance`](rework/skills/combo-assurance/SKILL.md) |
-| Research, technical inquiry และ business analysis | [`combo-research`](rework/skills/combo-research/SKILL.md) |
-| สร้างบทเรียนและพัฒนาความเข้าใจ | [`combo-learning`](rework/skills/combo-learning/SKILL.md) |
-| สร้างหรือแก้ไขเอกสาร งานภาพ และสื่อ | [`combo-production`](rework/skills/combo-production/SKILL.md) |
-
-อีก 5 entries เป็น explicit-only: [`combo`](rework/skills/combo/SKILL.md) สำหรับค้นเส้นทาง, [`combo-wiki`](rework/skills/combo-wiki/SKILL.md) สำหรับจัดการความรู้, [`combo-retro`](rework/skills/combo-retro/SKILL.md) สำหรับ retrospective, [`combo-author`](rework/skills/combo-author/SKILL.md) สำหรับปรับระบบ และ [`combo-maintain`](rework/skills/combo-maintain/SKILL.md) สำหรับดูแล installation
-
-เรียกโดยตรงได้ด้วย `$combo-engineering` ใน Codex หรือ `/combo-engineering` ใน Claude Code ตามการรองรับของ host; คำขอภาษาธรรมชาติที่ตรงกับงานสามารถเข้าถึง Method ผ่าน Policy ได้แม้ entry นั้นเป็น explicit-only
-
-ตัวอย่าง: “ออกแบบระบบนี้ก่อน ยังไม่ implement”, “ทำ feature นี้จนเสร็จและตรวจ behavior จริง”, “หาสาเหตุ bug ยังไม่แก้”, “ทำต่อจาก spec และ plan ที่มี”, “retro ว่าทำไม Agent ถึงแก้งานวนหลายรอบ”
-
-## Architecture และ Agent Experience (AX)
-
-- **[Policy](rework/POLICY.md):** ข้อกำหนดร่วมและพฤติกรรมต่อเนื่อง
-- **Native entries:** เส้นทางทำงานตามผลลัพธ์ที่ผู้ใช้ต้องการ
-- **[Method map](rework/skills/combo/SKILL.md):** Index + hopping เมื่อไม่รู้เส้นทาง ไม่ใช่ central controller
-- **[Shared methods](rework/skills/combo/methods/):** วงจรทำงานเชิงลึก รวม discovery/grilling, design, specification, planning, realization, diagnosis และ assurance
-- **[Techniques](rework/skills/combo/techniques/INDEX.md):** เปิดเฉพาะปัญหาที่ต้องการวิธีตรวจหรือความรู้เฉพาะทาง
-
-Context Engineering ใช้ความรู้เดิมที่ยังถูกต้อง ดึงเฉพาะข้อมูลที่ขาดหรือเปลี่ยน และเตรียม Task แบบ just-in-time จาก Plan, Spec, Wiki, source และ evidence ไม่สร้าง Task Spec/RTCC ใหม่เพื่อให้ครบพิธีกรรม ไม่อ้างว่าสั่งลบ native context ได้ด้วย prompt
-
-Behavioral engineering เน้นกลไกจริงที่ตอบสนองต่อ input/state/constraints, independent expectations, TDD เมื่อเหมาะสม, causal diagnosis และการตรวจผลจริง ไม่ hardcode เพื่อผ่านตัวอย่างหรือทำให้ test เขียวโดยลดมาตรฐาน
-
-Agent หลักหนึ่งตัวเป็นค่าเริ่มต้น ใช้ subcombo research/implement/verify หรือผู้ช่วยที่เก่งกว่าเมื่อคุณภาพ ความเสี่ยง หรือต้นทุนรวมคุ้มค่า ไม่บังคับ fan-out, model switch, tracker หรือ workflow engine
-
-## Project environment
-
-Rework ต้องมี `.combo/INDEX.md` ขั้นต่ำใน managed project ที่ได้รับอนุญาตให้เขียน ไม่สร้าง ecosystem ในงาน read-only หรือคำถามทั่วไป โครงสร้างอื่นเพิ่มตามความจำเป็นและใช้เอกสาร/เครื่องมือเดิมเป็น canonical owner ก่อน
+<details>
+<summary><b>ดูตัวอย่างโครงสร้างและ Architecture</b></summary>
 
 ```text
 .combo/
-  INDEX.md       # navigation and orientation
-  specs/         # human-readable design authority (or links)
-  wiki/          # agent-facing project knowledge
-  work/          # recoverable plan and progress
-  capabilities/  # validated project-specific tools
-  local/         # optional isolated scratch
+  INDEX.md
+  specs/         # Human design or links to existing specs
+  wiki/          # Grounded agent knowledge
+  work/          # Recoverable plans and progress
+  capabilities/  # Validated tools and methods
+  local/         # Optional isolated scratch
 ```
 
-Human Spec อธิบายเจตนาและกลไกให้มนุษย์ตรวจสอบ; Wiki สกัดความรู้ที่ Agent ต้องใช้; Plan เก็บงานที่พร้อมและที่เหลือ; code/evidence บอกสภาพจริง ไม่ใช่หลักฐานว่า design ได้รับอนุมัติแล้ว ไม่บังคับ folder ทั้งหมด, database, compiler หรือ session log
+ไม่บังคับโฟลเดอร์ทั้งหมด, database, compiler หรือ session log Spec เป็น design authority; code เป็น actual state; wiki เป็นความรู้ที่ตรวจสอบและแก้ไขได้; Git commit ไม่ใช่ design approval
 
-ดู [ecosystem](rework/skills/combo/methods/ecosystem.md), [knowledge I/O](rework/skills/combo/methods/wiki.md) และ [continuity](rework/skills/combo/methods/continuity.md)
+| Layer | หน้าที่ |
+| --- | --- |
+| [Policy](rework/POLICY.md) | ข้อกำหนดร่วมและพฤติกรรมต่อเนื่อง |
+| Native entries | เส้นทางปกติของงานแต่ละประเภท |
+| [Method map](rework/skills/combo/SKILL.md) | ค้นเส้นทางเมื่อไม่รู้ ไม่ใช่ central router |
+| [33 shared methods](rework/skills/combo/methods/) | วงจรเชิงลึกและ contextual hops |
+| [5 techniques](rework/skills/combo/techniques/INDEX.md) | วิธีเฉพาะปัญหาที่ต้องการ |
+
+Agent หลักหนึ่งตัวเป็นค่าเริ่มต้น ใช้ subcombo research/implement/verify หรือความช่วยเหลือที่เหมาะสมเมื่อคุณภาพ ความเสี่ยง หรือต้นทุนรวมคุ้มค่า ไม่บังคับ fan-out หรือเปลี่ยนโมเดลหลัก
+
+อ่าน [ecosystem](rework/skills/combo/methods/ecosystem.md), [wiki](rework/skills/combo/methods/wiki.md), [continuity](rework/skills/combo/methods/continuity.md) และ [design contract](rework/DESIGN.md)
+
+</details>
 
 ## ติดตั้งและทดลอง
 
-ใช้ installer เดิมที่มี ownership, receipt และ rollback ไม่ต้องติดตั้ง runtime ใหม่ ก่อนทดลอง Rework ให้ตรวจ migration, native discovery และสถานะ evidence ของ revision ที่จะใช้ เริ่มด้วย disposable home (แทนที่ path ตัวอย่างด้วย home สำหรับทดสอบ; Codex ต้องมี `.codex/config.toml`):
+**เลือก Profile ให้ตรงกับที่ต้องการก่อน** — Source ของ Process-guided Rework อยู่ใน main แล้ว ([PR #19](https://github.com/VVeb1250/my-combo-skills/pull/19), [PR #20](https://github.com/VVeb1250/my-combo-skills/pull/20), 11 ธันวาคม 2026) แต่ installer default ยังเป็น Legacy
+
+| | Legacy | Rework |
+| --- | --- | --- |
+| Source | [skills/](skills/) | [rework/](rework/) |
+| Native entries | 15 | 11 |
+| Installer | Default manifest | Explicit candidate manifest |
+| สถานะ | Profile เดิม | Candidate สำหรับตรวจรับก่อนเปลี่ยน default |
+
+การ Merge ไม่ได้ติดตั้งลงเครื่องผู้ใช้หรือพิสูจน์คุณภาพของ Agent โดยอัตโนมัติ
+
+### ทดลอง Rework ใน disposable home
+
+รันจาก repository root โดยแทน path ด้วย home สำหรับทดลองจริง ไม่ใช้ home ประจำ; Codex ต้องมี `.codex/config.toml` ใน home ทดลอง ตรวจ applicable migration/installer/native gates ก่อนใช้งานจริง
+
+<details open>
+<summary><b>Codex</b></summary>
+
+ตรวจแผนและรายการไฟล์ที่จะเปลี่ยนก่อน:
 
 ```sh
 python scripts/setup.py plan --home /path/to/disposable-home --manifest rework/install-manifest.json
+```
+
+เมื่อแผนถูกต้องและมีสิทธิ์ทดลองใน home นั้น:
+
+```sh
+python scripts/setup.py apply --home /path/to/disposable-home --manifest rework/install-manifest.json
+python scripts/setup.py verify --home /path/to/disposable-home --manifest rework/install-manifest.json
+```
+
+</details>
+
+<details>
+<summary><b>Claude Code</b></summary>
+
+```sh
 python scripts/setup-claude.py plan --home /path/to/disposable-home --manifest rework/claude-install-manifest.json
 ```
 
-รันจาก repository root ดู [integration and migration](rework/INTEGRATION.md) และ [maintenance](rework/skills/combo/methods/maintenance.md) ก่อน apply/verify/rollback; ใช้ manifest เดิมของ profile ที่เลือกตลอดการทดลอง ไม่สลับไป default โดยไม่ตั้งใจ Native recovery hooks เป็น opt-in และไม่เพิ่มสิทธิ์เอง
+หลังตรวจแผนและยืนยันขอบเขตทดลอง:
 
-สำหรับ legacy profile ให้ดู [README เดิมที่ตรึง revision](https://github.com/VVeb1250/my-combo-skills/blob/2ae9ef5d672288dcfa188ea31e832ae2f51c0f13/README.md), [Claude setup](adapters/claude/README.md) และ installer เดิม ชื่อ skill, workflow, project_kb และผล benchmark ในเอกสารเดิมเป็นของ legacy profile ไม่ใช่ Rework
+```sh
+python scripts/setup-claude.py apply --home /path/to/disposable-home --manifest rework/claude-install-manifest.json
+python scripts/setup-claude.py verify --home /path/to/disposable-home --manifest rework/claude-install-manifest.json
+```
 
-## Evidence และการทดสอบ
+</details>
 
-PR #19 บันทึกผล repository/outcome probes, candidate/installer integration และ native routing + compact/resume ของ Codex บน WSL และ Claude Code บน Windows ใน disposable profiles ที่ revision ก่อน PR #20; native smoke เป็น read-only case
+จากนั้นใช้ native host กับ profile ทดลอง ตรวจ discovery/invocation และเริ่ม session ใหม่ตาม host หาก verify ไม่ผ่านให้ตรวจ receipt และ drift ก่อนทำต่อ ไม่แก้ไฟล์หรือสิทธิ์เองแบบกว้าง ๆ ใช้ [integration and migration](rework/INTEGRATION.md) และ [maintenance](rework/skills/combo/methods/maintenance.md) สำหรับ rollback และ migration โดยใช้ manifest เดิมตลอด Native recovery hooks เป็น opt-in
 
-PR #20 เพิ่ม upstream fidelity, AX และ Process-guided Execution มีการตรวจ source และ static links ของ delta สุดท้าย 161 จุด; ไม่ได้นำผลทดสอบของ revision ก่อนหน้ามาอ้างว่า revision ล่าสุดผ่านแล้ว
+สำหรับ Legacy ให้ดู [README เดิมที่ตรึง revision](https://github.com/VVeb1250/my-combo-skills/blob/2ae9ef5d672288dcfa188ea31e832ae2f51c0f13/README.md) และ [Claude setup](adapters/claude/README.md) ชื่อ Skill และคำสั่ง ecosystem เดิมไม่ใช่ชุด Rework
 
-รัน structural/fixture และ installer integration suites จาก repository root:
+## Evidence — สิ่งที่ตรวจแล้วและยังไม่พิสูจน์
+
+| Revision | หลักฐาน |
+| --- | --- |
+| PR #19 | บันทึก repository/outcome probes, candidate/installer integration และ native routing + compact/resume บน Codex WSL และ Claude Code Windows ใน disposable profiles (native smoke แบบ read-only) |
+| PR #20 | Source review, upstream fidelity, AX และ Process-guided Execution; ตรวจ static links ของ delta สุดท้าย 161 จุด |
+| Latest behavioral acceptance | ยังไม่อ้างว่าผ่าน regression/native/matched evaluation ใหม่ หรือประหยัด tokens จริงจากการเปลี่ยนล่าสุด |
+
+รัน structural และ installer integration checks จาก repository root:
 
 ```sh
 python -B -m unittest discover -s rework/tests -v
 python -B -m unittest discover -s tests -p test_rework_integration.py -v
 ```
 
-ยังต้องตรวจผลของ revision ล่าสุดด้วย native activation/recovery/hard-stop และ matched agent evaluation เพื่อวัด actual outcome, context usage, rework, user intervention และ total cost ไม่ถือว่าการ Merge, จำนวน links หรือ metadata ที่ถูกต้องพิสูจน์ behavioral quality หรือ token savings
+ดู [evaluation protocol](rework/evals/README.md) และ [evidence status](rework/evals/STATUS.md) สำหรับข้อจำกัดและการทดสอบจริง การวัดควรดู actual accepted outcome, context usage, rework, user intervention และ total cost ไม่ใช่เพียงจำนวน tests หรือ skill invocations
 
 ## อ่านต่อ
 
-- [Rework overview](rework/README.md) และ [Human design contract](rework/DESIGN.md)
-- [Process interface review](rework/evals/PROCESS-INTERFACE.md), [AX refinement](rework/evals/AX-REFINEMENT.md)
-- [Source synthesis](rework/SOURCES.md), [targeted fidelity](rework/evals/TARGETED-FIDELITY.md), [automation fidelity](rework/evals/AUTOMATION-FIDELITY.md)
-- [Evaluation protocol](rework/evals/README.md), [evidence status](rework/evals/STATUS.md), [native adapters](rework/adapters/README.md)
+[Rework overview](rework/README.md) · [Human design contract](rework/DESIGN.md) · [Process interface](rework/evals/PROCESS-INTERFACE.md) · [AX refinement](rework/evals/AX-REFINEMENT.md)
 
-Legacy source provenance, historical A/B results และ licenses ยังเก็บไว้ใน repository และ [README เดิมที่ตรึง revision](https://github.com/VVeb1250/my-combo-skills/blob/2ae9ef5d672288dcfa188ea31e832ae2f51c0f13/README.md)
+พัฒนาจากกลไกของ Karpathy, Ponytail, Matt Pocock, ECC และ Lauren (pstack) โดยสกัด behavior ที่มีประโยชน์ ไม่บังคับโหลด source ทั้งหมด ดู [source synthesis](rework/SOURCES.md), [targeted fidelity](rework/evals/TARGETED-FIDELITY.md), [automation fidelity](rework/evals/AUTOMATION-FIDELITY.md) และ [native adapters](rework/adapters/README.md) สำหรับ provenance และขอบเขตการตรวจต้นฉบับ
