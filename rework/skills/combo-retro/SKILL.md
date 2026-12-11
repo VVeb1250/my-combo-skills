@@ -8,4 +8,4 @@ user-invocable: true
 
 # Retro
 
-Use [improvement](../combo/methods/improvement.md). Inspect the selected session and actual artifacts within authorization. Distinguish missing capability, discovery, activation, execution, environment and verification failures. Choose the smallest effective intervention and test against the original failure; do not install changes or access unrelated transcripts without authority.
+For explicit retrospective requests, use the selective retrospective section of [improvement](../combo/methods/improvement.md). Inspect the selected session and actual artifacts within authorization. Distinguish missing capability, discovery, activation, execution, environment and verification failures. Distinguish ordinary correction from process-level learning. Choose the smallest justified intervention, if any, and validate against the original failure; do not install changes or access unrelated transcripts without authority.

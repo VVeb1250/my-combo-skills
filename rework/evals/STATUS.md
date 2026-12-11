@@ -1,4 +1,8 @@
-# Current evidence
+# Evidence status
+
+**Current I5 candidate:** see [I5 observed checks](I5.md) and [integration audit](INTEGRATION-AUDIT.md). Reconstructed the complete 61-file PR18 `rework/` subtree with exact Git tree identity; baseline and integrated candidate pass the unchanged seven-test suite. Commander public fixture passes five tests. Full repository/installer, native activation/compaction and matched agent acceptance remain pending. No installed release. The older results below are historical.
+
+## Historical evidence
 
 Candidate checks: `python -B -m unittest discover -s rework/tests -v` passed (7 tests), including metadata, local links, method discoverability, static recovery hook command, selective technique discovery/no legacy catalog dependency, and baseline oracle discrimination. First pass rejected a semicolon in the static echo command; removed it, reran the check. Public fixture baseline: `cd rework/evals/fixtures/commander && python -B -m unittest discover -s tests -v` passed (5 tests). Independent oracle baseline passes and smoke/threshold target phases reject the unchanged baseline. The oracle also accepts synthetic corrected variants and rejects a manual-order regression. This is not a live agent result or host hook delivery test.
 
