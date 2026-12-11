@@ -1,0 +1,9 @@
+# Human-assisted execution
+
+Use when an authorized outcome needs a human-only action (access, physical interaction, private credential entry, confirmation, third-party UI or cutover), not for routine agent work. Inspect actual environment and current official instructions first; complete independent authorized steps yourself.
+
+Map current state, target state, ordered prerequisites, exact manual actions and outputs/destinations. Mark secrets, reversible steps, irreversible actions, checkpoints and observable success. Present the consequential choices and remaining human actions; obtain approval for irreversible or separately authorized effects. Do not invent UI paths or commands; identify uncertain steps and verify before relying on them.
+
+Choose concise instructions for a short task, or an interactive script/wizard when multiple manual steps benefit from it. Each stage shows progress, concrete URL or navigation, one action, what success looks like, and where captured data goes. Keep secrets in appropriate local secure input/storage; never print, log, commit, or ask for secrets in chat. Use scoped idempotent updates, inspect actual state before retries, protect existing data and configuration. Use native credential interfaces rather than broad permissions. Explicit confirmation gates precede irreversible effects, not after them.
+
+Validate scripts with syntax/static checks and isolated dummy inputs where possible; inspect every destination and stage dependency. Do not execute the human-only or consequential live flow on their behalf without authorization. Give exact invocation and safe recovery/cleanup; ephemeral by default, persist repeatable tooling only when useful and authorized. On return inspect actual resulting state, identify missing stages, continue at the next unresolved authorized action. An instruction or script existing is not proof of human completion. Hard stop overrides cleanup.
