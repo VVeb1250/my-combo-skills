@@ -8,11 +8,11 @@ user-invocable: true
 
 # Combo
 
-Navigation, not a workflow to execute. Choose the requested outcome's owner first; select local hops by what prevents progress. If already on the right route, stay there. Read a linked method when its condition applies; do not load this whole map again or walk every link.
+Use this index only when a route is unknown or explicitly requested. For substantial software changes, follow the [engineering progression](../combo-engineering/SKILL.md): understand, design, specify when needed, plan, realize, assure. For other work, start with its own process below. If you already know the needed method, read it directly and carry on; do not walk this map as a checklist.
 
-## Work owners and control
+## Start or continue the requested work
 
-- [Work control](methods/work.md): coordinated outcomes, blocked frontier, changed premises, local calls and selective invalidation.
+- [Work control](methods/work.md): materially changed premise/scope, blocked plan or difficult coordination; not routine task management.
 - [Intake](methods/intake.md): raw external issue/report/proposal; establish disposition and readiness.
 - [Alignment](methods/alignment.md): discover intent, domain and hidden decisions; [grilling](methods/grilling.md): unresolved consequential human choice or explicit interview.
 - [Design](methods/design.md): establish mechanism, structure and responsibilities; [specification](methods/specification.md): human-reviewable contract, gaps and approval.

@@ -8,6 +8,8 @@
 
 **Whole-system AX refinement:** see [AX refinement review](AX-REFINEMENT.md). Policy, navigation and selected method interfaces were refined against the current prompt corpus; proposed scenario checks and source-level observations are not measured agent behavior. Re-run existing suites and native/matched evaluation against the exact new revision.
 
+**Process-guided execution refinement:** see [process interface review](PROCESS-INTERFACE.md). This supersedes the previous routing-first agent-facing interface, not the underlying four-loop design. Source review and static checks only; no new native/behavioral results.
+
 ## Historical evidence
 
 Candidate checks: `python -B -m unittest discover -s rework/tests -v` passed (7 tests), including metadata, local links, method discoverability, static recovery hook command, selective technique discovery/no legacy catalog dependency, and baseline oracle discrimination. First pass rejected a semicolon in the static echo command; removed it, reran the check. Public fixture baseline: `cd rework/evals/fixtures/commander && python -B -m unittest discover -s tests -v` passed (5 tests). Independent oracle baseline passes and smoke/threshold target phases reject the unchanged baseline. The oracle also accepts synthetic corrected variants and rejects a manual-order regression. This is not a live agent result or host hook delivery test.

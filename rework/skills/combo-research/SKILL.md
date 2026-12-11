@@ -8,10 +8,8 @@ user-invocable: true
 
 # Research
 
-Frame the decision or question, resolve definitions and distinguish observed facts from inference. Prefer primary, current evidence where material; compare applicability and contradictory findings. Do not turn factual uncertainty into a user interview.
+Follow [research and decisions](../combo/methods/research.md): frame the question and decision, seek applicable primary evidence, compare alternatives and counterevidence, then synthesize the supported answer and limits. Investigate facts rather than interview the user about factual uncertainty.
 
-- [Research and decisions](../combo/methods/research.md): source evaluation, comparisons, business analysis and scoped synthesis.
-- [Experiment](../combo/methods/experiment.md): empirical claims needing comparable observations.
-- [Techniques](../combo/methods/expertise.md): specialized evidence or version-sensitive facts.
+If a conclusion depends on an empirical claim that available evidence cannot establish, use [experiment](../combo/methods/experiment.md); for version-sensitive or specialized questions use [techniques](../combo/methods/expertise.md). Return to the original question with the results.
 
-Stop at the requested deliverable. For durable project knowledge, synthesize consequential findings in its canonical location only when writes are authorized.
+Stop at the requested deliverable. Retain consequential project knowledge at its canonical location only when writes are authorized.

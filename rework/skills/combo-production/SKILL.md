@@ -8,10 +8,8 @@ user-invocable: true
 
 # Production
 
-Identify audience, intended use, source facts and fidelity constraints. Choose the native tool that produces the required artifact, not a convenient proxy. Inspect the actual result and refine consequential defects.
+Follow [production](../combo/methods/production.md): establish intent, audience, medium and fidelity constraints; explore when direction is uncertain; produce the actual artifact using the fitting native tool; inspect and refine consequential defects. Preserve source material, voice and required editability.
 
-- [Production](../combo/methods/production.md): writing, visual direction, artifact fidelity and verification.
-- [Assurance](../combo/methods/assurance.md): inspect rendered/current output rather than file existence.
-- [Techniques](../combo/methods/expertise.md): hard-to-observe domain or version-specific problems.
+Use [techniques](../combo/methods/expertise.md) for specialized or hard-to-observe problems, and [assurance](../combo/methods/assurance.md) when evidence of the actual outcome is missing. Apply the findings to the artifact, not a convenient proxy.
 
-Do not publish or contact recipients without applicable authority. Preserve the user's voice and source material.
+Stop at the requested artifact and report limits. Do not publish or contact recipients without applicable authority.
