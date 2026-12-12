@@ -1428,13 +1428,6 @@
       "result": "Applicable technique and limits"
     },
     {
-      "from": "DX",
-      "to": "ED",
-      "type": "hop",
-      "when": "Cause suggests invalid mechanism and authorized design needed",
-      "result": "Design intervention; diagnosis-only stops at finding"
-    },
-    {
       "from": "SP",
       "to": "I",
       "type": "hop",
@@ -1447,13 +1440,6 @@
       "type": "hop",
       "when": "Consequential technical mechanism missing",
       "result": "Mechanism design or gap"
-    },
-    {
-      "from": "SP",
-      "to": "XP",
-      "type": "hop",
-      "when": "Unsettled experience behavior changes binding contract",
-      "result": "Bounded experience result or work-level transfer"
     },
     {
       "from": "SP",
@@ -1629,13 +1615,6 @@
       "type": "write",
       "when": "Authorized bootstrap or material route/active work link changes",
       "result": "Update canonical root or generator; not every task"
-    },
-    {
-      "from": "PR",
-      "to": "CO",
-      "type": "hop",
-      "when": "Existing active work needs recovery",
-      "result": "Reconciled current focus"
     },
     {
       "from": "KN",
@@ -1832,6 +1811,90 @@
       "type": "hop",
       "when": "Runtime observation/control unavailable",
       "result": "Faithful operation"
+    },
+    {
+      "from": "SK",
+      "to": "EI",
+      "type": "direct",
+      "when": "Bounded implementation; exact actual mechanism and contract known",
+      "result": "Inspect baseline, make smallest complete change, verify; no full lifecycle"
+    },
+    {
+      "from": "SK",
+      "to": "CF",
+      "type": "direct",
+      "when": "Bounded expressive revision; direction and whole already established",
+      "result": "Inspect actual artifact and refine only affected quality"
+    },
+    {
+      "from": "SK",
+      "to": "XI",
+      "type": "direct",
+      "when": "Bounded interaction refinement; scenario and constraints known",
+      "result": "Observe actual interaction, refine and check"
+    },
+    {
+      "from": "SK",
+      "to": "XG",
+      "type": "direct",
+      "when": "Bounded gameplay/feel tuning within delegated design freedom",
+      "result": "Observe playable result, preserve binding pillars"
+    },
+    {
+      "from": "SK",
+      "to": "PD",
+      "type": "direct",
+      "when": "Bounded value assumption is already the requested question",
+      "result": "Ground that assumption; stop at decision"
+    },
+    {
+      "from": "SP",
+      "to": "XI",
+      "type": "hop",
+      "when": "Unsettled interaction behavior materially affects binding design",
+      "result": "Bounded scenario decision or unresolved issue; no independent full lifecycle"
+    },
+    {
+      "from": "SP",
+      "to": "XG",
+      "type": "hop",
+      "when": "Unsettled gameplay behavior materially affects binding design",
+      "result": "Bounded playable decision or hypothesis; no premature contract"
+    },
+    {
+      "from": "W",
+      "to": "RW",
+      "type": "read",
+      "when": "Existing coordinated work not yet recovered or frontier materially stale",
+      "result": "Use existing work owner, verify actual state before trusting statuses"
+    },
+    {
+      "from": "W",
+      "to": "PR",
+      "type": "hop",
+      "when": "Create/retire work or changed route needs root discoverability",
+      "result": "Expose existing work owner in root or generator; return to work"
+    },
+    {
+      "from": "F",
+      "to": "RA",
+      "type": "read",
+      "when": "New focus needs actual baseline, candidate or evidence not yet grounded",
+      "result": "Inspect relevant artifact/state and applicable observation only"
+    },
+    {
+      "from": "KN",
+      "to": "PR",
+      "type": "hop",
+      "when": "A new durable owner or changed route is not discoverable",
+      "result": "Update canonical navigation; no index churn for routine content"
+    },
+    {
+      "from": "CA",
+      "to": "PR",
+      "type": "hop",
+      "when": "New reusable capability needs discoverable route",
+      "result": "Expose canonical capability; return to operation"
     }
   ],
   "semantics": {
@@ -1846,5 +1909,5 @@
     "write": "durable change only under authority",
     "exit": "stop/report at requested scope"
   },
-  "common": "All active methods may directly use KS for material expertise gap, CA for missing faithful operation, I for material intent/authority gap, DX for unexplained observed failure, E for missing claim evidence, CO for costly interruption, and F/W for meaningful transfer/invalidation. These are conditional inherited links, never compulsory routing through F or an all-to-all graph. Each callee returns to its actual caller unless a material work-level transfer is required. Hard stop overrides every write."
+  "common": "All active methods may directly use KS for material expertise gap, CA for missing faithful operation, I for material intent/authority gap, DX for unexplained observed failure, E for missing claim evidence, CO for costly interruption, and F/W for meaningful transfer/invalidation. These are conditional inherited links, never compulsory routing through F or an all-to-all graph. Each callee returns to its actual caller unless a material work-level transfer is required. Hard stop overrides every write. A local call cannot inherit the callee's forward progression: e.g. ED called for feasibility returns a design finding, not EI; CD called for direction returns direction, not whole composition. Follow forward edges only when the caller's authorized question actually requires the next result. On re-entry of an active method for the same question, return the unresolved gap or transfer once rather than recurse. PR returns active work pointers to SK; SK owns the decision to resume through CO. I writes accepted intent; SP writes consequential contract at its existing owner; CO and W update the same work record. Direct entry paths bypass coordination, not authority/evidence."
 }
