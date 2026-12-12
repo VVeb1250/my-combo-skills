@@ -1,0 +1,9 @@
+# Area: Experience / interaction
+
+Proposed owner paths relative to rework/skills/combo/:
+- areas/experience/INDEX.md: route from scenario, mental model, discoverability, feedback, gameplay and feel.
+- areas/experience/interaction-design.md (new): meaningful human scenario -> model goals and what user can perceive/understand/do -> interaction candidate -> actual walkthrough -> causal refinement. Preserve identity and purposeful/protective friction; do not impose template. Agent simulation is provisional, not human validation.
+- areas/experience/game-design.md (new, composite domain): intended player experience -> mechanics/dynamics hypothesis -> faithful playable prototype -> play/observe -> adapt. Focus on playable loop, encounter or moment; use specialist knowledge for level design/game feel/economy, creative craft and engineering as needed. Automated success is not enjoyment. No separate game native entry initially.
+- Candidate combo-experience/SKILL.md native primary process: ground outcome -> choose interaction or playable design directly -> prototype/observe/refine -> production readiness if requested -> integrated evidence. Only when substantive interaction/gameplay design is the requested outcome or central unresolved question; existing bug fix remains engineering/diagnose.
+
+Focus: scenario or playable experience, not screen or feature inventory. Feedback: user-facing observation, actual input and state, human playtest/usability where needed. Hops: product/discovery for wrong premise, creative/art-direction or craft for visual hierarchy, engineering/design or implementation for mechanism, experiment for probe, capability for missing observation. Return to parent with grounded interaction/gameplay decision, evidence and limits. Do not claim user approval from model opinion.
