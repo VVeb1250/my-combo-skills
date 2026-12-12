@@ -5,7 +5,7 @@ description: Guide substantial project work, creation, interaction/game design, 
 
 # Combo
 
-Start with what the user wants now, the actual state and the authorized stopping point. Do not assume continuation merely because a project contains active work. Respect read-only/design-only scope, settled intent, constraints and latest stop. One main agent; do not load all areas.
+Start with what the user wants now, the actual state and the authorized stopping point. Do not assume continuation merely because a project contains active work. Respect read-only/design-only scope, settled intent, constraints and latest stop. One main agent; do not load all areas. Hard stop means no further actions, including writes and cleanup. Never invent approval, observation or tool results. Explicit read-only/review, learning, maintenance and known bounded edits take precedence over generic build routes. If a linked method is already active on the same question, return the gap or seek new evidence, not recursion. Preserve material decisions at their canonical owner before dependent work; retain important provisional hypotheses and observations in existing work, not established knowledge.
 
 If the needed step is already known and bounded, open its specific method directly or act with the existing grounded context. For substantial work select the first unsettled meaningful result, not an area based on artifact type or keyword. Follow the corresponding process below. Each process contains its own way of thinking and doing. Use local links only when their condition matters; return to the caller's question, not the entry. A useful result may need no further process.
 

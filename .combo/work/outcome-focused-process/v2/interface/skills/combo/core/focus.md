@@ -4,7 +4,7 @@ Use when a meaningful question changes, current context is noisy/stale, or prepa
 
 Name the current question and result at the natural scale: value assumption, whole composition, scenario, playable moment, mechanism, factual question or learner goal. Carry binding intent, scope, accepted direction and valid behavior as constraints; they need not become competing active objectives. Recover actual artifact/baseline and the observation surface that could change this decision. Retain only relevant claims; retrieve missing knowledge, not the whole wiki. Do not invent context eviction or use a token-count ritual.
 
-If several areas are genuinely coupled, keep one governing question and use bounded local expertise. If stale assumptions are driving a different objective, return to the work owner to revise affected frontier. If native context renewal has real value, checkpoint first where authorized, then use available host mechanisms; otherwise continue with a concise refreshed question. Do not lose current nuanced reasoning just to reset. Resume the known method with sufficient context.
+If several areas are genuinely coupled, keep one governing question and use bounded local expertise. If stale assumptions are driving a different objective, return the invalidation to the existing work owner rather than recursively invoking it. If called by work.md, give the finding back to that caller. If native context renewal has real value, checkpoint first where authorized, then use available host mechanisms; otherwise continue with a concise refreshed question. Do not lose current nuanced reasoning just to reset. Resume the known method with sufficient context.
 
 ## At the point of need
 
