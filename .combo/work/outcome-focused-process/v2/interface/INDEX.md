@@ -1,0 +1,12 @@
+# Combo v2.2 | authored process interface candidate
+
+Read [changes and audit status](DESIGN.md) first. [Agent entry](skills/combo/SKILL.md) is the proposed native interface. [Exact authored routes](routes.md), [graph inventory](graph.json) and [Explorer](explorer.html) reflect this candidate. Open [previous graph](../graph/INDEX.md) only for historical comparison, not current behavior.
+
+## Review by responsibility
+- Core: [core/work.md](skills/combo/core/work.md), [core/focus.md](skills/combo/core/focus.md), [core/intent.md](skills/combo/core/intent.md), [core/evidence.md](skills/combo/core/evidence.md)
+- Areas: [areas/product/PROCESS.md](skills/combo/areas/product/PROCESS.md), [areas/creative/PROCESS.md](skills/combo/areas/creative/PROCESS.md), [areas/experience/PROCESS.md](skills/combo/areas/experience/PROCESS.md), [areas/engineering/PROCESS.md](skills/combo/areas/engineering/PROCESS.md), [areas/inquiry/PROCESS.md](skills/combo/areas/inquiry/PROCESS.md), [areas/learning/PROCESS.md](skills/combo/areas/learning/PROCESS.md)
+- Shared: [shared/experiment.md](skills/combo/shared/experiment.md), [shared/diagnosis.md](skills/combo/shared/diagnosis.md), [shared/specification.md](skills/combo/shared/specification.md), [shared/expertise.md](skills/combo/shared/expertise.md), [shared/capability.md](skills/combo/shared/capability.md), [shared/domain-modeling.md](skills/combo/shared/domain-modeling.md), [shared/wayfinding.md](skills/combo/shared/wayfinding.md), [shared/stakeholder.md](skills/combo/shared/stakeholder.md), [shared/grilling.md](skills/combo/shared/grilling.md), [shared/human-assisted.md](skills/combo/shared/human-assisted.md), [shared/delivery.md](skills/combo/shared/delivery.md)
+- Environment: [environment/project.md](skills/combo/environment/project.md), [environment/knowledge.md](skills/combo/environment/knowledge.md), [environment/continuity.md](skills/combo/environment/continuity.md), [environment/git.md](skills/combo/environment/git.md), [environment/improvement.md](skills/combo/environment/improvement.md), [environment/maintenance.md](skills/combo/environment/maintenance.md)
+- Techniques: [techniques/INDEX.md](skills/combo/techniques/INDEX.md)
+
+Next session: read DESIGN.md and current entry/area, compare the exact old guarantees and run design-level AX/behavior audit. Runtime remains unchanged. Current authority and actual branch govern.

@@ -1,3 +1,5 @@
+**Current review candidate: [v2.2 authored process interface](interface/INDEX.md).** Earlier v2.1 graph is historical; the authored MD links now govern design review.
+
 # Focus-first redesign v2 | current candidate
 
 Status: design proposal, supersedes v0.1 as the preferred *review candidate*, not accepted runtime policy. User correction: upgrade does not mean preserving existing architecture; rework entry, process, MD ownership and persistent environment where justified. Baseline remains Rework at 7611a7f. Main, installed skills and manifests unchanged. v0.1 remains historical comparison.

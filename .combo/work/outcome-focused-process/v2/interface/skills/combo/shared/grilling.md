@@ -1,0 +1,3 @@
+# Resolve consequential human-owned decision
+
+Use only when consequential human-owned choices remain after grounding or user explicitly asks for grilling. Explore the decision frontier proactively: alternatives, representative/contrasting scenarios, dependencies, tradeoffs and implications. Decide facts through inquiry, delegated choices locally, and ask human-owned choices in useful order; avoid asking what can be resolved from available evidence. Offer recommendation where appropriate without substituting it for approval. Reconcile each answer into existing decision map; continue until needed decisions are settled or user stops. Do not turn into ritual on routine tasks. Return actual choice, scope/freedom and remaining gap; no implementation authority implied.

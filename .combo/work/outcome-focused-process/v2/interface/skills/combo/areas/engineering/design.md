@@ -1,0 +1,17 @@
+# Mechanisms, responsibilities, interfaces, invariants
+
+Establish intended outcome, affected boundary, actual system and what must remain valid. Model entities, identity, state/lifetimes, ownership, interfaces, ordering, data/access patterns and invariants; trace representative and failure scenarios. Choose needed design depth: concept, system responsibilities, causal mechanism or technical details that materially affect behavior. Descend when plausible implementations would produce different required results; do not specify irrelevant internals.
+
+Explore materially different approaches only when correctness, experience, performance, cost or lifecycle changes decision. Trace input/state/constraints to transformation/decision and actual output/consumer. Compose responsibilities across affected owners and check failure, migration, compatibility, lifecycle and integration. Challenge a plausible shortcut or contradictory scenario. Do not silently reduce accepted experience for coding convenience. Establish consequential binding contracts before dependent production, not for every reversible experiment. Return the mechanism or gap when called locally; only continue to implementation if actual caller scope requires authorized realization.
+
+## At the point of need
+
+- Domain meaning/relationships determine mechanism: [shared/domain-modeling.md](../../shared/domain-modeling.md). Ground semantics, not invented fields
+- Technical/domain knowledge gap changes design: [shared/expertise.md](../../shared/expertise.md). Acquire applicable practice
+- Feasibility or actual mechanism uncertain: [shared/experiment.md](../../shared/experiment.md). Discriminating probe
+- Consequential binding design/contract or authorized change needed: [shared/specification.md](../../shared/specification.md). Reviewable contract; unresolved blocks dependent realization
+- Bounded intended interaction question: [areas/experience/interaction.md](../experience/interaction.md). Return scenario decision
+- Bounded gameplay behavior question: [areas/experience/gameplay.md](../experience/gameplay.md). Return playable hypothesis or decision
+- Bounded expressive requirement changes mechanism: [areas/creative/direction.md](../creative/direction.md). Return direction constraint
+- Versioned callers or persistent state require migration design: [techniques/contract-migration.md](../../techniques/contract-migration.md). Establish transition, compatibility, recovery
+- Mechanism ready and active scope includes authorized build: [areas/engineering/implementation.md](implementation.md). Realize actual behavior

@@ -1,0 +1,508 @@
+# Authored interface routes v2.2
+
+Derived from actual draft MD links, not a separate runtime router. Local hops return to the actual caller. Read/write edges name canonical project owners. See [INDEX](INDEX.md).
+
+## POL | POLICY.md (profile root)
+
+Host invariants only; authority, actual outcome, single agent
+
+- START → SK (SKILL.md): Explicit invocation or relevant substantial managed work. Start or resume; unrelated simple requests remain native.
+
+## SK | SKILL.md
+
+Native bootstrap, direct entry and resume
+
+- HOP → PR (environment/project.md): Managed project first entry, root or owner not established. Orient to actual project; return relevant owner pointers.
+- HOP → CO (environment/continuity.md): Current request continues previous work and context or side effects are uncertain. Recover active method and actual state; resume it directly.
+- HOP → I (core/intent.md): Consequential intent or authority still unclear after checking existing sources. Resolve the bounded decision or blocker.
+- FORWARD → W (core/work.md): Several meaningful results, dependencies or major uncertainty require coordination. Choose next ready focus; do not require a plan for bounded work.
+- DIRECT → PP (areas/product/PROCESS.md): The unresolved result is value, opportunity, or viability. Use the product process.
+- DIRECT → CP (areas/creative/PROCESS.md): The unresolved result is expression, identity, composition, or artifact quality. Use the creative process.
+- DIRECT → XP (areas/experience/PROCESS.md): The unresolved result is human interaction or playable experience. Use the experience process.
+- DIRECT → EP (areas/engineering/PROCESS.md): The unresolved result is software behavior or technical structure. Use the engineering process.
+- DIRECT → QP (areas/inquiry/PROCESS.md): The requested result is a grounded answer or factual decision. Use inquiry.
+- DIRECT → LP (areas/learning/PROCESS.md): The requested result is understanding or skill transfer. Use learning.
+- DIRECT → EI (areas/engineering/implementation.md): Exact behavior/mechanism known and a bounded edit is authorized. Inspect, implement and verify directly.
+- DIRECT → CF (areas/creative/craft.md): Direction and composition already established; bounded artifact revision. Inspect and refine only affected quality.
+- DIRECT → XI (areas/experience/interaction.md): Known interaction scenario needs bounded revision. Observe and refine actual scenario.
+- DIRECT → XG (areas/experience/gameplay.md): Known gameplay question or tuning within delegated scope. Observe actual play and adjust.
+- DIRECT → DX (shared/diagnosis.md): Explicit causal diagnosis or investigation only. Return findings without unauthorized repair.
+- DIRECT → E (core/evidence.md): Explicit review or verification only. Return supported findings and limits.
+- DIRECT → KN (environment/knowledge.md): Explicit wiki/knowledge work. Retrieve or reconcile the authorized canonical owner.
+- DIRECT → IM (environment/improvement.md): Explicit retro, improvement or skill authoring. Run only the relevant improvement branch.
+- DIRECT → MA (environment/maintenance.md): Explicit install, migration or rollback. Work within authorized environment scope.
+- DIRECT → DE (shared/delivery.md): Explicit handoff or publication. Verify authority and actual delivery.
+- EXIT → END (Stop / report): Requested scope is satisfied, user stops, or no independent authorized progress remains. Report actual outcome, evidence and remaining limits; do not imply delivery.
+
+## W | core/work.md
+
+Coordinate meaningful results, choose next focus, integrate and selectively invalidate
+
+- FORWARD → PP (areas/product/PROCESS.md): The unresolved result is value, opportunity, or viability. Use the product process.
+- FORWARD → CP (areas/creative/PROCESS.md): The unresolved result is expression, identity, composition, or artifact quality. Use the creative process.
+- FORWARD → XP (areas/experience/PROCESS.md): The unresolved result is human interaction or playable experience. Use the experience process.
+- FORWARD → EP (areas/engineering/PROCESS.md): The unresolved result is software behavior or technical structure. Use the engineering process.
+- FORWARD → QP (areas/inquiry/PROCESS.md): The requested result is a grounded answer or factual decision. Use inquiry.
+- FORWARD → LP (areas/learning/PROCESS.md): The requested result is understanding or skill transfer. Use learning.
+- HOP → F (core/focus.md): Changing question or context makes relevant grounding unclear or context interference costly. Prepare or renew working context; return to selected process.
+- HOP → I (core/intent.md): Material intent, scope, freedom or authority unresolved. Resolve the human-owned choice or record the dependency.
+- HOP → WF (shared/wayfinding.md): Unclear how to navigate a large decision space. Return a viable next question and affected dependencies.
+- HOP → E (core/evidence.md): Material acceptance claim lacks matching proof. Acquire only missing evidence or state limit.
+- HOP → CO (environment/continuity.md): Meaningful focus change, interruption or recovery cost warrants checkpoint. Preserve current frontier and next action, reuse work record.
+- HOP → PR (environment/project.md): New/retired work or owner route changed. Expose canonical work or owner from index.
+- READ → RW (.combo/work/<work>/WORK.md): Existing frontier not yet grounded or materially stale. Read the existing work owner, reconcile actual state.
+- WRITE → RW (.combo/work/<work>/WORK.md): New substantial work, material transfer, invalidation, finish or blocker. Update same work owner; do not log routine actions.
+- EXIT → END (Stop / report): Requested scope is satisfied, user stops, or no independent authorized progress remains. Report actual outcome, evidence and remaining limits; do not imply delivery.
+
+## F | core/focus.md
+
+Selective context refresh and preparation for costly/unclear focus changes
+
+- HOP → KN (environment/knowledge.md): Missing or stale project claim changes this decision. Read narrow canonical sections and actual sources.
+- HOP → I (core/intent.md): Accepted constraints or authority unclear. Resolve only consequential gap.
+- READ → RA (Actual artifacts / tests / evidence / Git): Actual baseline/observation not yet grounded. Inspect relevant real artifact or state.
+- HOP → CO (environment/continuity.md): Expensive loss or authorized context transition. Checkpoint recoverable work and actual state.
+- TRANSFER → W (core/work.md): Governing objective or material dependency changed. Reconcile affected work; do not restart unrelated results.
+
+## I | core/intent.md
+
+Resolve and preserve purpose, direction, authority, delegated freedom
+
+- HOP → QP (areas/inquiry/PROCESS.md): Factual uncertainty changes interpretation. Ground evidence; do not ask user for lookup facts.
+- HOP → ST (shared/stakeholder.md): Knowledge genuinely held by another stakeholder. Return actual answer or gap.
+- HOP → GR (shared/grilling.md): Consequential human-owned decision remains or explicit grilling requested. Obtain decision or record blocked dependency.
+- HOP → DM (shared/domain-modeling.md): Meaning or domain boundary determines intent. Ground semantics and scenarios.
+- HOP → SP (shared/specification.md): Reviewable material binding design is required and caller has not already requested a local spec decision. Prepare contract; do not recurse on same question.
+- READ → RS (.combo/intent/ or existing spec/GDD/Art Bible): Existing intent affects decision. Read accepted scope and revision.
+- WRITE → RS (.combo/intent/ or existing spec/GDD/Art Bible): Material settled intent/direction/freedom within actual authority. Write canonical owner before dependent work.
+
+## E | core/evidence.md
+
+Claim-matching evidence, review, local/integrated acceptance
+
+- READ → RA (Actual artifacts / tests / evidence / Git): Claim needs actual revision, artifact, result or prior evidence. Read primary state and applicable evidence.
+- HOP → TR (techniques/runtime-verification.md): Repeatable real user path/state observation needed. Use actual runtime; return observations and limits.
+- HOP → TV (techniques/spatial-verification.md): Spatial geometry/contact/motion is consequential. Inspect actual spatial surfaces and contrast cases.
+- HOP → TF (techniques/formal-verification.md): Invariant needs proof beyond examples. Scoped proof; model assumptions not runtime proof.
+- HOP → TB (techniques/benchmark.md): Measured performance/cost comparison matters. Comparable measurement.
+- HOP → TE (techniques/evaluation-validity.md): Evaluation metric, leakage or comparison validity uncertain. Establish valid evaluation design.
+- HOP → CA (shared/capability.md): Required surface is unavailable or costly to observe faithfully. Acquire actual observation capability.
+- HOP → DX (shared/diagnosis.md): Unexplained contradiction needs causal finding. Return cause/limits; authorized owner repairs.
+- WRITE → RA (Actual artifacts / tests / evidence / Git): Consequential new evidence needed later. Preserve claim, subject/revision, conditions, actual observation and limits.
+
+## PP | areas/product/PROCESS.md
+
+Product discovery: opportunity, critical assumption and value decision
+
+- HOP → ST (shared/stakeholder.md): Need actual stakeholder evidence. Ground observed behavior or explicitly missing data.
+- HOP → QP (areas/inquiry/PROCESS.md): Factual/market/domain question changes assumption. Return primary evidence and applicability.
+- HOP → EX (shared/experiment.md): Critical assumption needs empirical probe. Observe a bounded test; interpret here.
+- HOP → XI (areas/experience/interaction.md): Bounded usability uncertainty affects value. Return interaction finding, not whole experience lifecycle.
+- HOP → ED (areas/engineering/design.md): Bounded feasibility question affects value. Return feasible mechanism/constraint, not build.
+- HOP → I (core/intent.md): Human-owned product tradeoff unresolved. Resolve decision or blocker.
+- HOP → KN (environment/knowledge.md): Grounded reusable domain finding would matter later. Preserve evidence with limits.
+- TRANSFER → W (core/work.md): Material premise invalidated or substantive new result is needed in coordinated work. Return product decision and affected frontier.
+
+## CP | areas/creative/PROCESS.md
+
+Expressive artifact progression; choose current unresolved quality
+
+- FORWARD → CD (areas/creative/direction.md): Expressive direction unresolved or actual evidence undermines it. Establish meaningful thesis.
+- FORWARD → CC (areas/creative/composition.md): Direction sufficient but whole relations unresolved. Create coherent whole candidate.
+- FORWARD → CF (areas/creative/craft.md): Direction and whole established or local revision requested. Realize, inspect and refine actual artifact.
+- HOP → QP (areas/inquiry/PROCESS.md): Material content/factual uncertainty changes communication. Ground claims.
+- HOP → KS (shared/expertise.md): Specific medium practice or specialist is missing. Discover only applicable guidance.
+- HOP → E (core/evidence.md): Material artifact fidelity or integrated claim needs additional evidence. Get scoped proof or report human judgment pending.
+- TRANSFER → W (core/work.md): Coherent expressive result or substantial different quality objective is ready. Return result, constraints, candidate refs and limits.
+
+## CD | areas/creative/direction.md
+
+Subject-grounded identity and expressive thesis
+
+- HOP → CS (areas/creative/search.md): Underdetermined direction, first-candidate fixation or shallow alternatives. Explore genuinely different concepts and return rationale.
+- HOP → I (core/intent.md): Binding reference conflict or consequential human-owned taste choice. Resolve within actual authority.
+- FORWARD → CC (areas/creative/composition.md): Direction sufficiently coherent and current scope requires realizing whole composition. Externalize the whole.
+- HOP → KN (environment/knowledge.md): Material grounded expressive lesson is useful in future. Preserve evidence/limits; not a universal style rule.
+
+## CS | areas/creative/search.md
+
+Explore distinct organizing principles; escape fixation
+
+- HOP → EX (shared/experiment.md): Real candidates are needed to distinguish competing ideas. Produce comparable evidence; selection remains with creative caller.
+- HOP → KS (shared/expertise.md): A specific unfamiliar medium or reference gap restricts search. Ground practical stimulus and applicability.
+
+## CC | areas/creative/composition.md
+
+Whole-first structure, hierarchy, relationships
+
+- HOP → CS (areas/creative/search.md): Structural options are superficial or need a different organizing principle. Explore alternatives without abandoning settled constraints.
+- HOP → EX (shared/experiment.md): Materially different layouts/sequences require actual comparison. Compare faithful whole candidates.
+- REVISIT → CD (areas/creative/direction.md): Actual composition contradicts the expressive premise. Reframe affected direction, respecting authority.
+- FORWARD → CF (areas/creative/craft.md): Whole sufficiently coherent and current scope includes detailed realization. Refine actual craft.
+
+## CF | areas/creative/craft.md
+
+Realize and refine medium-specific quality; grounded critique
+
+- REVISIT → CC (areas/creative/composition.md): Whole relationships or hierarchy cause the deficit. Correct whole before detail; return when useful.
+- REVISIT → CD (areas/creative/direction.md): Actual evidence undermines expressive thesis. Reframe only affected direction.
+- HOP → KS (shared/expertise.md): Specific craft or critique knowledge is missing. Find applicable expert practice, not generic design advice.
+- HOP → CA (shared/capability.md): Cannot create or perceive actual artifact faithfully. Acquire native tool or faithful observation.
+- HOP → XI (areas/experience/interaction.md): Bounded interaction/discoverability issue blocks expressive result. Return actual scenario finding.
+- HOP → EI (areas/engineering/implementation.md): Bounded working mechanism is necessary for current artifact/probe and authorized. Implement and observe real behavior; return to craft.
+- HOP → E (core/evidence.md): Required visual parity, functional or human claim lacks evidence. Obtain scoped proof or state limit.
+
+## XP | areas/experience/PROCESS.md
+
+Human/player experience progression
+
+- FORWARD → XI (areas/experience/interaction.md): Human workflow, mental model, action/feedback or recovery is the governing question. Use scenario-based design.
+- FORWARD → XG (areas/experience/gameplay.md): Player dynamics, meaningful choices, game feel or playable experience is the governing question. Use playcentric design.
+- HOP → E (core/evidence.md): Actual interaction/play claim requires matching verification. Get scoped evidence; human validation distinct.
+- TRANSFER → W (core/work.md): Substantial new outcome or invalid premise needs coordination. Transfer with actual evidence and affected constraints.
+
+## XI | areas/experience/interaction.md
+
+Mental model, scenario, action/feedback/recovery
+
+- HOP → EX (shared/experiment.md): Uncertain interaction model requires a prototype or discriminating test. Observe the actual scenario.
+- HOP → TR (techniques/runtime-verification.md): Need repeatable actual path/state/recovery walkthrough. Drive actual interface; inspect relevant user-visible channel.
+- HOP → CF (areas/creative/craft.md): Bounded visual hierarchy or feedback deficit causes scenario failure. Refine actual artifact while preserving scenario.
+- HOP → ED (areas/engineering/design.md): Bounded mechanism or feasibility issue affects interaction. Return design constraint or option.
+- HOP → PP (areas/product/PROCESS.md): Value premise rather than interface may be wrong; bounded question. Ground assumption; substantial change transfers through work.
+- HOP → KS (shared/expertise.md): Specific interaction/accessibility domain expertise missing. Acquire applicable guidance.
+- HOP → E (core/evidence.md): Claim requires additional accessibility, behavior or human evidence. Obtain appropriate proof or state limits.
+
+## XG | areas/experience/gameplay.md
+
+Player fantasy, dynamics, choices, game feel
+
+- HOP → EX (shared/experiment.md): Dynamics, economy, balance or feel hypothesis needs empirical playable probe. Observe real play or simulation; interpret here.
+- HOP → ED (areas/engineering/design.md): Bounded mechanism feasibility blocks probe. Return mechanism or constraints.
+- HOP → EI (areas/engineering/implementation.md): Minimal actual playable implementation needed and authorized. Create faithful probe, not production by default.
+- HOP → CF (areas/creative/craft.md): Visual/audio/motion craft required for faithful feel or readability. Refine feedback, then return to gameplay question.
+- HOP → KS (shared/expertise.md): Specialist game/domain practice missing. Find applicable knowledge, not a generic mechanic list.
+- HOP → I (core/intent.md): Changing binding pillars or consequential human-owned tradeoff. Resolve scope and authority.
+- HOP → E (core/evidence.md): Actual play or behavior claim needs scoped evidence. Distinguish simulation, playthrough and human enjoyment.
+
+## EP | areas/engineering/PROCESS.md
+
+Actual software behavior progression
+
+- FORWARD → ED (areas/engineering/design.md): Mechanism, responsibilities, interface or structural design unresolved. Establish real mechanism.
+- FORWARD → EI (areas/engineering/implementation.md): Contract and mechanism sufficiently established; construction authorized. Implement and observe.
+- FORWARD → EA (areas/engineering/architecture.md): Architecture survey requested or substantial cross-module friction. Trace actual structural ownership.
+- FORWARD → EG (areas/engineering/gardening.md): Authorized maintenance with valid behavior pinned. Make justified structural change.
+- HOP → E (core/evidence.md): Material acceptance or integrated behavior proof missing. Get actual evidence.
+- TRANSFER → W (core/work.md): New governing quality question or materially invalidated dependency. Reconcile affected work only.
+
+## ED | areas/engineering/design.md
+
+Mechanisms, responsibilities, interfaces, invariants
+
+- HOP → DM (shared/domain-modeling.md): Domain meaning/relationships determine mechanism. Ground semantics, not invented fields.
+- HOP → KS (shared/expertise.md): Technical/domain knowledge gap changes design. Acquire applicable practice.
+- HOP → EX (shared/experiment.md): Feasibility or actual mechanism uncertain. Discriminating probe.
+- HOP → SP (shared/specification.md): Consequential binding design/contract or authorized change needed. Reviewable contract; unresolved blocks dependent realization.
+- HOP → XI (areas/experience/interaction.md): Bounded intended interaction question. Return scenario decision.
+- HOP → XG (areas/experience/gameplay.md): Bounded gameplay behavior question. Return playable hypothesis or decision.
+- HOP → CD (areas/creative/direction.md): Bounded expressive requirement changes mechanism. Return direction constraint.
+- HOP → TM (techniques/contract-migration.md): Versioned callers or persistent state require migration design. Establish transition, compatibility, recovery.
+- FORWARD → EI (areas/engineering/implementation.md): Mechanism ready and active scope includes authorized build. Realize actual behavior.
+
+## EI | areas/engineering/implementation.md
+
+Implement and check real behavioral slices
+
+- HOP → ED (areas/engineering/design.md): Necessary mechanism or ownership remains unresolved. Resolve bounded design before dependent build.
+- HOP → DX (shared/diagnosis.md): Unexplained failure, regression or plausible shortcut. Return causal finding; repair at actual owner.
+- HOP → EX (shared/experiment.md): Mechanism feasibility or emergent behavior needs probe. Observe real outcome.
+- HOP → EG (areas/engineering/gardening.md): Owned obsolete complexity impedes real mechanism. Perform justified cleanup preserving valid behavior.
+- HOP → E (core/evidence.md): Consequential public/independent evidence missing. Claim-matching evidence; do not weaken valid gate.
+- HOP → GI (environment/git.md): Meaningful coherent checkpoint or risky isolation is authorized. Preserve actual state.
+- HOP → KN (environment/knowledge.md): Established mechanism, failure mode or ownership changed materially. Reconcile canonical project knowledge.
+- TRANSFER → W (core/work.md): Earlier binding premise/dependency invalidated. Reopen affected work and evidence only.
+
+## EG | areas/engineering/gardening.md
+
+Remove disproven/obsolete owned complexity, preserve behavior
+
+- HOP → EA (areas/engineering/architecture.md): Cross-module ownership/dependency friction not yet understood. Survey only the affected seam.
+- HOP → ED (areas/engineering/design.md): Structural change needs consequential design decision. Ground mechanism/transition.
+- HOP → E (core/evidence.md): Equivalence or affected behavior not established. Independent proof and actual caller checks.
+
+## EA | areas/engineering/architecture.md
+
+Survey ownership/locality/seams across modules
+
+- FORWARD → ED (areas/engineering/design.md): Evidence supports a scoped intervention and design is authorized. Design responsible mechanism.
+- HOP → TM (techniques/contract-migration.md): Independent deployed callers or persistent data create migration risk. Ground transition constraints.
+- HOP → E (core/evidence.md): Structural safety claim needs discriminating proof. Verify actual dependency risk.
+
+## QP | areas/inquiry/PROCESS.md
+
+Question, evidence, competing explanations, synthesis
+
+- HOP → KS (shared/expertise.md): Specific expert practice or specialized knowledge gap. Retrieve applicable guidance.
+- HOP → ST (shared/stakeholder.md): Evidence held by stakeholder. Actual answer or limitation.
+- HOP → DM (shared/domain-modeling.md): Domain semantics undermine interpretation. Ground terms and relationships.
+- HOP → EX (shared/experiment.md): Available sources cannot resolve an empirical question and probe authorized. Observe actual result.
+- HOP → KN (environment/knowledge.md): Grounded reusable result matters to later work. Persist source, applicability and limits.
+
+## LP | areas/learning/PROCESS.md
+
+Teach, practice, transfer; adapt to learner
+
+- HOP → KS (shared/expertise.md): Specific pedagogy or topic knowledge missing. Find applicable expert practice.
+- HOP → QP (areas/inquiry/PROCESS.md): Factual claim or mechanism needs grounding. Return evidence-backed explanation.
+- HOP → CF (areas/creative/craft.md): Bounded teaching artifact needs expressive/visual craft. Refine actual artifact without losing learning goal.
+- TRANSFER → W (core/work.md): Substantial separate artifact/experience result needed. Coordinate next focus within requested scope.
+
+## EX | shared/experiment.md
+
+Faithful bounded probe or candidate comparison
+
+- HOP → CA (shared/capability.md): Cannot create or observe faithful probe. Acquire actual operation.
+- HOP → GI (environment/git.md): Risky candidate or competing implementations need isolation. Preserve owned baseline and side-effect isolation.
+- HOP → EI (areas/engineering/implementation.md): Probe requires bounded real mechanism and authorized construction. Create actual prototype; return, not production progression.
+- HOP → TB (techniques/benchmark.md): Comparable measured performance/cost is consequential. Run valid measurement.
+- HOP → TE (techniques/evaluation-validity.md): Comparator/criteria or metric validity uncertain. Repair evaluation design.
+- WRITE → RA (Actual artifacts / tests / evidence / Git): Consequential experiment evidence needed later. Persist actual observation and references, conditions and limits.
+
+## DX | shared/diagnosis.md
+
+Causal finding without repair ownership
+
+- HOP → EX (shared/experiment.md): Competing causes need discriminating probe. Observe real difference.
+- HOP → CA (shared/capability.md): Actual failure cannot be faithfully observed. Acquire observation channel.
+- HOP → KS (shared/expertise.md): Specialist causal knowledge needed. Find applicable method.
+- HOP → E (core/evidence.md): Failure may be in verifier or claim. Compare independent expectation and real surface.
+
+## SP | shared/specification.md
+
+Reviewable material design/contract and authority
+
+- HOP → I (core/intent.md): Material human-owned intent or authority unresolved. Resolve bounded choice; if caller is intent, do not recurse on same question.
+- HOP → ED (areas/engineering/design.md): Consequential mechanism missing. Return bounded mechanism design.
+- HOP → XI (areas/experience/interaction.md): Consequential scenario unresolved. Return bounded interaction decision.
+- HOP → XG (areas/experience/gameplay.md): Consequential gameplay behavior unresolved. Return hypothesis or settled decision.
+- HOP → CD (areas/creative/direction.md): Expressive direction gap changes contract. Return bounded direction.
+- HOP → EX (shared/experiment.md): Feasibility or quality uncertain. Return actual evidence; hypothesis remains provisional.
+- WRITE → RS (.combo/intent/ or existing spec/GDD/Art Bible): Consequential design accepted/authorized. Write canonical binding scope, freedom and authority before dependent production.
+- TRANSFER → W (core/work.md): Authorized changed contract invalidates dependencies. Reconcile affected work; do not restart unaffected results.
+
+## KS | shared/expertise.md
+
+Acquire domain knowledge/practice for a specific gap
+
+- HOP → KN (environment/knowledge.md): Existing project knowledge might answer gap. Read narrow canonical owner.
+- HOP → TI (techniques/INDEX.md): Problem-specific technique exists but exact path unknown. Select relevant leaf only.
+- HOP → QP (areas/inquiry/PROCESS.md): External evidence or factual uncertainty requires inquiry. Ground sources and applicability.
+- HOP → CA (shared/capability.md): Gap is actual creation/observation rather than knowledge. Find faithful operation.
+
+## CA | shared/capability.md
+
+Find or establish faithful operation/observation
+
+- READ → RC (.combo/capabilities/ or existing tool docs): Project may already have applicable capability. Read existing invocation and limitations.
+- HOP → TR (techniques/runtime-verification.md): Actual user path/state needs repeatable driver. Observe real behavior.
+- HOP → E (core/evidence.md): Proxy/shortcut faithfulness uncertain. Validate claim against actual primary surface.
+- HOP → TB (techniques/benchmark.md): Claimed measured cost/speed improvement. Compare equivalent accepted outcomes.
+- WRITE → RC (.combo/capabilities/ or existing tool docs): Proven reusable operation materially helps future work. Write canonical capability with evidence, invocation and limitations.
+- HOP → PR (environment/project.md): New durable capability route is not discoverable. Expose owner in existing navigation.
+
+## DM | shared/domain-modeling.md
+
+Ground meanings and relationships
+
+- HOP → ST (shared/stakeholder.md): Domain semantics require actual expert/stakeholder knowledge. Ground answer or gap.
+- HOP → QP (areas/inquiry/PROCESS.md): External domain facts matter. Return evidence.
+- HOP → KN (environment/knowledge.md): Grounded domain model will inform later work. Reconcile canonical knowledge.
+
+## WF | shared/wayfinding.md
+
+Navigate a large unresolved decision space
+
+- HOP → EX (shared/experiment.md): Question narrowed to a discriminating empirical probe. Return observed result.
+- HOP → I (core/intent.md): Consequential human-owned choice determines route. Resolve decision or blocker.
+- HOP → KS (shared/expertise.md): Missing expertise materially obstructs route. Find specific knowledge.
+
+## ST | shared/stakeholder.md
+
+Acquire knowledge held by others
+
+- HOP → HA (shared/human-assisted.md): A human-only operation is truly required to obtain evidence. State precise prerequisite and actual result/blocker.
+
+## GR | shared/grilling.md
+
+Resolve consequential human-owned decision
+
+No explicit outgoing link; return to caller or stop.
+
+## HA | shared/human-assisted.md
+
+Human-only prerequisite
+
+No explicit outgoing link; return to caller or stop.
+
+## DE | shared/delivery.md
+
+Authorized external handoff
+
+- HOP → E (core/evidence.md): Material delivery claim or artifact fidelity not established. Acquire scoped evidence.
+- READ → RA (Actual artifacts / tests / evidence / Git): Before delivery or retry. Inspect actual artifact, target and side-effect state.
+
+## PR | environment/project.md
+
+Orient/bootstrap and maintain semantic routes
+
+- READ → RI (.combo/INDEX.md): First managed entry or unknown/stale route. Read index and actual root; follow relevant owner.
+- WRITE → RI (.combo/INDEX.md): Authorized bootstrap or meaningful route/active work change. Write canonical root or generator; preserve legacy owners.
+
+## KN | environment/knowledge.md
+
+Read, ground, admit and reconcile project knowledge
+
+- READ → RK (.combo/knowledge/ or existing wiki): Specific reusable claim needed. Read relevant owner, ground actual evidence.
+- READ → RS (.combo/intent/ or existing spec/GDD/Art Bible): Binding constraint or direction affects decision. Read authoritative owner; wiki not authority.
+- READ → RA (Actual artifacts / tests / evidence / Git): Need actual source/caller/artifact or observation. Ground claim and applicability.
+- WRITE → RK (.combo/knowledge/ or existing wiki): Grounded reusable discovery or changed actual mechanism matters later. Patch canonical knowledge with source and limitations.
+- HOP → PR (environment/project.md): New durable owner/route not discoverable. Update existing navigation only.
+
+## CO | environment/continuity.md
+
+Checkpoint, recover, interrupt, renew context
+
+- READ → RW (.combo/work/<work>/WORK.md): Resume or uncertain work state. Read selected active record.
+- READ → RS (.combo/intent/ or existing spec/GDD/Art Bible): Accepted scope matters to continuation. Read actual authority and relevant binding intent.
+- READ → RA (Actual artifacts / tests / evidence / Git): Resume or uncertain side effects. Inspect actual checkout/artifacts/runtime before retry.
+- WRITE → RW (.combo/work/<work>/WORK.md): Meaningful transition/interruption and writing authorized. Write same recoverable work record, not second ledger.
+- HOP → GI (environment/git.md): Owned coherent checkpoint valuable and authorized. Actual revision and recovery.
+- HOP → F (core/focus.md): Known next question but old context or missing grounding blocks continuation. Prepare refreshed context and resume method.
+- TRANSFER → W (core/work.md): Scope, dependency or actual frontier changed materially. Selective reconciliation.
+
+## GI | environment/git.md
+
+Recoverable owned checkpoints and isolation
+
+- READ → RA (Actual artifacts / tests / evidence / Git): Before Git change or recovery. Inspect actual revision, ownership and side effects.
+- WRITE → RA (Actual artifacts / tests / evidence / Git): Authorized coherent checkpoint/isolation. Persist actual owned revision; no implicit remote delivery.
+
+## IM | environment/improvement.md
+
+Causal recurrence prevention, selective retro, authoring
+
+- HOP → DX (shared/diagnosis.md): Actual process cause unexplained. Ground causal finding.
+- HOP → EX (shared/experiment.md): Candidate improvement needs comparison. Run scoped behavior probe when authorized.
+- HOP → KN (environment/knowledge.md): Validated reusable lesson affects future work. Record grounded conclusion.
+- HOP → MA (environment/maintenance.md): Explicit authorized installation/migration of validated change. Verify host/profile compatibility.
+
+## MA | environment/maintenance.md
+
+Authorized install/migrate/rollback
+
+- HOP → GI (environment/git.md): Safe migration baseline or rollback reference required. Inspect and preserve actual state.
+- HOP → E (core/evidence.md): Compatibility, installation or activation claim needs evidence. Verify appropriate actual host surface; report limits.
+
+## TI | techniques/INDEX.md
+
+Problem-first shelf; read only when route unknown
+
+- HOP → TS (techniques/state-lifetime.md): Stale state, concurrency, cancellation or lifetime. State/lifetime check.
+- HOP → TQ (techniques/query-diagnosis.md): Slow data access, row counts or query-plan issue. Query diagnosis.
+- HOP → TM (techniques/contract-migration.md): Versioned callers or persistent state migration. Contract migration.
+- HOP → TV (techniques/spatial-verification.md): Geometry, contact, motion or spatial output may be wrong. Spatial verification.
+- HOP → TE (techniques/evaluation-validity.md): Noisy evaluation, leakage, misleading metric or comparison. Evaluation validity.
+- HOP → TF (techniques/formal-verification.md): Consequential invariant beyond examples. Formal proof.
+- HOP → TB (techniques/benchmark.md): Measured performance/cost. Benchmark integrity.
+- HOP → TR (techniques/runtime-verification.md): Real user path or state observation. Runtime verification.
+
+## TS | techniques/state-lifetime.md
+
+Stale state, concurrency, lifetime, cancellation
+
+No explicit outgoing link; return to caller or stop.
+
+## TQ | techniques/query-diagnosis.md
+
+Slow data access, row count, query-plan change
+
+No explicit outgoing link; return to caller or stop.
+
+## TM | techniques/contract-migration.md
+
+Versioned caller/data migration
+
+No explicit outgoing link; return to caller or stop.
+
+## TV | techniques/spatial-verification.md
+
+Geometry, motion, contact and spatial output
+
+No explicit outgoing link; return to caller or stop.
+
+## TE | techniques/evaluation-validity.md
+
+Evaluation validity, noise, leakage, proxy metrics
+
+No explicit outgoing link; return to caller or stop.
+
+## TF | techniques/formal-verification.md
+
+Consequential invariant beyond examples
+
+No explicit outgoing link; return to caller or stop.
+
+## TB | techniques/benchmark.md
+
+Comparable performance/cost measurement
+
+- HOP → TE (techniques/evaluation-validity.md): Comparator, metric or noise validity unclear. Ground evaluation design before claim.
+
+## TR | techniques/runtime-verification.md
+
+Faithful actual user path and state observation
+
+- HOP → CA (shared/capability.md): Runtime operation or observation unavailable or too costly. Find faithful capability; return and use it.
+
+## RI | .combo/INDEX.md
+
+Project purpose, canonical owners, active work routes
+
+No explicit outgoing link; return to caller or stop.
+
+## RW | .combo/work/<work>/WORK.md
+
+Mutable work frontier and active focus
+
+No explicit outgoing link; return to caller or stop.
+
+## RS | .combo/intent/ or existing spec/GDD/Art Bible
+
+Canonical accepted purpose, direction, binding constraints and freedom
+
+No explicit outgoing link; return to caller or stop.
+
+## RK | .combo/knowledge/ or existing wiki
+
+Grounded reusable project knowledge
+
+No explicit outgoing link; return to caller or stop.
+
+## RC | .combo/capabilities/ or existing tool docs
+
+Demonstrated reusable creation/observation operation
+
+No explicit outgoing link; return to caller or stop.
+
+## RA | Actual artifacts / tests / evidence / Git
+
+Primary actual state and scoped observation
+
+No explicit outgoing link; return to caller or stop.
+
+## END | Stop / report
+
+Respect requested stopping point and authority
+
+No explicit outgoing link; return to caller or stop.

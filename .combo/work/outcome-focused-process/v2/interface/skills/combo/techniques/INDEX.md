@@ -1,0 +1,14 @@
+# Problem-first shelf
+
+Find only the technique that answers the current consequential problem. Do not load every technique; if exact path is known open it directly. Use project evidence and version-specific sources where needed. Return to caller; an index is not a new work process.
+
+## At the point of need
+
+- Stale state, concurrency, cancellation or lifetime: [techniques/state-lifetime.md](state-lifetime.md). State/lifetime check
+- Slow data access, row counts or query-plan issue: [techniques/query-diagnosis.md](query-diagnosis.md). Query diagnosis
+- Versioned callers or persistent state migration: [techniques/contract-migration.md](contract-migration.md). Contract migration
+- Geometry, contact, motion or spatial output may be wrong: [techniques/spatial-verification.md](spatial-verification.md). Spatial verification
+- Noisy evaluation, leakage, misleading metric or comparison: [techniques/evaluation-validity.md](evaluation-validity.md). Evaluation validity
+- Consequential invariant beyond examples: [techniques/formal-verification.md](formal-verification.md). Formal proof
+- Measured performance/cost: [techniques/benchmark.md](benchmark.md). Benchmark integrity
+- Real user path or state observation: [techniques/runtime-verification.md](runtime-verification.md). Runtime verification

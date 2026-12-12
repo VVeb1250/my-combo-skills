@@ -1,0 +1,17 @@
+# v2.2: interface-driven redesign
+
+Status: authored design candidate, not active/installed. Supersedes v2.1 graph for review; preserves historical graph. User authorized changing process model, ownership and graph while designing. This is not implementation/installation approval.
+
+## Changes made while authoring
+- **Work selects a process directly.** Removed mandatory W → F → PROCESS and PROCESS → F → W round-trip. core/focus.md is selective context refresh for costly/unclear transitions; area methods carry current governing question naturally; work owns integration, scheduling and affected frontier. Direct paths remain direct. This preserves attention as an episode outcome, not a controller ritual.
+- **Product PROCESS owns discovery.** Removed duplicate product/discovery.md (one leaf duplicated its only process). Experience and engineering local feasibility/value calls now point to the actual process within bounded caller scope.
+- **Absorbed intake and custom workflow.** Raw request disposition belongs in SKILL/work; unmatched work composition belongs in work. No standalone intake.md/custom-workflow.md lifecycle. Keep wayfinding only for genuinely large unresolved search/decision space.
+- **Return is caller-specific.** Fixed return edges in v2.1 misleading when a leaf was called by different area. Explicit link is a bounded call, implicit return to actual caller. Progression edges require caller-authorized next result. No synthetic return paperwork.
+- **No mandatory global policy read.** Host policy injection varies; SKILL carries critical invariants. POLICY remains a short optional host reinforcement. Native activation and installer integration not tested.
+- **Recovery:** project.md returns route pointers; continuity restores actual state; work only if frontier changed. .combo root changes only discovery routes. One work record; accepted design, hypotheses, grounded knowledge and actual evidence distinct.
+
+## Candidate
+The files in skills/combo/ and POLICY.md are reviewable agent-facing MD drafts, not installed. Graph.json and routes.md are authored-link inventory. Relative internal links checked programmatically in the generated draft before commit. 48 file nodes, 55 total nodes (including six record owners and exit), 215 explicit conditional links/I/O edges. Counts differ because redundant return edges and duplicate process owners were removed. No behavior claim from link count.
+
+## Remaining audit
+Compare engineering/assurance/spec/knowledge/continuity guarantees to exact old methods, especially uncommon migration, interruption and tooling cases. Technique drafts are condensed (not byte-preserved); validate against original technique details before promotion. Test native entry activation (single entry vs thin shortcuts), context selection, actual artifact/play feedback, cost per accepted outcome, negative controls and cold resume. Review wording for ambiguity, overlap, instruction conflicts, and correct knowledge authority. The candidate is not ready for installer or merge. Next: behavior/AX audit and targeted revisions, then matched native trials with authority. No compiler or native tests run.
