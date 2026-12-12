@@ -10,3 +10,5 @@ If direction is open and the first idea is conventional or insufficient, explore
 - Binding reference conflict or consequential human-owned taste choice: [core/intent.md](../../core/intent.md). Resolve within actual authority
 - Direction sufficiently coherent and current scope requires realizing whole composition: [areas/creative/composition.md](composition.md). Externalize the whole
 - Material grounded expressive lesson is useful in future: [environment/knowledge.md](../../environment/knowledge.md). Preserve evidence/limits; not a universal style rule
+- Material direction is already authorized or a delegated decision is settled: `.combo/intent/ or existing spec/GDD/Art Bible`. Write at canonical design owner before dependent work; human taste approval remains separate
+- Direction still provisional but important to next session or decision: `.combo/work/<work>/WORK.md`. Retain hypothesis, candidate references and next question in existing work

@@ -14,3 +14,4 @@ Identify a critical assumption that could most change the decision: value, adopt
 - Human-owned product tradeoff unresolved: [core/intent.md](../../core/intent.md). Resolve decision or blocker
 - Grounded reusable domain finding would matter later: [environment/knowledge.md](../../environment/knowledge.md). Preserve evidence with limits
 - Material premise invalidated or substantive new result is needed in coordinated work: [core/work.md](../../core/work.md). Return product decision and affected frontier
+- A material opportunity hypothesis, critical assumption or value finding affects future decisions: `.combo/work/<work>/WORK.md`. Write to existing work or draft with source, uncertainty and next decision; do not claim approval

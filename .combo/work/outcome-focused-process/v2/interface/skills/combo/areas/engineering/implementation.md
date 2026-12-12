@@ -16,3 +16,4 @@ When observed result fails, investigate causal owner instead of trying random pa
 - Meaningful coherent checkpoint or risky isolation is authorized: [environment/git.md](../../environment/git.md). Preserve actual state
 - Established mechanism, failure mode or ownership changed materially: [environment/knowledge.md](../../environment/knowledge.md). Reconcile canonical project knowledge
 - Earlier binding premise/dependency invalidated: [core/work.md](../../core/work.md). Reopen affected work and evidence only
+- Consequential independent observation or behavior verification needed for later work: `Actual artifacts / tests / evidence / Git`. Preserve real scoped evidence, revision and applicable conditions

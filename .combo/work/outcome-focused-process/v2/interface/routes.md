@@ -1,6 +1,6 @@
 # Authored interface routes v2.2
 
-Derived from actual draft MD links, not a separate runtime router. Local hops return to the actual caller. Read/write edges name canonical project owners. See [INDEX](INDEX.md).
+Derived from actual draft MD links and named I/O, not a runtime router. Local hops return to actual caller. See [INDEX](INDEX.md).
 
 ## POL | POLICY.md (profile root)
 
@@ -102,6 +102,7 @@ Product discovery: opportunity, critical assumption and value decision
 - HOP → I (core/intent.md): Human-owned product tradeoff unresolved. Resolve decision or blocker.
 - HOP → KN (environment/knowledge.md): Grounded reusable domain finding would matter later. Preserve evidence with limits.
 - TRANSFER → W (core/work.md): Material premise invalidated or substantive new result is needed in coordinated work. Return product decision and affected frontier.
+- WRITE → RW (.combo/work/<work>/WORK.md): A material opportunity hypothesis, critical assumption or value finding affects future decisions. Write to existing work or draft with source, uncertainty and next decision; do not claim approval.
 
 ## CP | areas/creative/PROCESS.md
 
@@ -123,6 +124,8 @@ Subject-grounded identity and expressive thesis
 - HOP → I (core/intent.md): Binding reference conflict or consequential human-owned taste choice. Resolve within actual authority.
 - FORWARD → CC (areas/creative/composition.md): Direction sufficiently coherent and current scope requires realizing whole composition. Externalize the whole.
 - HOP → KN (environment/knowledge.md): Material grounded expressive lesson is useful in future. Preserve evidence/limits; not a universal style rule.
+- WRITE → RS (.combo/intent/ or existing spec/GDD/Art Bible): Material direction is already authorized or a delegated decision is settled. Write at canonical design owner before dependent work; human taste approval remains separate.
+- WRITE → RW (.combo/work/<work>/WORK.md): Direction still provisional but important to next session or decision. Retain hypothesis, candidate references and next question in existing work.
 
 ## CS | areas/creative/search.md
 
@@ -139,6 +142,7 @@ Whole-first structure, hierarchy, relationships
 - HOP → EX (shared/experiment.md): Materially different layouts/sequences require actual comparison. Compare faithful whole candidates.
 - REVISIT → CD (areas/creative/direction.md): Actual composition contradicts the expressive premise. Reframe affected direction, respecting authority.
 - FORWARD → CF (areas/creative/craft.md): Whole sufficiently coherent and current scope includes detailed realization. Refine actual craft.
+- WRITE → RW (.combo/work/<work>/WORK.md): Whole candidate or rejected alternative has load-bearing implications or expensive recovery. Preserve artifact pointer, rationale, limitations and next question in current work.
 
 ## CF | areas/creative/craft.md
 
@@ -151,6 +155,7 @@ Realize and refine medium-specific quality; grounded critique
 - HOP → XI (areas/experience/interaction.md): Bounded interaction/discoverability issue blocks expressive result. Return actual scenario finding.
 - HOP → EI (areas/engineering/implementation.md): Bounded working mechanism is necessary for current artifact/probe and authorized. Implement and observe real behavior; return to craft.
 - HOP → E (core/evidence.md): Required visual parity, functional or human claim lacks evidence. Obtain scoped proof or state limit.
+- WRITE → RA (Actual artifacts / tests / evidence / Git): Consequential craft comparison or artifact observation is needed for later acceptance. Preserve actual render/playback/revision and scoped limits; no synthetic score.
 
 ## XP | areas/experience/PROCESS.md
 
@@ -172,6 +177,7 @@ Mental model, scenario, action/feedback/recovery
 - HOP → PP (areas/product/PROCESS.md): Value premise rather than interface may be wrong; bounded question. Ground assumption; substantial change transfers through work.
 - HOP → KS (shared/expertise.md): Specific interaction/accessibility domain expertise missing. Acquire applicable guidance.
 - HOP → E (core/evidence.md): Claim requires additional accessibility, behavior or human evidence. Obtain appropriate proof or state limits.
+- WRITE → RW (.combo/work/<work>/WORK.md): Interaction hypothesis, material walkthrough result or unresolved human validation affects later work. Preserve actual scenario/evidence and provisional status in existing work.
 
 ## XG | areas/experience/gameplay.md
 
@@ -184,6 +190,7 @@ Player fantasy, dynamics, choices, game feel
 - HOP → KS (shared/expertise.md): Specialist game/domain practice missing. Find applicable knowledge, not a generic mechanic list.
 - HOP → I (core/intent.md): Changing binding pillars or consequential human-owned tradeoff. Resolve scope and authority.
 - HOP → E (core/evidence.md): Actual play or behavior claim needs scoped evidence. Distinguish simulation, playthrough and human enjoyment.
+- WRITE → RW (.combo/work/<work>/WORK.md): Playable hypothesis, tuning observation or meaningful candidate affects future play/design decisions. Preserve actual prototype, accepted pillars pointer, conditions and unresolved judgment.
 
 ## EP | areas/engineering/PROCESS.md
 
@@ -209,6 +216,7 @@ Mechanisms, responsibilities, interfaces, invariants
 - HOP → CD (areas/creative/direction.md): Bounded expressive requirement changes mechanism. Return direction constraint.
 - HOP → TM (techniques/contract-migration.md): Versioned callers or persistent state require migration design. Establish transition, compatibility, recovery.
 - FORWARD → EI (areas/engineering/implementation.md): Mechanism ready and active scope includes authorized build. Realize actual behavior.
+- WRITE → RW (.combo/work/<work>/WORK.md): Consequential mechanism design remains a draft or has material open gaps. Preserve draft decision and next question in existing work/design owner.
 
 ## EI | areas/engineering/implementation.md
 
@@ -222,6 +230,7 @@ Implement and check real behavioral slices
 - HOP → GI (environment/git.md): Meaningful coherent checkpoint or risky isolation is authorized. Preserve actual state.
 - HOP → KN (environment/knowledge.md): Established mechanism, failure mode or ownership changed materially. Reconcile canonical project knowledge.
 - TRANSFER → W (core/work.md): Earlier binding premise/dependency invalidated. Reopen affected work and evidence only.
+- WRITE → RA (Actual artifacts / tests / evidence / Git): Consequential independent observation or behavior verification needed for later work. Preserve real scoped evidence, revision and applicable conditions.
 
 ## EG | areas/engineering/gardening.md
 

@@ -13,3 +13,4 @@ Choose an intervention at the cause: information architecture, affordance, feedb
 - Value premise rather than interface may be wrong; bounded question: [areas/product/PROCESS.md](../product/PROCESS.md). Ground assumption; substantial change transfers through work
 - Specific interaction/accessibility domain expertise missing: [shared/expertise.md](../../shared/expertise.md). Acquire applicable guidance
 - Claim requires additional accessibility, behavior or human evidence: [core/evidence.md](../../core/evidence.md). Obtain appropriate proof or state limits
+- Interaction hypothesis, material walkthrough result or unresolved human validation affects later work: `.combo/work/<work>/WORK.md`. Preserve actual scenario/evidence and provisional status in existing work

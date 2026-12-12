@@ -10,3 +10,4 @@ Create a real rough composition or representative slice; inspect in relevant fra
 - Materially different layouts/sequences require actual comparison: [shared/experiment.md](../../shared/experiment.md). Compare faithful whole candidates
 - Actual composition contradicts the expressive premise: [areas/creative/direction.md](direction.md). Reframe affected direction, respecting authority
 - Whole sufficiently coherent and current scope includes detailed realization: [areas/creative/craft.md](craft.md). Refine actual craft
+- Whole candidate or rejected alternative has load-bearing implications or expensive recovery: `.combo/work/<work>/WORK.md`. Preserve artifact pointer, rationale, limitations and next question in current work

@@ -1,6 +1,6 @@
 # Combo v2.2 | authored process interface candidate
 
-Read [changes and audit status](DESIGN.md) first. [Agent entry](skills/combo/SKILL.md) is the proposed native interface. [Exact authored routes](routes.md), [graph inventory](graph.json) and [Explorer](explorer.html) reflect this candidate. Open [previous graph](../graph/INDEX.md) only for historical comparison, not current behavior.
+Read [changes and audit status](DESIGN.md) first. [Desk AX audit](AX-REVIEW.md) traces concrete draft routes and failure cases. [Agent entry](skills/combo/SKILL.md) is the proposed native interface. [Exact authored routes](routes.md), [graph inventory](graph.json) and [Explorer](explorer.html) reflect this candidate. Open [previous graph](../graph/INDEX.md) only for historical comparison, not current behavior.
 
 ## Review by responsibility
 - Core: [core/work.md](skills/combo/core/work.md), [core/focus.md](skills/combo/core/focus.md), [core/intent.md](skills/combo/core/intent.md), [core/evidence.md](skills/combo/core/evidence.md)

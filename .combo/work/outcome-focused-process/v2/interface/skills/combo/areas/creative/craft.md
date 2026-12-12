@@ -13,3 +13,4 @@ Locate the dominant quality deficit: direction, whole relationships, local execu
 - Bounded interaction/discoverability issue blocks expressive result: [areas/experience/interaction.md](../experience/interaction.md). Return actual scenario finding
 - Bounded working mechanism is necessary for current artifact/probe and authorized: [areas/engineering/implementation.md](../engineering/implementation.md). Implement and observe real behavior; return to craft
 - Required visual parity, functional or human claim lacks evidence: [core/evidence.md](../../core/evidence.md). Obtain scoped proof or state limit
+- Consequential craft comparison or artifact observation is needed for later acceptance: `Actual artifacts / tests / evidence / Git`. Preserve actual render/playback/revision and scoped limits; no synthetic score

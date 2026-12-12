@@ -15,3 +15,4 @@ Explore materially different approaches only when correctness, experience, perfo
 - Bounded expressive requirement changes mechanism: [areas/creative/direction.md](../creative/direction.md). Return direction constraint
 - Versioned callers or persistent state require migration design: [techniques/contract-migration.md](../../techniques/contract-migration.md). Establish transition, compatibility, recovery
 - Mechanism ready and active scope includes authorized build: [areas/engineering/implementation.md](implementation.md). Realize actual behavior
+- Consequential mechanism design remains a draft or has material open gaps: `.combo/work/<work>/WORK.md`. Preserve draft decision and next question in existing work/design owner

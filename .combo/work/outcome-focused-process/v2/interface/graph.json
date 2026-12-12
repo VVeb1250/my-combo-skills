@@ -1948,6 +1948,69 @@
       "when": "Runtime operation or observation unavailable or too costly",
       "result": "Find faithful capability; return and use it",
       "type": "hop"
+    },
+    {
+      "from": "PP",
+      "to": "RW",
+      "type": "write",
+      "when": "A material opportunity hypothesis, critical assumption or value finding affects future decisions",
+      "result": "Write to existing work or draft with source, uncertainty and next decision; do not claim approval"
+    },
+    {
+      "from": "CD",
+      "to": "RS",
+      "type": "write",
+      "when": "Material direction is already authorized or a delegated decision is settled",
+      "result": "Write at canonical design owner before dependent work; human taste approval remains separate"
+    },
+    {
+      "from": "CD",
+      "to": "RW",
+      "type": "write",
+      "when": "Direction still provisional but important to next session or decision",
+      "result": "Retain hypothesis, candidate references and next question in existing work"
+    },
+    {
+      "from": "CC",
+      "to": "RW",
+      "type": "write",
+      "when": "Whole candidate or rejected alternative has load-bearing implications or expensive recovery",
+      "result": "Preserve artifact pointer, rationale, limitations and next question in current work"
+    },
+    {
+      "from": "CF",
+      "to": "RA",
+      "type": "write",
+      "when": "Consequential craft comparison or artifact observation is needed for later acceptance",
+      "result": "Preserve actual render/playback/revision and scoped limits; no synthetic score"
+    },
+    {
+      "from": "XI",
+      "to": "RW",
+      "type": "write",
+      "when": "Interaction hypothesis, material walkthrough result or unresolved human validation affects later work",
+      "result": "Preserve actual scenario/evidence and provisional status in existing work"
+    },
+    {
+      "from": "XG",
+      "to": "RW",
+      "type": "write",
+      "when": "Playable hypothesis, tuning observation or meaningful candidate affects future play/design decisions",
+      "result": "Preserve actual prototype, accepted pillars pointer, conditions and unresolved judgment"
+    },
+    {
+      "from": "ED",
+      "to": "RW",
+      "type": "write",
+      "when": "Consequential mechanism design remains a draft or has material open gaps",
+      "result": "Preserve draft decision and next question in existing work/design owner"
+    },
+    {
+      "from": "EI",
+      "to": "RA",
+      "type": "write",
+      "when": "Consequential independent observation or behavior verification needed for later work",
+      "result": "Preserve real scoped evidence, revision and applicable conditions"
     }
   ],
   "semantics": {
@@ -1961,5 +2024,5 @@
     "write": "durable authorized change",
     "exit": "scope stop"
   },
-  "common": "Every local call returns its actual result, evidence, limitations and affected constraints to the actual caller. Return arrows are implicit caller-specific, not fixed global graph edges. Area PROCESS and work own progression only within scope. Work directly selects area; focus.md is selective context refresh, not compulsory controller. The graph includes explicit I/O edges only; local methods may directly inspect known canonical sources and preserve material evidence at existing owners. POLICY is optional host injection, not a file all agents must reread. SKILL contains essential constraints independently."
+  "common": "Every local call returns its actual result, evidence, limitations and affected constraints to the actual caller. Return arrows are implicit caller-specific, not fixed global graph edges. Area PROCESS and work own progression only within scope. Work directly selects area; focus.md is selective context refresh, not compulsory controller. The graph includes explicit I/O edges only; local methods may directly inspect known canonical sources and preserve material evidence at existing owners. POLICY is optional host injection, not a file all agents must reread. SKILL contains essential constraints independently. A known canonical owner can be read or written directly within established authority. Named I/O edges identify material occasions, not extra mandatory intermediate method reads. Same-question re-entry cannot recurse."
 }
