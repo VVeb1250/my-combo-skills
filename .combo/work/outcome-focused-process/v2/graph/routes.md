@@ -2,7 +2,7 @@
 
 Design-only candidate v2.1; not installed or accepted. Graph is a review surface, not an executable workflow or runtime registry.
 
-Paths are relative to `focus/skills/combo/ unless marked`. Record nodes represent project owners, not skill files. Arrows are conditional choices, not a mandatory state machine. The [graph source](graph.json) is the canonical design-review inventory; generated views are not independent policy.
+Paths are relative to `focus/skills/combo/ unless marked`. Record nodes represent project owners, not installed skill files. Arrows are conditional choices, not a mandatory state machine. The [graph source](graph.json) is the canonical design-review inventory; generated views are not independent policy. See [decision and persistence contract](decision-contract.md) for the precise boundary between work, focus, method, and durable state.
 
 ## Node inventory
 
@@ -80,7 +80,7 @@ Paths are relative to `focus/skills/combo/ unless marked`. Record nodes represen
 - **write**: durable change only under authority
 - **exit**: stop/report at requested scope
 
-All active methods may directly use KS for material expertise gap, CA for missing faithful operation, I for material intent/authority gap, DX for unexplained observed failure, E for missing claim evidence, CO for costly interruption, and F/W for meaningful transfer/invalidation. These are conditional inherited links, never compulsory routing through F or an all-to-all graph. Each callee returns to its actual caller unless a material work-level transfer is required. Hard stop overrides every write.
+All active methods may directly use KS for material expertise gap, CA for missing faithful operation, I for material intent/authority gap, DX for unexplained observed failure, E for missing claim evidence, CO for costly interruption, and F/W for meaningful transfer/invalidation. These are conditional inherited links, never compulsory routing through F or an all-to-all graph. Each callee returns to its actual caller unless a material work-level transfer is required. Hard stop overrides every write. A local call cannot inherit the callee's forward progression: e.g. ED called for feasibility returns a design finding, not EI; CD called for direction returns direction, not whole composition. Follow forward edges only when the caller's authorized question actually requires the next result. On re-entry of an active method for the same question, return the unresolved gap or transfer once rather than recurse. PR returns active work pointers to SK; SK owns the decision to resume through CO. I writes accepted intent; SP writes consequential contract at its existing owner; CO and W update the same work record. Direct entry paths bypass coordination, not authority/evidence.
 
 ### Entry
 
@@ -107,6 +107,11 @@ All active methods may directly use KS for material expertise gap, CA for missin
 | SK | direct | Explicit wiki/knowledge task | KN | Return grounded retrieval or authorized update |
 | SK | direct | Explicit authorized handoff only | DE | Return delivery status |
 | SK | direct | No fitting process or requested recurring workflow | CW | Return bounded route |
+| SK | direct | Bounded implementation; exact actual mechanism and contract known | EI | Inspect baseline, make smallest complete change, verify; no full lifecycle |
+| SK | direct | Bounded expressive revision; direction and whole already established | CF | Inspect actual artifact and refine only affected quality |
+| SK | direct | Bounded interaction refinement; scenario and constraints known | XI | Observe actual interaction, refine and check |
+| SK | direct | Bounded gameplay/feel tuning within delegated design freedom | XG | Observe playable result, preserve binding pillars |
+| SK | direct | Bounded value assumption is already the requested question | PD | Ground that assumption; stop at decision |
 
 ### Core
 
@@ -144,6 +149,9 @@ All active methods may directly use KS for material expertise gap, CA for missin
 | E | hop | Observed contradiction requires causal finding | DX | Cause; repair only when separately authorized |
 | E | return | Focus-level evidence gathered or gap established | F | Return claim, result and limits to requesting focus; standalone review returns to entry/stop |
 | E | write | New consequential evidence must remain recoverable | RA | Store real evidence or pointer with subject, revision, conditions, limits |
+| W | read | Existing coordinated work not yet recovered or frontier materially stale | RW | Use existing work owner, verify actual state before trusting statuses |
+| W | hop | Create/retire work or changed route needs root discoverability | PR | Expose existing work owner in root or generator; return to work |
+| F | read | New focus needs actual baseline, candidate or evidence not yet grounded | RA | Inspect relevant artifact/state and applicable observation only |
 
 ### Product
 
@@ -263,10 +271,8 @@ All active methods may directly use KS for material expertise gap, CA for missin
 | DX | hop | Competing causal explanations require discriminating probe | EX | Observation, not assumed cause |
 | DX | hop | Actual symptom cannot be observed faithfully | CA | Observation operation |
 | DX | hop | Specialist causal gap | KS | Applicable technique and limits |
-| DX | hop | Cause suggests invalid mechanism and authorized design needed | ED | Design intervention; diagnosis-only stops at finding |
 | SP | hop | Material intent/approval unresolved | I | Authority or blocker; draft remains draft |
 | SP | hop | Consequential technical mechanism missing | ED | Mechanism design or gap |
-| SP | hop | Unsettled experience behavior changes binding contract | XP | Bounded experience result or work-level transfer |
 | SP | hop | Unsettled direction materially changes binding contract | CD | Bounded direction or work-level transfer |
 | SP | hop | Feasibility or quality uncertain | EX | Evidence; hypothesis stays provisional |
 | SP | write | Binding decision actually approved/authorized | RS | Canonical intent/contract with authority and revision |
@@ -290,6 +296,9 @@ All active methods may directly use KS for material expertise gap, CA for missin
 | DE | hop | Requested delivery needs scoped final evidence | E | Applicable proof or blocker |
 | DE | read | Verify actual artifact and destination state before delivery/retry | RA | Actual revision and outcome |
 | CW | return | Unmatched work has meaningful coordinated trajectory | W | Work takes frontier; bounded operation returns to caller |
+| SP | hop | Unsettled interaction behavior materially affects binding design | XI | Bounded scenario decision or unresolved issue; no independent full lifecycle |
+| SP | hop | Unsettled gameplay behavior materially affects binding design | XG | Bounded playable decision or hypothesis; no premature contract |
+| CA | hop | New reusable capability needs discoverable route | PR | Expose canonical capability; return to operation |
 
 ### Environment
 
@@ -297,7 +306,6 @@ All active methods may directly use KS for material expertise gap, CA for missin
 |---|---|---|---|---|
 | PR | read | Managed entry, new work, unknown/stale owner or project mismatch | RI | Read root once; follow only relevant routes |
 | PR | write | Authorized bootstrap or material route/active work link changes | RI | Update canonical root or generator; not every task |
-| PR | hop | Existing active work needs recovery | CO | Reconciled current focus |
 | KN | read | Decision requires relevant reusable knowledge | RK | Ground claim against source/actual evidence when material |
 | KN | read | Need binding constraint or intent owner | RS | Use accepted scope, not wiki authority |
 | KN | read | Ground actual mechanism or observation | RA | Primary evidence and applicability |
@@ -316,6 +324,7 @@ All active methods may directly use KS for material expertise gap, CA for missin
 | IM | hop | Validated reusable lesson affects future work | KN | Grounded canonical record |
 | MA | hop | Migration/rollback needs safe baseline | GI | Actual revision and recovery |
 | MA | hop | Installer/profile compatibility needs actual verification | E | Scoped proof or limits |
+| KN | hop | A new durable owner or changed route is not discoverable | PR | Update canonical navigation; no index churn for routine content |
 
 ### Techniques
 
