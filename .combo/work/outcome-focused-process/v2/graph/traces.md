@@ -1,0 +1,44 @@
+# Process graph desk traces and AX review
+
+Design simulation, not live agent execution. Use [node IDs and exact paths](wiki/INDEX.md) and [edge conditions](routes.md). A trace lists the actual possible transitions for the example; alternative routes are conditional. Local return is to actual caller, not a new dispatch.
+
+## Trace A: open-ended creative portfolio with real interaction
+| Step | Exact MD path / transition | Why / result | Persistent I/O |
+|---|---|---|---|
+| 1 | SKILL.md -> environment/project.md -> SKILL.md | Managed first entry; root and canonical owners | READ .combo/INDEX.md and actual checkout; no writes merely to orient |
+| 2 | core/work.md -> core/intent.md if material scope unclear -> work.md | Outcome: expressive portfolio with functioning experience; define coarse results, not component tickets | WRITE existing WORK record if costly to reconstruct; root via project.md only if new work route |
+| 3 | work.md -> core/focus.md -> areas/creative/PROCESS.md -> creative/direction.md | Identity not established; focus on subject-grounded expressive thesis | READ only relevant intent and content; write settled material direction at canonical intent/design owner when authorized |
+| 4 | direction.md -> creative/search.md -> shared/experiment.md -> search.md -> direction.md | First options superficial; explore materially different organizing principles, compare actual candidates; direction owns selection | Preserve actual candidate refs/conditions/results and load-bearing rationale in work; not every sketch |
+| 5 | direction.md -> creative/composition.md -> creative/craft.md | Direction sufficiently coherent; whole before isolated details; realize and inspect actual artifact | Read relevant actual render, medium-specific evidence; retain stronger artifact |
+| 6 | craft.md -> shared/capability.md -> craft.md (if cannot observe) | Discover faithful rendering/interaction operation; not a generic tool inventory | Read existing capability; persist new proven reusable operation only if future value |
+| 7 | craft.md -> composition.md (if whole weak) -> craft.md | Evidence-driven correction, same governing question; no focus transfer for each polish | No work record change unless material result or costly checkpoint |
+| 8 | creative/PROCESS.md -> core/focus.md -> core/work.md -> core/focus.md -> experience/PROCESS.md -> experience/interaction.md | Creative result coherent; discoverability/flow now dominant substantive question | Update same WORK record at meaningful transfer; preserve direction constraints, actual candidate pointers and next question |
+| 9 | interaction.md -> techniques/runtime-verification.md -> interaction.md | Actual user-visible task path, feedback and recovery; do not treat DOM discoverability as human evidence | Record scoped observation/limits; human validation pending if no humans |
+| 10 | experience/PROCESS.md -> focus.md -> work.md -> focus.md -> engineering/PROCESS.md -> engineering/design.md or implementation.md | Implement real required behavior under established direction and scenario | Read actual callers and applicable contract; no rediscovery of art direction |
+| 11 | implementation.md -> evidence.md (when missing independent proof) -> implementation.md; then engineering/PROCESS.md -> focus.md | Verify working behavior, integrated whole artifact and affected claims | Preserve applicable evidence and meaningful Git checkpoint; knowledge.md only for grounded reusable change |
+| 12 | focus.md -> work.md -> END, or new creative focus if integrated whole still materially weak | Stop at requested scope, not generic perfection | Update frontier/finish; retire active route if appropriate; no implicit publish |
+
+If step 4 needs an engineering probe, experiment.md may call implementation.md for bounded authorized behavior and return. It does not start Engineering PROCESS as a new parent. If step 7 exposes a flawed thesis, return to direction.md, preserving accepted authority; only material binding changes trigger work.md.
+
+## Trace B: gameplay experience, coupled game feel
+SKILL -> work -> focus -> experience/PROCESS -> gameplay.md (desired weight/responsiveness). Gameplay -> experiment -> engineering/implementation for minimal playable behavior -> experiment -> gameplay. If feedback is visually/audio unclear, gameplay -> creative/craft -> gameplay. All remain one playable question. Observe actual input-response, mechanics/dynamics and feedback. If gameplay premise fails, revise hypothesis in work, not binding contract. If world/art direction becomes a substantial separate unresolved result, return experience PROCESS -> focus -> work -> creative PROCESS; then reintegrate with playable question. Before dependent production, settle necessary contracts through specification.md. Preserve actual prototype refs, accepted pillars, open tuning hypothesis, evidence limits and next action at transfer. Automated completion does not prove enjoyment; human playtest pending when unavailable.
+
+## Trace C: bounded specified bug repair
+SKILL -> engineering/implementation (known behavior/mechanism) -> diagnosis only if unexplained symptom -> implementation -> matching actual evidence -> END. Managed project orientation still required if not already grounded. No compulsory work.md/focus.md, product discovery, creative search, spec or all-area pass. If diagnosis shows design premise false, escalate to engineering/design for bounded redesign or work/focus if materially larger; respect authority. Save only established changed mechanism or costly recovery if applicable. Read-only diagnosis ends in finding.
+
+## Trace D: fresh context in the middle of creative candidate comparison
+Before authorized costly interruption: active search/experiment retains candidate refs, comparison question, actual branch/dirty state, direction constraints, provisional observations, unresolved decision and return to direction; continuity.md writes same WORK record and optional git checkpoint. On fresh session: SKILL -> project.md READ index -> SKILL -> continuity.md READ selected WORK + relevant intent + actual artifacts/revision; check latest authority. If valid, resume search/experiment directly, not new brainstorm. If actual candidate changed, return to work.md only for affected frontier and stale evidence. Hard stop forbids writes and cleanup. A note saying 'approved' is not independent authority.
+
+## Trace E: explicit verify-only or user-owned tradeoff
+SKILL -> core/evidence -> actual claim matching surface -> diagnosis only for unexplained finding -> report. No repair, spec change or creative iteration absent authority. If a proposed interaction change contradicts binding art direction/accessibility, current method -> core/intent -> grilling only if genuinely consequential human choice remains; otherwise find integrated valid option. Record approved decision before dependent work. Independent authorized tasks may continue if not paused/stopped.
+
+## AX issues found and design corrections
+- Entry is broad. Its graph contains expanded direct routes/examples for review; actual SKILL should expose compact semantic area choices and direct-known-path/explicit-mode rules, not enumerate 204 edges or all leaf files. Native activation remains a risk.
+- Avoid duplicating resume: project.md returns index/active-work pointers; SKILL chooses recovery via continuity.md. Removed project->continuity unconditional-looking path.
+- Diagnosis returns cause rather than starting a repair lifecycle; removed diagnosis->design. Specification asks bounded interaction/gameplay owner rather than launching whole experience process.
+- Caller scope narrows forward edges. A local design hop cannot automatically proceed to implementation. Intent/specification mutually needed only for different bounded gaps; same unresolved question cannot recurse.
+- Work scheduling and focus preparation/integration are separate; ordinary methods hop directly, not via a core controller. Common links are conditional reusable contract, not a required universal checklist. Runtime authoring must compress direct routes and review activation; review graph is not prompt footprint.
+- Project root write is distinct from work content update; root changes only meaningful discoverability. Work and continuity share one canonical work record. Existing generated root/hash remains unchanged in design branch.
+
+## Verification plan
+Graph structure: unique nodes, valid endpoints, group/node anchors, no dangling candidate references, distinguish representative return from caller-specific return, explicit I/O and scope guards. Native trials must measure actual activation, selected focus/episode depth, false positive hops, quality, costs, rework, interventions, negative control and cold recovery. Current graph is a source-level design proposal and desk traces, not agent behavior proof. Full runtime prompts and installer migration remain unimplemented.
