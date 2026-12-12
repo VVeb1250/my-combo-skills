@@ -93,3 +93,7 @@ discoveries for a later session. Compare equal-content search-first vs
 navigation-first on matched tasks, with a no-knowledge control and routine
 negative control. Mechanical compiler tests do not establish model behavior,
 token savings or outcome improvement.
+
+## Active Rework design review (candidate)
+
+The [outcome-focused process upgrade work record](../.combo/work/outcome-focused-process/INDEX.md) contains the proposed extension of project knowledge, focus and session recovery. This pointer makes the draft discoverable from the existing Combo domain shelf without changing the generated knowledge index or its hashed records. It is not an amendment to the accepted index contract or a runtime instruction.
