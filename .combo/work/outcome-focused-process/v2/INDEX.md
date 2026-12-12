@@ -1,0 +1,7 @@
+# Focus-first redesign v2 | current candidate
+
+Status: design proposal, supersedes v0.1 as the preferred *review candidate*, not accepted runtime policy. User correction: upgrade does not mean preserving existing architecture; rework entry, process, MD ownership and persistent environment where justified. Baseline remains Rework at 7611a7f. Main, installed skills and manifests unchanged. v0.1 remains historical comparison.
+
+Read [architecture](architecture.md) first. [Workflow canvas](workflow.svg) is a visual review aid. [Focus contract](focus.md) defines the attention mechanism; [file ownership and migration](files.md) defines actual proposed paths and what is removed. [Persistent environment](persistence.md) defines project state and cold resume. [Desk traces and validation](review.md) records decisions, alternatives, tests, unresolved risks. Area process design: [product](areas/product.md), [creative](areas/creative.md), [experience](areas/experience.md), [engineering](areas/engineering.md), [inquiry and learning](areas/inquiry-learning.md).
+
+Next action: review v2 process and activation tradeoffs with user, then refine behavior of each process against research. Produce a human-reviewable accepted contract only after approval; runtime implementation is not authorized by this record. Recheck current authority, branch and actual state. Previous research synthesis is at [v0.1 research ledger](../validation.md). No live model trials or native installer verification yet.
