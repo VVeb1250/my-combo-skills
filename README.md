@@ -1,6 +1,6 @@
 # .combo
 
-**Agent-oriented work environment for Codex & Claude Code**
+**Agent-oriented work environment for Codex, Claude Code & Antigravity (candidate)**
 
 ให้ AI รับผิดชอบผลลัพธ์จริงตั้งแต่เข้าใจเจตนา ลงมือทำ ตรวจสอบ ไปจนถึงรักษาความต่อเนื่องของโปรเจกต์ โดยไม่ต้องให้ผู้ใช้คอยกำกับทุกขั้นตอน
 
@@ -166,6 +166,20 @@ Agent หลักหนึ่งตัวเป็นค่าเริ่ม�
 
 การ Merge ไม่ได้ติดตั้งลงเครื่องผู้ใช้หรือพิสูจน์คุณภาพของ Agent โดยอัตโนมัติ
 
+### Global behavioral rules (always-on)
+
+Installer ฝังเนื้อหา Policy จริงลง global instructions ของแต่ละ host ไม่ใช่ pointer ที่ให้ Agent เลือกเปิดอ่านเอง กฎ Ground before commitment และ Discover before deciding ต้องกำกับการตัดสินใจก่อนเสนอแนวทางหรือเริ่มงานที่มีผลสำคัญ ส่วน Skill ยังคงเป็น Method ที่โหลดเมื่อจำเป็น
+
+| Host | Global instructions (default home) | Rework skills |
+| --- | --- | --- |
+| Codex | `~/.codex/AGENTS.md` และ `AGENTS.override.md` หากมี override ที่ใช้งานอยู่ | `~/.codex/skills/` |
+| Claude Code | `~/.claude/CLAUDE.md` | `~/.claude/skills/` |
+| Antigravity | `~/.gemini/GEMINI.md` | `~/.gemini/config/skills/` |
+
+ติดตั้ง/อัปเดตเฉพาะ block ที่ Combo ดูแล (`<!-- BEGIN COMBO -->` ถึง `<!-- END COMBO -->`); ไม่สร้างซ้ำหรือทับคำสั่งส่วนตัวโดยเจตนา แผนและ receipt แสดงไฟล์ที่เปลี่ยน ใช้ rollback เมื่อจำเป็น เริ่ม session ใหม่แล้วตรวจ global rule และ skill discovery จริง หากใช้ `CODEX_HOME` หรือ `CLAUDE_CONFIG_DIR` ที่ไม่ใช่ default layout ต้องตรวจตำแหน่งจริงก่อน: installer เดิมยังใช้ layout ใต้ `--home` ตามตาราง ไม่ได้ remap custom config directory อัตโนมัติ
+
+กฎนี้กำกับทุกโมเดลที่ host โหลด instructions ให้ ไม่ใช่การบังคับระดับ system prompt หรือการรับประกันว่าโมเดลปฏิบัติตาม Global rules ที่ขัดกัน, งบ context และ native overrides ยังมีผล
+
 ### ทดลอง Rework ใน disposable home
 
 รันจาก repository root โดยแทน path ด้วย home สำหรับทดลองจริง ไม่ใช้ home ประจำ; Codex ต้องมี `.codex/config.toml` ใน home ทดลอง ตรวจ applicable migration/installer/native gates ก่อนใช้งานจริง
@@ -201,6 +215,19 @@ python scripts/setup-claude.py plan --home /path/to/disposable-home --manifest r
 python scripts/setup-claude.py apply --home /path/to/disposable-home --manifest rework/claude-install-manifest.json
 python scripts/setup-claude.py verify --home /path/to/disposable-home --manifest rework/claude-install-manifest.json
 ```
+
+</details>
+
+<details>
+<summary><b>Antigravity (Rework)</b></summary>
+
+```sh
+python scripts/setup-antigravity.py plan --home /path/to/disposable-home
+python scripts/setup-antigravity.py apply --home /path/to/disposable-home
+python scripts/setup-antigravity.py verify --home /path/to/disposable-home
+```
+
+Rollback ด้วย `python scripts/setup-antigravity.py rollback --home /path/to/disposable-home --receipt <receipt-path>` เมื่อได้รับอนุญาตและตรวจ drift แล้ว ใช้ global GEMINI.md และ shared Rework skills ตาม [native rules](https://antigravity.google/docs/rules/) / [skills](https://antigravity.google/docs/skills/) โดยไม่ลง Codex/Claude worker adapters หรือแก้ plugin/model settings ไม่ได้ migrate Combo จากตำแหน่ง legacy Antigravity อื่นโดยอัตโนมัติ ตรวจ native routing และ explicit-only behavior บน host จริงก่อนรับรอง
 
 </details>
 
