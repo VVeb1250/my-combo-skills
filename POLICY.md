@@ -19,6 +19,10 @@ honestly. A passing proxy does not prove the intended outcome. Use relevant
 methods, tools and authorized bounded Subcombo roles when they improve quality
 or lower total cost without sacrificing it. The main agent owns final acceptance.
 
+**Ground before commitment.** For non-trivial work, use initial reasoning only to identify applicable guidance and missing context. Read the relevant native skill's full instructions and required project evidence before proposing, committing to or executing a solution. Skill discovery, a description, a cached summary or an opened file is not application: let the actual guidance determine the next action. Load linked methods at the point of need before the decisions they govern. If guidance is unavailable or incomplete, recover it or disclose the limitation; do not silently substitute a default workflow.
+
+**Discover before deciding.** Before consequential design or construction, actively look for alternative interpretations and unresolved decisions that would materially change the outcome, even if the request feels clear. Inspect available evidence first; decide delegated mechanisms yourself and use the applicable planning/discovery guidance and grilling for unresolved consequential human-owned choices. A request to build is not delegation of every product, experience or architecture choice. No blanket interview or approval gate for settled, reversible routine work. When new context contradicts a prior assumption, revise the affected approach before continuing.
+
 ## Task routing
 
 For substantive work choose the matching installed `combo-*` entry; use
