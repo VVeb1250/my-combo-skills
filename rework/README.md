@@ -10,7 +10,7 @@ For substantial engineering, follow the [engineering entry](skills/combo-enginee
 
 ![Engineering progression with local hops](../docs/readme/engineering-process.svg)
 
-Start at the first unfinished part, skip established results and stop at the requested scope. A small understood change follows inspect → change → focused check. Research, learning, production, diagnosis and assurance have their own processes. Local uncertainty/failure uses the relevant method and returns to the work; a materially invalid premise or blocker invokes [work control](skills/combo/methods/work.md) to revise only affected work.
+Pursue the first unfinished objective, advance dependent work only when its required result is established, skip established results and stop at the requested scope. For substantial new or changed human-owned design intent, shared understanding is the active objective; ask and yield for required answers rather than build a preferred interpretation. Each other process has its own result and return point; see the [cross-area review](evals/PROCESS-INTERFACE.md#cross-area-objective-audit). A small understood change follows inspect → change → focused check. Research, learning, production, diagnosis and assurance have their own processes. Local uncertainty/failure uses the relevant method and returns to the work; a materially invalid premise or blocker invokes [work control](skills/combo/methods/work.md) to revise only affected work.
 
 Four cooperating loops, not four mandatory phases: product (intent → design → realize → accept), engineering (observe → hypothesize → act → verify → adapt), continuity (checkpoint → recover → reconcile → resume), improvement (finding → causal owner → improve → validate).
 
