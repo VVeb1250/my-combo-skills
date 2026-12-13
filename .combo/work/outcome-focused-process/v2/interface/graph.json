@@ -38,7 +38,7 @@
       "id": "I",
       "path": "core/intent.md",
       "group": "Core",
-      "role": "Resolve and preserve purpose, direction, authority, delegated freedom",
+      "role": "Resolve purpose, authority and freedom; separate inferred quality hypotheses from binding intent",
       "input": "Current request, existing contract, unresolved choices",
       "output": "Settled intent or explicit open issue"
     },
@@ -62,7 +62,7 @@
       "id": "CP",
       "path": "areas/creative/PROCESS.md",
       "group": "Creative",
-      "role": "Expressive artifact progression; choose current unresolved quality",
+      "role": "Optional expressive-quality working map; keep coupled domain/interaction relationships",
       "input": "Subject, purpose, audience, fidelity, actual artifact",
       "output": "Coherent expression and artifact, unresolved limits"
     },
@@ -102,7 +102,7 @@
       "id": "XP",
       "path": "areas/experience/PROCESS.md",
       "group": "Experience",
-      "role": "Human/player experience progression",
+      "role": "Optional human/player-experience working map; keep coupled experience drivers",
       "input": "Goals, actual scenario or playable state",
       "output": "Interaction/playable decision or experience result"
     },
@@ -288,7 +288,7 @@
       "group": "Environment",
       "role": "Checkpoint, recover, interrupt, renew context",
       "input": "Latest authority, work record, actual state",
-      "output": "Reconciled current focus and next action"
+      "output": "Reconciled question, load-bearing rationale, actual state and next action"
     },
     {
       "id": "GI",
@@ -969,8 +969,8 @@
     {
       "from": "CP",
       "to": "KS",
-      "when": "Specific medium practice or specialist is missing",
-      "result": "Discover only applicable guidance",
+      "when": "Specific medium practice or domain insight could materially improve the current expressive result",
+      "result": "Find applicable guidance or quality opportunity",
       "type": "hop"
     },
     {
@@ -1844,8 +1844,8 @@
     {
       "from": "CO",
       "to": "F",
-      "when": "Known next question but old context or missing grounding blocks continuation",
-      "result": "Prepare refreshed context and resume method",
+      "when": "Recovered question lacks load-bearing decision context or old context obstructs it",
+      "result": "Refresh only missing decision context and resume known work",
       "type": "hop"
     },
     {
@@ -2048,8 +2048,8 @@
       "from": "CP",
       "to": "CA",
       "type": "hop",
-      "when": "The creation or perception tools cannot yet produce or inspect the consequential medium faithfully",
-      "result": "Acquire only the operation required for the next meaningful candidate"
+      "when": "A missing or underused creation or perception operation materially affects intended quality",
+      "result": "Acquire or use a proportionate operation for the next meaningful candidate"
     },
     {
       "from": "CC",

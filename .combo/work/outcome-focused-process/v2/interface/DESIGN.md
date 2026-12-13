@@ -23,3 +23,7 @@ Reviewed original design, implementation, planning, wiki and continuity sections
 ## v2.3 behavioral depth
 
 See [BEHAVIOR-REVIEW.md](BEHAVIOR-REVIEW.md) for cognitive walkthroughs, evidence-to-prompt rationale, static link audit and scope limitations. Added four conditional specialist leaves; did not add native entry or Area process. Strengthened route cues, decision and observation operations across six areas, expertise and experiments. All 52 candidate file nodes fetched and 200 relative file links matched to graph in both directions, zero missing pairs; explorer graph equal. [EVAL-PLAN.md](EVAL-PLAN.md) proposes next native evaluation. No behavioral tests run.
+
+## v2.4 adaptive-focus revision
+
+[ADAPTIVE-FOCUS.md](ADAPTIVE-FOCUS.md) is the current decision record. Quality-driver-first, conditional context construction in existing focus.md, opportunity-driven expertise and capability utilization, integrated quality feedback and recoverable driver rationale. No additional runtime file owner. Previous v2.3 counts and audit are historical; graph and explorer updated for this candidate. Native behavior untested.

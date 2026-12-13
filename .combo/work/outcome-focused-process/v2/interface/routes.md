@@ -73,7 +73,7 @@ Discover quality drivers and construct or refresh task-specific decision context
 
 ## I | core/intent.md
 
-Resolve and preserve purpose, direction, authority, delegated freedom
+Resolve purpose, authority and freedom; separate inferred quality hypotheses from binding intent
 
 - HOP → QP (areas/inquiry/PROCESS.md): Factual uncertainty changes interpretation. Ground evidence; do not ask user for lookup facts.
 - HOP → ST (shared/stakeholder.md): Knowledge genuinely held by another stakeholder. Return actual answer or gap.
@@ -113,16 +113,16 @@ Product discovery: opportunity, critical assumption and value decision
 
 ## CP | areas/creative/PROCESS.md
 
-Expressive artifact progression; choose current unresolved quality
+Optional expressive-quality working map; keep coupled domain/interaction relationships
 
 - FORWARD → CD (areas/creative/direction.md): Expressive direction unresolved or actual evidence undermines it. Establish meaningful thesis.
 - FORWARD → CC (areas/creative/composition.md): Direction sufficient but whole relations unresolved. Create coherent whole candidate.
 - FORWARD → CF (areas/creative/craft.md): Direction and whole established or local revision requested. Realize, inspect and refine actual artifact.
 - HOP → QP (areas/inquiry/PROCESS.md): Material content/factual uncertainty changes communication. Ground claims.
-- HOP → KS (shared/expertise.md): Specific medium practice or specialist is missing. Discover only applicable guidance.
+- HOP → KS (shared/expertise.md): Specific medium practice or domain insight could materially improve the current expressive result. Find applicable guidance or quality opportunity.
 - HOP → E (core/evidence.md): Material artifact fidelity or integrated claim needs additional evidence. Get scoped proof or report human judgment pending.
 - TRANSFER → W (core/work.md): A substantial different governing objective is ready and coordinated work needs a new focus. Return to existing work owner with result and constraints; if no coordination needed finish locally.
-- HOP → CA (shared/capability.md): The creation or perception tools cannot yet produce or inspect the consequential medium faithfully. Acquire only the operation required for the next meaningful candidate.
+- HOP → CA (shared/capability.md): A missing or underused creation or perception operation materially affects intended quality. Acquire or use a proportionate operation for the next meaningful candidate.
 
 ## CD | areas/creative/direction.md
 
@@ -172,7 +172,7 @@ Realize and refine medium-specific quality; grounded critique
 
 ## XP | areas/experience/PROCESS.md
 
-Human/player experience progression
+Optional human/player-experience working map; keep coupled experience drivers
 
 - FORWARD → XI (areas/experience/interaction.md): Human workflow, mental model, action/feedback or recovery is the governing question. Use scenario-based design.
 - FORWARD → XG (areas/experience/gameplay.md): Player dynamics, meaningful choices, game feel or playable experience is the governing question. Use playcentric design.
@@ -401,7 +401,7 @@ Checkpoint, recover, interrupt, renew context
 - READ → RA (Actual artifacts / tests / evidence / Git): Resume or uncertain side effects. Inspect actual checkout/artifacts/runtime before retry.
 - WRITE → RW (.combo/work/<work>/WORK.md): Meaningful transition/interruption and writing authorized. Write same recoverable work record, not second ledger.
 - HOP → GI (environment/git.md): Owned coherent checkpoint valuable and authorized. Actual revision and recovery.
-- HOP → F (core/focus.md): Known next question but old context or missing grounding blocks continuation. Prepare refreshed context and resume method.
+- HOP → F (core/focus.md): Recovered question lacks load-bearing decision context or old context obstructs it. Refresh only missing decision context and resume known work.
 - TRANSFER → W (core/work.md): Scope, dependency or actual frontier changed materially. Selective reconciliation.
 
 ## GI | environment/git.md

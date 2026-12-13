@@ -33,3 +33,7 @@ Fix ordinary briefs, environments, arm versions, constraints, evaluation criteri
 
 ## Decision rule
 Promote only if meaningful requested quality and/or cost per accepted result improves on the tested distribution without material correctness, authority, continuity or usability regressions. If activation fails, test the thin-alias alternative; if active focus correct but quality fails, diagnose area behavior or capability rather than add routing; if outputs improve but overhead is excessive, remove redundant reads/hops. No fixed threshold chosen without pilot variability and human acceptance criteria. Retain baseline and rollback.
+
+## v2.4 comparison extension
+
+Compare v2.3 against v2.4 under matched task, model, harness, tools, budget and independent outcome checks. Include sparse high-ambition prompts and paired rich-context prompts; evaluate whether context changes consequential decisions, utilization of capabilities, integrated quality, and cost. Clear bounded repairs and fidelity-locked tasks reject unnecessary discovery. Recover load-bearing relationships from .combo in a fresh session. Separate quality from activation or trace adherence. No mandatory blueprint in test briefs. No runs yet.

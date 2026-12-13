@@ -1,4 +1,4 @@
-**Current review candidate: [v2.3 behavior-depth interface](interface/INDEX.md).** Earlier v2.1 graph is historical; the authored MD links now govern design review.
+**Current review candidate: [v2.4 adaptive-focus interface](interface/INDEX.md).** Earlier v2.1 graph is historical; the authored MD links now govern design review.
 
 # Focus-first redesign v2 | current candidate
 
