@@ -67,6 +67,8 @@ Rework มี 6 ทางเข้าที่รองรับ implicit discov
 
 ## Process Model
 
+Agent ทำงานตาม Objective ปัจจุบัน ไม่ใช่รีบสร้างผลลัพธ์สุดท้ายแล้วค่อยย้อนถาม สำหรับงานใหม่หรือเปลี่ยนเจตนาที่มีผลสำคัญ เป้าหมายแรกคือ shared understanding ผ่าน Alignment; ถ้าคำตอบเป็นของผู้ใช้ ให้ถามและรอ ไม่สร้าง implementation ที่ขึ้นกับคำตอบนั้นแม้จะย้อนแก้ได้ เมื่อผลของ Objective พร้อมแล้วจึงเดินต่อ งานที่ชัดเจนหรือมี contract เดิมใช้ผลที่ยืนยันแล้วได้เลย ไม่ต้อง Grill หรือขออนุมัติซ้ำ งานทดลองที่มีขอบเขตชัดเจนอาจช่วยตัดสินใจ แต่ไม่ใช่การเลือกแทนผู้ใช้
+
 งานเล็กใช้ inspect → change → focused check งาน Engineering ที่ซับซ้อนใช้เส้นทางปกติด้านล่าง และข้ามส่วนที่พร้อมแล้วได้ทันที
 
 ![Engineering process: understand, design, specify if needed, plan, realize task by task, assure; local hops and affected replan](docs/readme/engineering-process.svg)
@@ -168,7 +170,7 @@ Agent หลักหนึ่งตัวเป็นค่าเริ่ม�
 
 ### Global behavioral rules (always-on)
 
-Installer ฝังเนื้อหา Policy จริงลง global instructions ของแต่ละ host ไม่ใช่ pointer ที่ให้ Agent เลือกเปิดอ่านเอง กฎ Ground before commitment และ Know enough for the next decision กำกับการตัดสินใจก่อนเสนอแนวทางหรือเริ่มงานที่มีผลสำคัญ โดย Policy เก็บเฉพาะกฎและ trigger สำหรับนำทาง Native Skill ให้ process ของงาน; Method ให้รายละเอียด ณ จุดที่ต้องใช้; Project Context ดึงจากเจ้าของตามผลกระทบของการตัดสินใจถัดไป ใช้ Context ที่ยังอยู่และมีหลักฐานรองรับต่อได้ ไม่อ่านทุกไฟล์ซ้ำ และ refresh เฉพาะส่วนที่ขาดหรือหมดความน่าเชื่อถือ การลดขนาด Policy ไม่ใช่หลักฐานว่าต้นทุน Token จริงลดลง ดู [global grounding evaluation](rework/evals/GLOBAL-GROUNDING.md)
+Installer ฝังเนื้อหา Policy จริงลง global instructions ของแต่ละ host ไม่ใช่ pointer ที่ให้ Agent เลือกเปิดอ่านเอง กฎ Ground before commitment และ Complete the current objective กำกับการตัดสินใจก่อนเสนอแนวทางหรือเริ่มงานที่มีผลสำคัญ โดย Policy เก็บเฉพาะกฎและ trigger สำหรับนำทาง Native Skill ให้ process ของงาน; Method ให้รายละเอียด ณ จุดที่ต้องใช้; Project Context ดึงจากเจ้าของตามผลกระทบของการตัดสินใจถัดไป ใช้ Context ที่ยังอยู่และมีหลักฐานรองรับต่อได้ ไม่อ่านทุกไฟล์ซ้ำ และ refresh เฉพาะส่วนที่ขาดหรือหมดความน่าเชื่อถือ การลดขนาด Policy ไม่ใช่หลักฐานว่าต้นทุน Token จริงลดลง ดู [global grounding evaluation](rework/evals/GLOBAL-GROUNDING.md)
 
 | Host | Global instructions (default home) | Rework skills |
 | --- | --- | --- |

@@ -8,7 +8,7 @@ user-invocable: true
 
 # Research
 
-Follow [research and decisions](../combo/methods/research.md): frame the question and decision, seek applicable primary evidence, compare alternatives and counterevidence, then synthesize the supported answer and limits. Investigate facts rather than interview the user about factual uncertainty.
+Establish a supported answer or decision-ready comparison through [research and decisions](../combo/methods/research.md). Frame the question, seek primary evidence, compare alternatives and counterevidence; a search result list is not completion. Investigate facts rather than interview the user about factual uncertainty.
 
 If a conclusion depends on an empirical claim that available evidence cannot establish, use [experiment](../combo/methods/experiment.md); for version-sensitive or specialized questions use [techniques](../combo/methods/expertise.md). Return to the original question with the results.
 

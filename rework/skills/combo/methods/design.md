@@ -2,7 +2,7 @@
 
 ## Design loop: establish → model → explore → compose → challenge → resolve
 
-**Establish.** Identify intended outcome, affected boundary, binding decisions, actual system, constraints and quality obligations. Use [alignment](alignment.md) for missing intent and [domain modeling](domain-modeling.md) for consequential semantic changes. Identify what must be preserved, replaced or newly produced. Start from the problem, not a preferred framework.
+**Establish.** Identify intended outcome, affected boundary, binding decisions, actual system, constraints and quality obligations. Use [alignment](alignment.md) for missing intent and [domain modeling](domain-modeling.md) for consequential semantic changes. If a human-owned answer is required, ask and wait before committing dependent mechanisms; explore provisional alternatives only to inform that choice. Identify what must be preserved, replaced or newly produced. Start from the problem, not a preferred framework.
 
 **Model.** Work through entities, identity, relationships, ownership, data shape/access patterns, state transitions, lifetimes, interfaces, ordering and invariants before choosing mechanisms. Trace normal and failure scenarios. Make legitimate states easy and invalid states difficult to represent; validate/translate at real boundaries. Do not force exclusive states when the domain permits concurrent behavior. Identify consumers, inputs, outputs and how subsystem responsibilities compose.
 

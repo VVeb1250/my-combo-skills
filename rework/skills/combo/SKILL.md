@@ -8,7 +8,7 @@ user-invocable: true
 
 # Combo
 
-Use this index only when a route is unknown or explicitly requested. For substantial software changes, follow the [engineering progression](../combo-engineering/SKILL.md): understand, design, specify when needed, plan, realize, assure. For other work, start with its own process below. If you already know the needed method, read it directly and carry on; do not walk this map as a checklist.
+Use this index only when a route is unknown or explicitly requested. For substantial software changes, follow the [engineering progression](../combo-engineering/SKILL.md): understand, design, specify when needed, plan, realize, assure. For other work, start with its own process below. If you already know the needed method, read it directly. Pursue its result for the calling objective, then return; do not walk this map as a checklist or advance on an unresolved prerequisite.
 
 ## Start or continue the requested work
 

@@ -1,6 +1,6 @@
 # Techniques by problem
 
-Choose the observation or decision you cannot yet make reliably. These are targeted methods, not language lessons. Read one relevant page, then return to the project evidence.
+Choose the observation or decision you cannot yet make reliably. These are targeted methods, not language lessons. Read only relevant pages, establish the observation or decision with project evidence, and return the finding and limits to the caller. A technique supplies evidence or an intervention choice; it does not authorize implementation.
 
 | Signal | Technique |
 |---|---|

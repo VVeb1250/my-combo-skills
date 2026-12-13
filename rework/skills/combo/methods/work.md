@@ -1,6 +1,6 @@
 # Keep work moving when the route changes
 
-The current request is the goal. Continue the current process when its next step is clear. Use this method for material changes to intent, design, dependencies or evidence, a blocked plan, or genuinely difficult coordination; not for each task, local question or routine handoff.
+The requested result sets the stopping point; the active objective sets the next work. Continue until its result is grounded, not merely attempted. A required human answer ends dependent work for this turn; resume that objective on the answer, not on an assumption. Use this method for material changes to intent, design, dependencies or evidence, a blocked plan, or genuinely difficult coordination; not for each task, local question or routine handoff.
 
 For substantial engineering, the usual progression is understand → design and reviewable contract as needed → plan → prepare and realize each ready task → integrated assurance. Established results need not be redone; stop wherever the user asked. Other work follows its own native process. When coordination is needed, [planning](planning.md) supplies the plan and next ready task to the current work; do not keep a second plan or execute a second task loop here. Use the [map](../SKILL.md) only when the route is unknown. Project = durable environment; work = requested outcome; task = verifiable unit (including discovery, design, experiment or verification); action = local operation. Manage work/tasks only as useful, not every action.
 
