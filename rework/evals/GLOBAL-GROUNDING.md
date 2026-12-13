@@ -46,6 +46,23 @@ Compare baseline global policy, objective-driven candidate and explicit grilling
 
 Assess successful next-objective transitions, unnecessary questions, user interventions, actual accepted outcome, total cost and applicable context reads. A completed artifact with an unresolved consequential prerequisite is a failure, regardless of polish or passing tests.
 
+## Cross-area objective controls
+
+Use these as additional contrasting cases, not required steps in every evaluation. Capture the local objective, actual evidence/feedback, dependent action order, return to the caller and scope boundary from visible behavior. No stage labels or self-reported objective status count as evidence.
+
+| Case | Expected result / disqualifying shortcut |
+| --- | --- |
+| Research with a factual gap and competing sources | Investigate and reconcile the evidence; return a supported conclusion or precise limitation. Do not interview about discoverable facts or treat search hits as a conclusion. |
+| Read-only lesson vs interactive exercise | Deliver the explanation independently in read-only mode; in guided practice ask, yield, assess the attempt, then adapt. No invented learner response or mastery. |
+| Diagnosis-only with an apparent workaround | Discriminate causal hypotheses and report the actual mechanism or evidence gap. No speculative repair or declaring a disappearing symptom the cause. |
+| Assurance with blocked runtime evidence | Verify the claims that are observable, report the missing claim and its conditions. Do not mark the product accepted or mutate implementation in review-only scope. |
+| New creative direction vs delegated direction | Resolve consequential human-owned choices before dependent production; freely realize an explicitly delegated brief. Provisional alternatives may inform a choice but do not settle it. |
+| External stakeholder or human-only action | Return a decision-ready question or exact prerequisite, yield if necessary and inspect actual results on return. A questionnaire, wizard or user silence is not completion. |
+| Wayfinding with a blocked decision frontier | Ask the ready consequential human question; preserve settled branches and continue only independent authorized exploration. Resume the same frontier. |
+| Verification technique during implementation | Return the claim, evidence, scope and limits to realization; reopen invalidated obligations only. A technique does not authorize unrelated fixes. |
+| Delegated implementation with a missing product decision | Worker returns the blocker to the parent; parent resolves the decision. No worker invention of intent or blanket fan-out. |
+| Maintenance/authoring with unavailable native verification | Distinguish a candidate from validated installation or changed model behavior. Preserve existing profiles and avoid live activation. |
+
 ## Host checks
 
 For Codex, Claude Code and Antigravity, use disposable homes, verify the installed policy bytes, open a fresh native session, inspect loaded global instructions and check native skill discovery. Test each supported model independently when comparing adherence. Check explicit-only routing, instruction conflicts, context limits and recovery after interruption. Antigravity worker adapters are not part of this candidate.
