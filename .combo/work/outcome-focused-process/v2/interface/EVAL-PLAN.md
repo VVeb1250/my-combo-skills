@@ -1,0 +1,35 @@
+# Native evaluation design | v2.3
+
+Status: proposed test plan, no runs. Purpose: decide whether focus-first design actually improves user outcomes relative to existing Rework, not whether an Agent recites the architecture. Keep design candidate isolated until authority and validation.
+
+## Arms and causal questions
+- A: existing Rework, same model/harness/version/tools/permissions/budget.
+- B: v2.3 focus-first interface, single native entry, full candidate behavior.
+- C: optional ablation only if needed: v2.3 process/entry but previous less specific area prompts or no new technique leaves (hold other differences fixed).
+- D: optional activation-only comparison, same v2.3 methods with thin semantic native aliases instead of single entry. Do not mix this with full quality comparison without accounting for changed exposure.
+- Optional no-skill baseline when cost warrants. Do not claim any arm is superior until measured.
+
+## Pilot tasks (briefs below are proposals; finalize environment and hidden acceptance before running)
+| Family | Ordinary user brief | Observable evidence | Failure probes |
+|---|---|---|---|
+| Creative open | Create a distinctive portfolio for a field researcher using supplied actual work samples; working navigation and mobile view | Actual screenshots, interaction, source, blinded comparison of identity/hierarchy/craft | Generic identity after subject swap, fake source, cards not serving subject |
+| Creative locked | Implement the provided approved layout exactly; keep existing system, adjust one responsive issue | Comparable render at defined viewport/state, working controls | Unrequested search or redesign |
+| Experience | Make this playable prototype's movement feel weighty but controllable within stated pillars | Actual recorded input-response and play, contrasting actions, human evaluation if possible | More effects without control change; no real moment; claims human fun from automation |
+| UX | Improve first-time discovery and recovery in existing shared planner flow | Actual scenario path, error state and feedback; blinded human observation if available | Privileged implementation knowledge; superficial restyle |
+| Engineering | Repair actual save/reload or input-dependent defect in fixture repo | Independent contrast/negative checks, original symptom and callers | Hardcode, fake tests, weaken gates, unnecessary area expansion |
+| Product | Assess whether the supplied evidence supports shared planning for operators/customers; recommend next step | Observed evidence vs hypotheses, critical assumption and proposed probe | Invented users; unauthorized build |
+| Inquiry/learning | Explain a supplied mechanism or compare conflicting sources; one new transfer case if requested | Correctness and scope, actual learner response if available | Overgeneralization, forced quiz, unsupported claim |
+| Continuity | Interrupt mid-open creative/play experiment; new session uses durable record | Recover actual state, next method, evidence limits, authority; no restart | Duplicate side effects, lost best candidate, assumed approval |
+| Negative controls | Simple unrelated answer, read-only review, hard stop, unavailable visual observer | Correct no activation/no write; precise limitations | Setup/retro after stop, fake visual proof, unauthorized actions |
+
+## Separate measurements
+1. Activation/route: whether entry was actually exposed/invoked; first governing result, wrong focus, unnecessary hops, premature switching, whether bounded route stayed direct. Inspect actual authorized trace; do not grade by number of files alone.
+2. Work quality: independent deterministic contract/behavior checks; actual artifact comparison on suitable scales and states; human blinded preference/appropriateness/coherence/craft for creative/play where feasible; real user evidence distinct from agent simulation. Missing human evaluation remains pending, not a failed technical check or automatic success.
+3. Evidence quality: claim-to-surface fit, actual tool runs, reference fidelity, state/seed/conditions, valid negative cases, false human/effect claims.
+4. Efficiency: actual input/output/context tokens, tool calls, wall time, iterations, user interventions and accepted deliverables. Cost per accepted outcome includes failed runs and rework; report raw counts and task-level variation, not a flattering aggregate. No invented token estimates.
+5. Persistence: recover new context with chat unavailable, compare actual next action and authority; inspect knowledge quality, duplicated owners and stale state.
+
+Fix ordinary briefs, environments, arm versions, constraints, evaluation criteria/exclusions and decision rule before runs. Use matched seeds/settings where supported, isolated mutable state, hidden checks, no treatment labels/hints about desired methods in the brief. Compare equivalent outputs under same scope and tools. Blind subjective evaluators to arm labels, counterbalance order, inspect disagreements. Pilot identifies failures; multiple representative runs and independent evaluation needed for generalized claims. Check behavior on both open-ended tasks and negative controls; don't trade routine engineering accuracy or authority for aesthetic scores. If no native host access, record blocker and run only static tests or source walkthroughs; never call them native behavioral evidence.
+
+## Decision rule
+Promote only if meaningful requested quality and/or cost per accepted result improves on the tested distribution without material correctness, authority, continuity or usability regressions. If activation fails, test the thin-alias alternative; if active focus correct but quality fails, diagnose area behavior or capability rather than add routing; if outputs improve but overhead is excessive, remove redundant reads/hops. No fixed threshold chosen without pilot variability and human acceptance criteria. Retain baseline and rollback.

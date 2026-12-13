@@ -1,6 +1,6 @@
-# Combo v2.2 | authored process interface candidate
+# Combo v2.3 | behavior-depth candidate
 
-Read [changes and audit status](DESIGN.md) first. [Desk AX audit](AX-REVIEW.md) traces concrete draft routes and failure cases. [Agent entry](skills/combo/SKILL.md) is the proposed native interface. [Exact authored routes](routes.md), [graph inventory](graph.json) and [Explorer](explorer.html) reflect this candidate. Open [previous graph](../graph/INDEX.md) only for historical comparison, not current behavior.
+Read [behavioral review and static audit](BEHAVIOR-REVIEW.md) first; [architecture changes](DESIGN.md) preserve the v2.2 history. [Native evaluation plan](EVAL-PLAN.md) defines the next evidence gate. [Desk AX audit](AX-REVIEW.md) traces concrete draft routes and failure cases. [Agent entry](skills/combo/SKILL.md) is the proposed native interface. [Exact authored routes](routes.md), [graph inventory](graph.json) and [Explorer](explorer.html) reflect this candidate. Open [previous graph](../graph/INDEX.md) only for historical comparison, not current behavior.
 
 ## Review by responsibility
 - Core: [core/work.md](skills/combo/core/work.md), [core/focus.md](skills/combo/core/focus.md), [core/intent.md](skills/combo/core/intent.md), [core/evidence.md](skills/combo/core/evidence.md)
@@ -9,4 +9,4 @@ Read [changes and audit status](DESIGN.md) first. [Desk AX audit](AX-REVIEW.md) 
 - Environment: [environment/project.md](skills/combo/environment/project.md), [environment/knowledge.md](skills/combo/environment/knowledge.md), [environment/continuity.md](skills/combo/environment/continuity.md), [environment/git.md](skills/combo/environment/git.md), [environment/improvement.md](skills/combo/environment/improvement.md), [environment/maintenance.md](skills/combo/environment/maintenance.md)
 - Techniques: [techniques/INDEX.md](skills/combo/techniques/INDEX.md)
 
-Next session: read DESIGN.md and current entry/area, compare the exact old guarantees and run design-level AX/behavior audit. Runtime remains unchanged. Current authority and actual branch govern.
+Next session: review remaining original method parity (formal/benchmark/runtime verification, specification and uncommon maintenance), compress redundant entry/route cues, then test authorized isolated native activation and actual behavior using EVAL-PLAN.md. Current v2.3 draft is not installed or accepted. Current authority and actual branch govern.

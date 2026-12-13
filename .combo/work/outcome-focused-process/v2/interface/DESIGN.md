@@ -1,4 +1,4 @@
-# v2.2: interface-driven redesign
+# v2.3: interface-driven redesign and behavioral depth
 
 Status: authored design candidate, not active/installed. Supersedes v2.1 graph for review; preserves historical graph. User authorized changing process model, ownership and graph while designing. This is not implementation/installation approval.
 
@@ -11,11 +11,15 @@ Status: authored design candidate, not active/installed. Supersedes v2.1 graph f
 - **Recovery:** project.md returns route pointers; continuity restores actual state; work only if frontier changed. .combo root changes only discovery routes. One work record; accepted design, hypotheses, grounded knowledge and actual evidence distinct.
 
 ## Candidate
-The files in skills/combo/ and POLICY.md are reviewable agent-facing MD drafts, not installed. Graph.json and routes.md are authored-link inventory. Relative internal links checked programmatically in the generated draft before commit. 48 file nodes, 55 total nodes (including six record owners and exit), 224 explicit conditional links/I/O edges. Counts differ because redundant return edges and duplicate process owners were removed. No behavior claim from link count.
+The files in skills/combo/ and POLICY.md are reviewable agent-facing MD drafts, not installed. Graph.json and routes.md are authored-link inventory. Relative internal links checked programmatically in the generated draft before commit. 52 file nodes, 59 total nodes (including six record owners and exit), 235 explicit conditional links/I/O edges in the current v2.3 candidate. Counts differ because redundant return edges and duplicate process owners were removed. No behavior claim from link count.
 
 ## Remaining audit
 Compare engineering/assurance/spec/knowledge/continuity guarantees to exact old methods, especially uncommon migration, interruption and tooling cases. Technique drafts are condensed (not byte-preserved); validate against original technique details before promotion. Test native entry activation (single entry vs thin shortcuts), context selection, actual artifact/play feedback, cost per accepted outcome, negative controls and cold resume. Review wording for ambiguity, overlap, instruction conflicts, and correct knowledge authority. The candidate is not ready for installer or merge. Next: behavior/AX audit and targeted revisions, then matched native trials with authority. No compiler or native tests run.
 
 ## Targeted parity and AX correction pass
 
-Reviewed original design, implementation, planning, wiki and continuity sections. Restored explicit intervention choice and deep-module reasoning, independent property/contrast checks, native gate integrity and workaround retirement, dirty-state/unknown-side-effect recovery, interrupt distinctions and wiki self-justification checks. Added material project I/O points in local methods: direction, composition, craft evidence, scenario/playable hypotheses, mechanism drafts and verified behavior. Clarified entry precedence and same-question recursion guards. These are authored-source corrections, not full historical guarantee equivalence or native tests. Full original technique review remains pending.
+Reviewed original design, implementation, planning, wiki and continuity sections. Restored explicit intervention choice and deep-module reasoning, independent property/contrast checks, native gate integrity and workaround retirement, dirty-state/unknown-side-effect recovery, interrupt distinctions and wiki self-justification checks. Added material project I/O points in local methods: direction, composition, craft evidence, scenario/playable hypotheses, mechanism drafts and verified behavior. Clarified entry precedence and same-question recursion guards. These are authored-source corrections, not full historical guarantee equivalence or native tests. The five original technique files have since been restored verbatim in v2.3; compare remaining formal/runtime/benchmark methods before promotion.
+
+## v2.3 behavioral depth
+
+See [BEHAVIOR-REVIEW.md](BEHAVIOR-REVIEW.md) for cognitive walkthroughs, evidence-to-prompt rationale, static link audit and scope limitations. Added four conditional specialist leaves; did not add native entry or Area process. Strengthened route cues, decision and observation operations across six areas, expertise and experiments. All 52 candidate file nodes fetched and 200 relative file links matched to graph in both directions, zero missing pairs; explorer graph equal. [EVAL-PLAN.md](EVAL-PLAN.md) proposes next native evaluation. No behavioral tests run.
