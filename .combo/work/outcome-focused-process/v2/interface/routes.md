@@ -492,19 +492,20 @@ No explicit outgoing link; return to caller or stop.
 
 ## TF | techniques/formal-verification.md
 
-Consequential invariant beyond examples
+Consequential invariant, faithful proof/model checks and correspondence drift
 
-No explicit outgoing link; return to caller or stop.
+- HOP → CA (shared/capability.md): Reusable checker needs a validated invocation or discoverable operation. Validate and expose the existing check with coverage, synchronization and limits.
 
 ## TB | techniques/benchmark.md
 
-Comparable performance/cost measurement
+Fair measurement, limiter diagnosis and noise-aware sustained improvement
 
 - HOP → TE (techniques/evaluation-validity.md): Comparator, metric or noise validity unclear. Ground evaluation design before claim.
+- HOP → CA (shared/capability.md): Reusable measurement runner needs actual validation or discoverability. Expose verified invocation, workload and limitations at existing owner.
 
 ## TR | techniques/runtime-verification.md
 
-Faithful actual user path and state observation
+Faithful actual product observation or reusable runtime verification capability
 
 - HOP → CA (shared/capability.md): Runtime operation or observation unavailable or too costly. Find faithful capability; return and use it.
 

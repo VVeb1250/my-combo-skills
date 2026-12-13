@@ -366,25 +366,25 @@
       "id": "TF",
       "path": "techniques/formal-verification.md",
       "group": "Techniques",
-      "role": "Consequential invariant beyond examples",
-      "input": "Model, invariants, assumptions",
-      "output": "Scoped proof or limitation"
+      "role": "Consequential invariant, faithful proof/model checks and correspondence drift",
+      "input": "Risk/property, actual owners, bounds, assumptions and prior sync if any",
+      "output": "Scoped result, counterexample/correspondence and actual limits"
     },
     {
       "id": "TB",
       "path": "techniques/benchmark.md",
       "group": "Techniques",
-      "role": "Comparable performance/cost measurement",
-      "input": "Baseline, inputs, environment, claim",
-      "output": "Measured comparison and limitations"
+      "role": "Fair measurement, limiter diagnosis and noise-aware sustained improvement",
+      "input": "Claim, equivalent outcomes, workload, metric, baseline and conditions",
+      "output": "Actual comparable measurement, noise, correctness and limits"
     },
     {
       "id": "TR",
       "path": "techniques/runtime-verification.md",
       "group": "Techniques",
-      "role": "Faithful actual user path and state observation",
-      "input": "Scenario, runtime, expected behavior",
-      "output": "Observed real path and failure evidence"
+      "role": "Faithful actual product observation or reusable runtime verification capability",
+      "input": "Actual surface, claim, existing tools, prerequisites and isolation",
+      "output": "Actual observed behavior/evidence or validated reusable control loop and limits"
     },
     {
       "id": "RI",
@@ -2288,6 +2288,20 @@
       "type": "direct",
       "when": "Explicit design/specification drafting or contract amendment requested",
       "result": "Develop reviewable intended design within scope; no implied build"
+    },
+    {
+      "from": "TF",
+      "to": "CA",
+      "when": "Reusable checker needs a validated invocation or discoverable operation",
+      "result": "Validate and expose the existing check with coverage, synchronization and limits",
+      "type": "hop"
+    },
+    {
+      "from": "TB",
+      "to": "CA",
+      "when": "Reusable measurement runner needs actual validation or discoverability",
+      "result": "Expose verified invocation, workload and limitations at existing owner",
+      "type": "hop"
     }
   ],
   "semantics": {
@@ -2301,5 +2315,5 @@
     "write": "durable authorized change",
     "exit": "scope stop"
   },
-  "common": "Every local call returns its actual result, evidence, limitations and affected constraints to the actual caller. Return arrows are implicit caller-specific, not fixed global graph edges. Area PROCESS and work own progression only within scope. Work coordinates coherent quality-driven results; focus.md conditionally constructs or refreshes decision context, not as compulsory controller. The graph includes explicit I/O edges only; local methods may directly inspect known canonical sources and preserve material evidence at existing owners. POLICY is optional host injection, not a file all agents must reread. SKILL contains essential constraints independently. A known canonical owner can be read or written directly within established authority. Named I/O edges identify material occasions, not extra mandatory intermediate method reads. Same-question re-entry cannot recurse. Specialist technique leaves are conditional practice, not another area lifecycle. Prefer direct known leaves; use expertise discovery only for unmet consequential gaps. A completed local or area result returns to its actual caller or finishes; do not load work.md just to close bounded work. Quality drivers can couple areas. Area maps are optional support. Rich brief or clear action bypasses construction; no mandatory blueprint. No new record or inferred approval. Sufficiency is relative to the next commitment; actively expose material unknowns, contrast alternatives and recover canonical decisions first. Explicit grilling requires actual shared understanding and confirmation; ordinary work resolves only relevant human-owned choices. Keep fog distinct from sharp blocked questions and exclusions. One work map, no compulsory gate for bounded/reversible work. Existing work is the only mutable coordination owner; canonical decisions, domain facts and evidence live once at their existing owners. Read low-resolution map then zoom into relevant prerequisites. Recompute frontier after material resolution; persist only recoverable decision context. Documentation grows with decisions, not lifecycle paperwork. Use existing specs/knowledge and native owners; work maps are mutable pointers and unresolved state. Generated stable index and active-work shelf have separate lifecycles. Storm Passage is inspiration for focus, not a one-shot support requirement. Navigation node includes two independently maintained views: stable project knowledge and active work discovery. The existing legacy compiler does not index work; use its known active-work shelf directly, pending a verified generator enhancement. Semantic links are decision-relevant discovery cues, not required traversal. Reconcile changed propositions and affected consumers only; generated structure or prose cannot prove truth. Document authoring behavior lives in existing knowledge/specification and domain owners. Gardening is point-of-use knowledge maintenance, not a separate process. Retain valid knowledge; preserve unique rationale, evidence and stable references when consolidating/retiring. Existing inactive semantics only when applicable. Entry separates requested scope from coordination and local methods; focus owns sufficiency, work owns scheduling, wayfinding owns large-space mapping. A known caller receives local findings; no new controller. Explicit spec-only route never implies production."
+  "common": "Every local call returns its actual result, evidence, limitations and affected constraints to the actual caller. Return arrows are implicit caller-specific, not fixed global graph edges. Area PROCESS and work own progression only within scope. Work coordinates coherent quality-driven results; focus.md conditionally constructs or refreshes decision context, not as compulsory controller. The graph includes explicit I/O edges only; local methods may directly inspect known canonical sources and preserve material evidence at existing owners. POLICY is optional host injection, not a file all agents must reread. SKILL contains essential constraints independently. A known canonical owner can be read or written directly within established authority. Named I/O edges identify material occasions, not extra mandatory intermediate method reads. Same-question re-entry cannot recurse. Specialist technique leaves are conditional practice, not another area lifecycle. Prefer direct known leaves; use expertise discovery only for unmet consequential gaps. A completed local or area result returns to its actual caller or finishes; do not load work.md just to close bounded work. Quality drivers can couple areas. Area maps are optional support. Rich brief or clear action bypasses construction; no mandatory blueprint. No new record or inferred approval. Sufficiency is relative to the next commitment; actively expose material unknowns, contrast alternatives and recover canonical decisions first. Explicit grilling requires actual shared understanding and confirmation; ordinary work resolves only relevant human-owned choices. Keep fog distinct from sharp blocked questions and exclusions. One work map, no compulsory gate for bounded/reversible work. Existing work is the only mutable coordination owner; canonical decisions, domain facts and evidence live once at their existing owners. Read low-resolution map then zoom into relevant prerequisites. Recompute frontier after material resolution; persist only recoverable decision context. Documentation grows with decisions, not lifecycle paperwork. Use existing specs/knowledge and native owners; work maps are mutable pointers and unresolved state. Generated stable index and active-work shelf have separate lifecycles. Storm Passage is inspiration for focus, not a one-shot support requirement. Navigation node includes two independently maintained views: stable project knowledge and active work discovery. The existing legacy compiler does not index work; use its known active-work shelf directly, pending a verified generator enhancement. Semantic links are decision-relevant discovery cues, not required traversal. Reconcile changed propositions and affected consumers only; generated structure or prose cannot prove truth. Document authoring behavior lives in existing knowledge/specification and domain owners. Gardening is point-of-use knowledge maintenance, not a separate process. Retain valid knowledge; preserve unique rationale, evidence and stable references when consolidating/retiring. Existing inactive semantics only when applicable. Entry separates requested scope from coordination and local methods; focus owns sufficiency, work owns scheduling, wayfinding owns large-space mapping. A known caller receives local findings; no new controller. Explicit spec-only route never implies production. Specialist depth is restored locally for formal correspondence, benchmark integrity and runtime control; use actual native surface directly for a single bounded observation."
 }
