@@ -14,4 +14,5 @@ Other constraints remain real: functional behavior, discoverability, accessibili
 - Material content/factual uncertainty changes communication: [areas/inquiry/PROCESS.md](../inquiry/PROCESS.md). Ground claims
 - Specific medium practice or specialist is missing: [shared/expertise.md](../../shared/expertise.md). Discover only applicable guidance
 - Material artifact fidelity or integrated claim needs additional evidence: [core/evidence.md](../../core/evidence.md). Get scoped proof or report human judgment pending
-- Coherent expressive result or substantial different quality objective is ready: [core/work.md](../../core/work.md). Return result, constraints, candidate refs and limits
+- A substantial different governing objective is ready and coordinated work needs a new focus: [core/work.md](../../core/work.md). Return to existing work owner with result and constraints; if no coordination needed finish locally
+- The creation or perception tools cannot yet produce or inspect the consequential medium faithfully: [shared/capability.md](../../shared/capability.md). Acquire only the operation required for the next meaningful candidate

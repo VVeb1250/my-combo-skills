@@ -1,5 +1,5 @@
 {
-  "status": "v2.2 authored interface candidate, design-only; derived from actual conditional links in candidate MDs; not installed or behaviorally validated.",
+  "status": "v2.3 behavior-depth candidate; design-only, actual authored MD links and named I/O; not installed or behaviorally validated.",
   "base": "interface/skills/combo/ (POLICY.md at interface root)",
   "nodes": [
     {
@@ -441,6 +441,38 @@
       "role": "Respect requested stopping point and authority",
       "input": "Actual result, claims and remaining obligations",
       "output": "Accepted / partial / blocked / read-only findings"
+    },
+    {
+      "id": "TL",
+      "path": "techniques/visual-layout.md",
+      "group": "Techniques",
+      "role": "Compose and diagnose 2D layouts using actual content, type, hierarchy and visual identity",
+      "input": "Subject, direction, content, whole render or candidate, relevant size/state",
+      "output": "Improved composition or craft with actual comparative observations"
+    },
+    {
+      "id": "TT",
+      "path": "techniques/temporal-craft.md",
+      "group": "Techniques",
+      "role": "Compose and diagnose motion, sequence, timing and audiovisual continuity",
+      "input": "Intended beat/response, actual playback, relevant input/state",
+      "output": "Refined timing/sequence or motion finding"
+    },
+    {
+      "id": "TC",
+      "path": "techniques/spatial-craft.md",
+      "group": "Techniques",
+      "role": "Develop visual spatial composition, forms, lighting and material relationships",
+      "input": "Intended spatial/form expression, actual blockout/render, camera and use conditions",
+      "output": "Coherent spatial candidate or craft intervention with multiple relevant views"
+    },
+    {
+      "id": "TG",
+      "path": "techniques/game-feel.md",
+      "group": "Techniques",
+      "role": "Isolate input-response, tuning, amplification and intention-support deficits in a playable moment",
+      "input": "Playable question, actual interaction baseline, desired weight/clarity/challenge",
+      "output": "Observed feel-related behavior, tuned prototype or bounded next hypothesis"
     }
   ],
   "edges": [
@@ -951,8 +983,8 @@
     {
       "from": "CP",
       "to": "W",
-      "when": "Coherent expressive result or substantial different quality objective is ready",
-      "result": "Return result, constraints, candidate refs and limits",
+      "when": "A substantial different governing objective is ready and coordinated work needs a new focus",
+      "result": "Return to existing work owner with result and constraints; if no coordination needed finish locally",
       "type": "transfer"
     },
     {
@@ -1042,7 +1074,7 @@
     {
       "from": "CF",
       "to": "KS",
-      "when": "Specific craft or critique knowledge is missing",
+      "when": "Specific craft or critique knowledge is missing beyond an available directly linked technique",
       "result": "Find applicable expert practice, not generic design advice",
       "type": "hop"
     },
@@ -2011,6 +2043,83 @@
       "type": "write",
       "when": "Consequential independent observation or behavior verification needed for later work",
       "result": "Preserve real scoped evidence, revision and applicable conditions"
+    },
+    {
+      "from": "CP",
+      "to": "CA",
+      "type": "hop",
+      "when": "The creation or perception tools cannot yet produce or inspect the consequential medium faithfully",
+      "result": "Acquire only the operation required for the next meaningful candidate"
+    },
+    {
+      "from": "CC",
+      "to": "TL",
+      "type": "hop",
+      "when": "A 2D composition or layout requires focused visual construction or diagnosis",
+      "result": "Use real content and whole arrangement; return candidate/finding"
+    },
+    {
+      "from": "CC",
+      "to": "TC",
+      "type": "hop",
+      "when": "A spatial or 3D composition requires focused form, massing or camera work",
+      "result": "Use actual blockout/views; return spatial candidate"
+    },
+    {
+      "from": "CF",
+      "to": "TL",
+      "type": "hop",
+      "when": "Type, grouping, hierarchy or layout treatment is the dominant 2D craft problem",
+      "result": "Improve the actual visual relation, compare at relevant scale"
+    },
+    {
+      "from": "CF",
+      "to": "TT",
+      "type": "hop",
+      "when": "Motion, editing, feedback timing or sequence is the dominant craft problem",
+      "result": "Inspect actual playback and refine the responsible temporal relation"
+    },
+    {
+      "from": "CF",
+      "to": "TC",
+      "type": "hop",
+      "when": "Form, material, lighting or spatial composition is the dominant craft problem",
+      "result": "Inspect relevant actual views and refine spatial relations"
+    },
+    {
+      "from": "XG",
+      "to": "TG",
+      "type": "hop",
+      "when": "The playable question specifically concerns responsiveness, physicality, feedback or intention support",
+      "result": "Isolate and tune actual feel-related cause; return to gameplay"
+    },
+    {
+      "from": "TI",
+      "to": "TL",
+      "type": "hop",
+      "when": "Visual layout, hierarchy, typography or 2D composition",
+      "result": "Focused visual practice"
+    },
+    {
+      "from": "TI",
+      "to": "TT",
+      "type": "hop",
+      "when": "Motion, sequence, timing or audiovisual continuity",
+      "result": "Focused temporal craft"
+    },
+    {
+      "from": "TI",
+      "to": "TC",
+      "type": "hop",
+      "when": "Spatial form, massing, materials, lighting or 3D expression",
+      "result": "Focused spatial craft"
+    },
+    {
+      "from": "TI",
+      "to": "TG",
+      "type": "hop",
+      "when": "Playable moment lacks intended weight, response or feedback",
+      "result": "Focused game-feel practice"
     }
   ],
   "semantics": {
@@ -2024,5 +2133,5 @@
     "write": "durable authorized change",
     "exit": "scope stop"
   },
-  "common": "Every local call returns its actual result, evidence, limitations and affected constraints to the actual caller. Return arrows are implicit caller-specific, not fixed global graph edges. Area PROCESS and work own progression only within scope. Work directly selects area; focus.md is selective context refresh, not compulsory controller. The graph includes explicit I/O edges only; local methods may directly inspect known canonical sources and preserve material evidence at existing owners. POLICY is optional host injection, not a file all agents must reread. SKILL contains essential constraints independently. A known canonical owner can be read or written directly within established authority. Named I/O edges identify material occasions, not extra mandatory intermediate method reads. Same-question re-entry cannot recurse."
+  "common": "Every local call returns its actual result, evidence, limitations and affected constraints to the actual caller. Return arrows are implicit caller-specific, not fixed global graph edges. Area PROCESS and work own progression only within scope. Work directly selects area; focus.md is selective context refresh, not compulsory controller. The graph includes explicit I/O edges only; local methods may directly inspect known canonical sources and preserve material evidence at existing owners. POLICY is optional host injection, not a file all agents must reread. SKILL contains essential constraints independently. A known canonical owner can be read or written directly within established authority. Named I/O edges identify material occasions, not extra mandatory intermediate method reads. Same-question re-entry cannot recurse. Specialist technique leaves are conditional practice, not another area lifecycle. Prefer direct known leaves; use expertise discovery only for unmet consequential gaps. A completed local or area result returns to its actual caller or finishes; do not load work.md just to close bounded work."
 }

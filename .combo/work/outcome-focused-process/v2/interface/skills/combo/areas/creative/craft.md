@@ -8,9 +8,12 @@ Start from an actual artifact or create the next intended slice if none exists. 
 
 - Whole relationships or hierarchy cause the deficit: [areas/creative/composition.md](composition.md). Correct whole before detail; return when useful
 - Actual evidence undermines expressive thesis: [areas/creative/direction.md](direction.md). Reframe only affected direction
-- Specific craft or critique knowledge is missing: [shared/expertise.md](../../shared/expertise.md). Find applicable expert practice, not generic design advice
+- Specific craft or critique knowledge is missing beyond an available directly linked technique: [shared/expertise.md](../../shared/expertise.md). Find applicable expert practice, not generic design advice
 - Cannot create or perceive actual artifact faithfully: [shared/capability.md](../../shared/capability.md). Acquire native tool or faithful observation
 - Bounded interaction/discoverability issue blocks expressive result: [areas/experience/interaction.md](../experience/interaction.md). Return actual scenario finding
 - Bounded working mechanism is necessary for current artifact/probe and authorized: [areas/engineering/implementation.md](../engineering/implementation.md). Implement and observe real behavior; return to craft
 - Required visual parity, functional or human claim lacks evidence: [core/evidence.md](../../core/evidence.md). Obtain scoped proof or state limit
 - Consequential craft comparison or artifact observation is needed for later acceptance: `Actual artifacts / tests / evidence / Git`. Preserve actual render/playback/revision and scoped limits; no synthetic score
+- Type, grouping, hierarchy or layout treatment is the dominant 2D craft problem: [techniques/visual-layout.md](../../techniques/visual-layout.md). Improve the actual visual relation, compare at relevant scale
+- Motion, editing, feedback timing or sequence is the dominant craft problem: [techniques/temporal-craft.md](../../techniques/temporal-craft.md). Inspect actual playback and refine the responsible temporal relation
+- Form, material, lighting or spatial composition is the dominant craft problem: [techniques/spatial-craft.md](../../techniques/spatial-craft.md). Inspect relevant actual views and refine spatial relations

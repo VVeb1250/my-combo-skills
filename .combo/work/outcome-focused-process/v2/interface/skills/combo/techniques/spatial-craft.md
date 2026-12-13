@@ -1,0 +1,7 @@
+# Spatial craft: forms and environment
+
+Use when 3D forms, scenes, environments, product shapes or spatial relationships carry expressive quality. Ground actual subject, spatial function, scale, medium and intended view/interaction. Start from a coarse actual blockout: major masses, silhouette, relative scale, negative spaces, circulation, depth and framing. Do not detail surfaces before the important spatial relations are visible. For a specific shot distinguish composition for that camera from a navigable/physical object that must work from other views.
+
+Observe neutral material, silhouette or value/massing views when they clarify form; compare actual camera, focal length, lighting, material and detail at intended scale afterward. Inspect multiple relevant viewpoints, movement paths or scales when the artifact must hold up beyond a single view. For a natural environment examine relationships between large landforms, human access and local details; do not use noise/detail to mask a weak macro form. Ground structural or domain realism using applicable expertise rather than visual plausibility alone.
+
+Adjust the responsible spatial relation, form, light direction/contrast, material separation or detail density; compare actual before/after. Respect geometry, function, collision or manufacturability when binding; those require separate appropriate evidence. Return actual artifact/views and scoped craft finding. No mandatory realism or decorative detail.

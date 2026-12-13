@@ -14,3 +14,4 @@ Use the smallest playable probe with enough fidelity to answer the question. Est
 - Changing binding pillars or consequential human-owned tradeoff: [core/intent.md](../../core/intent.md). Resolve scope and authority
 - Actual play or behavior claim needs scoped evidence: [core/evidence.md](../../core/evidence.md). Distinguish simulation, playthrough and human enjoyment
 - Playable hypothesis, tuning observation or meaningful candidate affects future play/design decisions: `.combo/work/<work>/WORK.md`. Preserve actual prototype, accepted pillars pointer, conditions and unresolved judgment
+- The playable question specifically concerns responsiveness, physicality, feedback or intention support: [techniques/game-feel.md](../../techniques/game-feel.md). Isolate and tune actual feel-related cause; return to gameplay

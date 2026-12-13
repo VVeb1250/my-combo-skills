@@ -11,3 +11,5 @@ Create a real rough composition or representative slice; inspect in relevant fra
 - Actual composition contradicts the expressive premise: [areas/creative/direction.md](direction.md). Reframe affected direction, respecting authority
 - Whole sufficiently coherent and current scope includes detailed realization: [areas/creative/craft.md](craft.md). Refine actual craft
 - Whole candidate or rejected alternative has load-bearing implications or expensive recovery: `.combo/work/<work>/WORK.md`. Preserve artifact pointer, rationale, limitations and next question in current work
+- A 2D composition or layout requires focused visual construction or diagnosis: [techniques/visual-layout.md](../../techniques/visual-layout.md). Use real content and whole arrangement; return candidate/finding
+- A spatial or 3D composition requires focused form, massing or camera work: [techniques/spatial-craft.md](../../techniques/spatial-craft.md). Use actual blockout/views; return spatial candidate

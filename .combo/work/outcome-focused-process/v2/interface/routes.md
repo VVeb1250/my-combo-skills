@@ -1,6 +1,6 @@
-# Authored interface routes v2.2
+# Authored interface routes v2.3
 
-Derived from actual draft MD links and named I/O, not a runtime router. Local hops return to actual caller. See [INDEX](INDEX.md).
+Derived from actual draft MD links and named I/O, not a runtime router. Local hops return to the actual caller. See [INDEX](INDEX.md).
 
 ## POL | POLICY.md (profile root)
 
@@ -114,7 +114,8 @@ Expressive artifact progression; choose current unresolved quality
 - HOP → QP (areas/inquiry/PROCESS.md): Material content/factual uncertainty changes communication. Ground claims.
 - HOP → KS (shared/expertise.md): Specific medium practice or specialist is missing. Discover only applicable guidance.
 - HOP → E (core/evidence.md): Material artifact fidelity or integrated claim needs additional evidence. Get scoped proof or report human judgment pending.
-- TRANSFER → W (core/work.md): Coherent expressive result or substantial different quality objective is ready. Return result, constraints, candidate refs and limits.
+- TRANSFER → W (core/work.md): A substantial different governing objective is ready and coordinated work needs a new focus. Return to existing work owner with result and constraints; if no coordination needed finish locally.
+- HOP → CA (shared/capability.md): The creation or perception tools cannot yet produce or inspect the consequential medium faithfully. Acquire only the operation required for the next meaningful candidate.
 
 ## CD | areas/creative/direction.md
 
@@ -143,6 +144,8 @@ Whole-first structure, hierarchy, relationships
 - REVISIT → CD (areas/creative/direction.md): Actual composition contradicts the expressive premise. Reframe affected direction, respecting authority.
 - FORWARD → CF (areas/creative/craft.md): Whole sufficiently coherent and current scope includes detailed realization. Refine actual craft.
 - WRITE → RW (.combo/work/<work>/WORK.md): Whole candidate or rejected alternative has load-bearing implications or expensive recovery. Preserve artifact pointer, rationale, limitations and next question in current work.
+- HOP → TL (techniques/visual-layout.md): A 2D composition or layout requires focused visual construction or diagnosis. Use real content and whole arrangement; return candidate/finding.
+- HOP → TC (techniques/spatial-craft.md): A spatial or 3D composition requires focused form, massing or camera work. Use actual blockout/views; return spatial candidate.
 
 ## CF | areas/creative/craft.md
 
@@ -150,12 +153,15 @@ Realize and refine medium-specific quality; grounded critique
 
 - REVISIT → CC (areas/creative/composition.md): Whole relationships or hierarchy cause the deficit. Correct whole before detail; return when useful.
 - REVISIT → CD (areas/creative/direction.md): Actual evidence undermines expressive thesis. Reframe only affected direction.
-- HOP → KS (shared/expertise.md): Specific craft or critique knowledge is missing. Find applicable expert practice, not generic design advice.
+- HOP → KS (shared/expertise.md): Specific craft or critique knowledge is missing beyond an available directly linked technique. Find applicable expert practice, not generic design advice.
 - HOP → CA (shared/capability.md): Cannot create or perceive actual artifact faithfully. Acquire native tool or faithful observation.
 - HOP → XI (areas/experience/interaction.md): Bounded interaction/discoverability issue blocks expressive result. Return actual scenario finding.
 - HOP → EI (areas/engineering/implementation.md): Bounded working mechanism is necessary for current artifact/probe and authorized. Implement and observe real behavior; return to craft.
 - HOP → E (core/evidence.md): Required visual parity, functional or human claim lacks evidence. Obtain scoped proof or state limit.
 - WRITE → RA (Actual artifacts / tests / evidence / Git): Consequential craft comparison or artifact observation is needed for later acceptance. Preserve actual render/playback/revision and scoped limits; no synthetic score.
+- HOP → TL (techniques/visual-layout.md): Type, grouping, hierarchy or layout treatment is the dominant 2D craft problem. Improve the actual visual relation, compare at relevant scale.
+- HOP → TT (techniques/temporal-craft.md): Motion, editing, feedback timing or sequence is the dominant craft problem. Inspect actual playback and refine the responsible temporal relation.
+- HOP → TC (techniques/spatial-craft.md): Form, material, lighting or spatial composition is the dominant craft problem. Inspect relevant actual views and refine spatial relations.
 
 ## XP | areas/experience/PROCESS.md
 
@@ -191,6 +197,7 @@ Player fantasy, dynamics, choices, game feel
 - HOP → I (core/intent.md): Changing binding pillars or consequential human-owned tradeoff. Resolve scope and authority.
 - HOP → E (core/evidence.md): Actual play or behavior claim needs scoped evidence. Distinguish simulation, playthrough and human enjoyment.
 - WRITE → RW (.combo/work/<work>/WORK.md): Playable hypothesis, tuning observation or meaningful candidate affects future play/design decisions. Preserve actual prototype, accepted pillars pointer, conditions and unresolved judgment.
+- HOP → TG (techniques/game-feel.md): The playable question specifically concerns responsiveness, physicality, feedback or intention support. Isolate and tune actual feel-related cause; return to gameplay.
 
 ## EP | areas/engineering/PROCESS.md
 
@@ -425,6 +432,10 @@ Problem-first shelf; read only when route unknown
 - HOP → TF (techniques/formal-verification.md): Consequential invariant beyond examples. Formal proof.
 - HOP → TB (techniques/benchmark.md): Measured performance/cost. Benchmark integrity.
 - HOP → TR (techniques/runtime-verification.md): Real user path or state observation. Runtime verification.
+- HOP → TL (techniques/visual-layout.md): Visual layout, hierarchy, typography or 2D composition. Focused visual practice.
+- HOP → TT (techniques/temporal-craft.md): Motion, sequence, timing or audiovisual continuity. Focused temporal craft.
+- HOP → TC (techniques/spatial-craft.md): Spatial form, massing, materials, lighting or 3D expression. Focused spatial craft.
+- HOP → TG (techniques/game-feel.md): Playable moment lacks intended weight, response or feedback. Focused game-feel practice.
 
 ## TS | techniques/state-lifetime.md
 
@@ -513,5 +524,29 @@ No explicit outgoing link; return to caller or stop.
 ## END | Stop / report
 
 Respect requested stopping point and authority
+
+No explicit outgoing link; return to caller or stop.
+
+## TL | techniques/visual-layout.md
+
+Compose and diagnose 2D layouts using actual content, type, hierarchy and visual identity
+
+No explicit outgoing link; return to caller or stop.
+
+## TT | techniques/temporal-craft.md
+
+Compose and diagnose motion, sequence, timing and audiovisual continuity
+
+No explicit outgoing link; return to caller or stop.
+
+## TC | techniques/spatial-craft.md
+
+Develop visual spatial composition, forms, lighting and material relationships
+
+No explicit outgoing link; return to caller or stop.
+
+## TG | techniques/game-feel.md
+
+Isolate input-response, tuning, amplification and intention-support deficits in a playable moment
 
 No explicit outgoing link; return to caller or stop.
