@@ -1,6 +1,6 @@
-# Authored interface routes v2.3
+# Authored interface routes v2.4
 
-Derived from actual draft MD links and named I/O, not a runtime router. Local hops return to the actual caller. See [INDEX](INDEX.md).
+Design-review inventory, not a runtime router. Local calls return to actual caller. Area maps and focus construction are conditional. See [INDEX](INDEX.md).
 
 ## POL | POLICY.md (profile root)
 
@@ -10,18 +10,18 @@ Host invariants only; authority, actual outcome, single agent
 
 ## SK | SKILL.md
 
-Native bootstrap, direct entry and resume
+Native bootstrap, direct action, resume and conditional decision context
 
 - HOP → PR (environment/project.md): Managed project first entry, root or owner not established. Orient to actual project; return relevant owner pointers.
 - HOP → CO (environment/continuity.md): Current request continues previous work and context or side effects are uncertain. Recover active method and actual state; resume it directly.
 - HOP → I (core/intent.md): Consequential intent or authority still unclear after checking existing sources. Resolve the bounded decision or blocker.
 - FORWARD → W (core/work.md): Several meaningful results, dependencies or major uncertainty require coordination. Choose next ready focus; do not require a plan for bounded work.
-- DIRECT → PP (areas/product/PROCESS.md): The unresolved result is value, opportunity, or viability. Use the product process.
-- DIRECT → CP (areas/creative/PROCESS.md): The unresolved result is expression, identity, composition, or artifact quality. Use the creative process.
-- DIRECT → XP (areas/experience/PROCESS.md): The unresolved result is human interaction or playable experience. Use the experience process.
-- DIRECT → EP (areas/engineering/PROCESS.md): The unresolved result is software behavior or technical structure. Use the engineering process.
-- DIRECT → QP (areas/inquiry/PROCESS.md): The requested result is a grounded answer or factual decision. Use inquiry.
-- DIRECT → LP (areas/learning/PROCESS.md): The requested result is understanding or skill transfer. Use learning.
+- DIRECT → PP (areas/product/PROCESS.md): The governing question benefits from focused guidance on value, opportunity, or viability. Use this working map if it adds leverage; stay with current question.
+- DIRECT → CP (areas/creative/PROCESS.md): The governing question benefits from focused guidance on expression, identity, composition, or artifact quality. Use this working map if it adds leverage; stay with current question.
+- DIRECT → XP (areas/experience/PROCESS.md): The governing question benefits from focused guidance on human interaction or playable experience. Use this working map if it adds leverage; stay with current question.
+- DIRECT → EP (areas/engineering/PROCESS.md): The governing question benefits from focused guidance on software behavior or technical structure. Use this working map if it adds leverage; stay with current question.
+- DIRECT → QP (areas/inquiry/PROCESS.md): The governing question benefits from focused guidance for a grounded answer or factual decision. Use this working map if it adds leverage; stay with current question.
+- DIRECT → LP (areas/learning/PROCESS.md): The governing question benefits from focused guidance for understanding or skill transfer. Use this working map if it adds leverage; stay with current question.
 - DIRECT → EI (areas/engineering/implementation.md): Exact behavior/mechanism known and a bounded edit is authorized. Inspect, implement and verify directly.
 - DIRECT → CF (areas/creative/craft.md): Direction and composition already established; bounded artifact revision. Inspect and refine only affected quality.
 - DIRECT → XI (areas/experience/interaction.md): Known interaction scenario needs bounded revision. Observe and refine actual scenario.
@@ -33,18 +33,19 @@ Native bootstrap, direct entry and resume
 - DIRECT → MA (environment/maintenance.md): Explicit install, migration or rollback. Work within authorized environment scope.
 - DIRECT → DE (shared/delivery.md): Explicit handoff or publication. Verify authority and actual delivery.
 - EXIT → END (Stop / report): Requested scope is satisfied, user stops, or no independent authorized progress remains. Report actual outcome, evidence and remaining limits; do not imply delivery.
+- HOP → F (core/focus.md): Demanding open quality is poorly grounded or a familiar approach risks missing the intended result. Construct only decision-changing context, then proceed within scope.
 
 ## W | core/work.md
 
-Coordinate meaningful results, choose next focus, integrate and selectively invalidate
+Coordinate quality-driven results and dependencies, integrate and selectively invalidate
 
-- FORWARD → PP (areas/product/PROCESS.md): The unresolved result is value, opportunity, or viability. Use the product process.
-- FORWARD → CP (areas/creative/PROCESS.md): The unresolved result is expression, identity, composition, or artifact quality. Use the creative process.
-- FORWARD → XP (areas/experience/PROCESS.md): The unresolved result is human interaction or playable experience. Use the experience process.
-- FORWARD → EP (areas/engineering/PROCESS.md): The unresolved result is software behavior or technical structure. Use the engineering process.
-- FORWARD → QP (areas/inquiry/PROCESS.md): The requested result is a grounded answer or factual decision. Use inquiry.
-- FORWARD → LP (areas/learning/PROCESS.md): The requested result is understanding or skill transfer. Use learning.
-- HOP → F (core/focus.md): Changing question or context makes relevant grounding unclear or context interference costly. Prepare or renew working context; return to selected process.
+- FORWARD → PP (areas/product/PROCESS.md): The governing question benefits from focused guidance on value, opportunity, or viability. Use this working map if it adds leverage; stay with current question.
+- FORWARD → CP (areas/creative/PROCESS.md): The governing question benefits from focused guidance on expression, identity, composition, or artifact quality. Use this working map if it adds leverage; stay with current question.
+- FORWARD → XP (areas/experience/PROCESS.md): The governing question benefits from focused guidance on human interaction or playable experience. Use this working map if it adds leverage; stay with current question.
+- FORWARD → EP (areas/engineering/PROCESS.md): The governing question benefits from focused guidance on software behavior or technical structure. Use this working map if it adds leverage; stay with current question.
+- FORWARD → QP (areas/inquiry/PROCESS.md): The governing question benefits from focused guidance for a grounded answer or factual decision. Use this working map if it adds leverage; stay with current question.
+- FORWARD → LP (areas/learning/PROCESS.md): The governing question benefits from focused guidance for understanding or skill transfer. Use this working map if it adds leverage; stay with current question.
+- HOP → F (core/focus.md): Load-bearing quality drivers, relationships or approach are insufficiently grounded; or context interference is costly. Develop or refresh decision context; return to work/current question.
 - HOP → I (core/intent.md): Material intent, scope, freedom or authority unresolved. Resolve the human-owned choice or record the dependency.
 - HOP → WF (shared/wayfinding.md): Unclear how to navigate a large decision space. Return a viable next question and affected dependencies.
 - HOP → E (core/evidence.md): Material acceptance claim lacks matching proof. Acquire only missing evidence or state limit.
@@ -56,13 +57,19 @@ Coordinate meaningful results, choose next focus, integrate and selectively inva
 
 ## F | core/focus.md
 
-Selective context refresh and preparation for costly/unclear focus changes
+Discover quality drivers and construct or refresh task-specific decision context when useful
 
 - HOP → KN (environment/knowledge.md): Missing or stale project claim changes this decision. Read narrow canonical sections and actual sources.
 - HOP → I (core/intent.md): Accepted constraints or authority unclear. Resolve only consequential gap.
 - READ → RA (Actual artifacts / tests / evidence / Git): Actual baseline/observation not yet grounded. Inspect relevant real artifact or state.
 - HOP → CO (environment/continuity.md): Expensive loss or authorized context transition. Checkpoint recoverable work and actual state.
 - TRANSFER → W (core/work.md): Governing objective or material dependency changed. Reconcile affected work; do not restart unrelated results.
+- HOP → KS (shared/expertise.md): Consequential knowledge gap or plausible quality opportunity changes the approach. Find applicable principles, alternatives and limits.
+- HOP → CA (shared/capability.md): Available or discoverable operation could materially improve fidelity, creation or observation. Choose and validate proportionate operation.
+- HOP → EX (shared/experiment.md): Consequential hypothesis or competing approach needs actual observation. Obtain faithful probe and return evidence.
+- READ → RS (.combo/intent/ or existing spec/GDD/Art Bible): Accepted intent or constraint relevant and not already grounded. Read applicable canonical sections.
+- WRITE → RW (.combo/work/<work>/WORK.md): Decision context, driver hypothesis or open question costly to reconstruct. Retain in existing work with provenance, status and relevant owner pointers.
+- HOP → KN (environment/knowledge.md): Grounded task-specific domain relationship or validated lesson matters to later decisions. Preserve reusable grounded knowledge at canonical owner.
 
 ## I | core/intent.md
 
@@ -78,7 +85,7 @@ Resolve and preserve purpose, direction, authority, delegated freedom
 
 ## E | core/evidence.md
 
-Claim-matching evidence, review, local/integrated acceptance
+Claim-matching evidence, integrated quality and causal feedback
 
 - READ → RA (Actual artifacts / tests / evidence / Git): Claim needs actual revision, artifact, result or prior evidence. Read primary state and applicable evidence.
 - HOP → TR (techniques/runtime-verification.md): Repeatable real user path/state observation needed. Use actual runtime; return observations and limits.
@@ -309,16 +316,16 @@ Reviewable material design/contract and authority
 
 ## KS | shared/expertise.md
 
-Acquire domain knowledge/practice for a specific gap
+Acquire decision-relevant expertise for gap or quality opportunity
 
-- HOP → KN (environment/knowledge.md): Existing project knowledge might answer gap. Read narrow canonical owner.
+- HOP → KN (environment/knowledge.md): Existing project knowledge might answer the decision or opportunity. Read narrow canonical owner.
 - HOP → TI (techniques/INDEX.md): Problem-specific technique exists but exact path unknown. Select relevant leaf only.
 - HOP → QP (areas/inquiry/PROCESS.md): External evidence or factual uncertainty requires inquiry. Ground sources and applicability.
-- HOP → CA (shared/capability.md): Gap is actual creation/observation rather than knowledge. Find faithful operation.
+- HOP → CA (shared/capability.md): Useful improvement requires actual creation/observation rather than more knowledge. Find faithful operation.
 
 ## CA | shared/capability.md
 
-Find or establish faithful operation/observation
+Discover or utilize proportionate operations improving fidelity, creation or observation
 
 - READ → RC (.combo/capabilities/ or existing tool docs): Project may already have applicable capability. Read existing invocation and limitations.
 - HOP → TR (techniques/runtime-verification.md): Actual user path/state needs repeatable driver. Observe real behavior.

@@ -1,5 +1,5 @@
 {
-  "status": "v2.3 behavior-depth candidate; design-only, actual authored MD links and named I/O; not installed or behaviorally validated.",
+  "status": "v2.4 adaptive-focus candidate; design-only; not installed or behaviorally validated.",
   "base": "interface/skills/combo/ (POLICY.md at interface root)",
   "nodes": [
     {
@@ -14,25 +14,25 @@
       "id": "SK",
       "path": "SKILL.md",
       "group": "Entry",
-      "role": "Native bootstrap, direct entry and resume",
+      "role": "Native bootstrap, direct action, resume and conditional decision context",
       "input": "Latest request, actual project, authority",
-      "output": "Known local method or selected process"
+      "output": "Next useful action or method with sufficient context"
     },
     {
       "id": "W",
       "path": "core/work.md",
       "group": "Core",
-      "role": "Coordinate meaningful results, choose next focus, integrate and selectively invalidate",
+      "role": "Coordinate quality-driven results and dependencies, integrate and selectively invalidate",
       "input": "Outcome, baseline, settled decisions, unresolved results",
-      "output": "Next ready area/leaf, affected frontier or finish"
+      "output": "Next coherent result, updated frontier or finish"
     },
     {
       "id": "F",
       "path": "core/focus.md",
       "group": "Core",
-      "role": "Selective context refresh and preparation for costly/unclear focus changes",
-      "input": "Ready question, artifact, relevant context, authority",
-      "output": "Grounded current question/context or work-level change"
+      "role": "Discover quality drivers and construct or refresh task-specific decision context when useful",
+      "input": "Intent, subject, actual state, constraints, quality uncertainty or opportunity",
+      "output": "Decision-changing context, relationships, open questions and next useful action"
     },
     {
       "id": "I",
@@ -46,9 +46,9 @@
       "id": "E",
       "path": "core/evidence.md",
       "group": "Core",
-      "role": "Claim-matching evidence, review, local/integrated acceptance",
+      "role": "Claim-matching evidence, integrated quality and causal feedback",
       "input": "Claim, actual revision, applicable evidence, limits",
-      "output": "Supported finding or missing obligation; no automatic repair"
+      "output": "Supported observation, quality deficit or missing evidence; no unauthorized repair"
     },
     {
       "id": "PP",
@@ -206,16 +206,16 @@
       "id": "KS",
       "path": "shared/expertise.md",
       "group": "Shared",
-      "role": "Acquire domain knowledge/practice for a specific gap",
-      "input": "Decision, current gap, applicability",
+      "role": "Acquire decision-relevant expertise for gap or quality opportunity",
+      "input": "Consequential question or quality driver, applicability",
       "output": "Grounded knowledge/technique and limitations"
     },
     {
       "id": "CA",
       "path": "shared/capability.md",
       "group": "Shared",
-      "role": "Find or establish faithful operation/observation",
-      "input": "Missing or costly creation/observation, native tools",
+      "role": "Discover or utilize proportionate operations improving fidelity, creation or observation",
+      "input": "Desired quality, actual operation and constraints",
       "output": "Usable operation, evidence and limits"
     },
     {
@@ -514,43 +514,43 @@
     {
       "from": "SK",
       "to": "PP",
-      "when": "The unresolved result is value, opportunity, or viability",
-      "result": "Use the product process",
+      "when": "The governing question benefits from focused guidance on value, opportunity, or viability",
+      "result": "Use this working map if it adds leverage; stay with current question",
       "type": "direct"
     },
     {
       "from": "SK",
       "to": "CP",
-      "when": "The unresolved result is expression, identity, composition, or artifact quality",
-      "result": "Use the creative process",
+      "when": "The governing question benefits from focused guidance on expression, identity, composition, or artifact quality",
+      "result": "Use this working map if it adds leverage; stay with current question",
       "type": "direct"
     },
     {
       "from": "SK",
       "to": "XP",
-      "when": "The unresolved result is human interaction or playable experience",
-      "result": "Use the experience process",
+      "when": "The governing question benefits from focused guidance on human interaction or playable experience",
+      "result": "Use this working map if it adds leverage; stay with current question",
       "type": "direct"
     },
     {
       "from": "SK",
       "to": "EP",
-      "when": "The unresolved result is software behavior or technical structure",
-      "result": "Use the engineering process",
+      "when": "The governing question benefits from focused guidance on software behavior or technical structure",
+      "result": "Use this working map if it adds leverage; stay with current question",
       "type": "direct"
     },
     {
       "from": "SK",
       "to": "QP",
-      "when": "The requested result is a grounded answer or factual decision",
-      "result": "Use inquiry",
+      "when": "The governing question benefits from focused guidance for a grounded answer or factual decision",
+      "result": "Use this working map if it adds leverage; stay with current question",
       "type": "direct"
     },
     {
       "from": "SK",
       "to": "LP",
-      "when": "The requested result is understanding or skill transfer",
-      "result": "Use learning",
+      "when": "The governing question benefits from focused guidance for understanding or skill transfer",
+      "result": "Use this working map if it adds leverage; stay with current question",
       "type": "direct"
     },
     {
@@ -633,50 +633,50 @@
     {
       "from": "W",
       "to": "PP",
-      "when": "The unresolved result is value, opportunity, or viability",
-      "result": "Use the product process",
+      "when": "The governing question benefits from focused guidance on value, opportunity, or viability",
+      "result": "Use this working map if it adds leverage; stay with current question",
       "type": "forward"
     },
     {
       "from": "W",
       "to": "CP",
-      "when": "The unresolved result is expression, identity, composition, or artifact quality",
-      "result": "Use the creative process",
+      "when": "The governing question benefits from focused guidance on expression, identity, composition, or artifact quality",
+      "result": "Use this working map if it adds leverage; stay with current question",
       "type": "forward"
     },
     {
       "from": "W",
       "to": "XP",
-      "when": "The unresolved result is human interaction or playable experience",
-      "result": "Use the experience process",
+      "when": "The governing question benefits from focused guidance on human interaction or playable experience",
+      "result": "Use this working map if it adds leverage; stay with current question",
       "type": "forward"
     },
     {
       "from": "W",
       "to": "EP",
-      "when": "The unresolved result is software behavior or technical structure",
-      "result": "Use the engineering process",
+      "when": "The governing question benefits from focused guidance on software behavior or technical structure",
+      "result": "Use this working map if it adds leverage; stay with current question",
       "type": "forward"
     },
     {
       "from": "W",
       "to": "QP",
-      "when": "The requested result is a grounded answer or factual decision",
-      "result": "Use inquiry",
+      "when": "The governing question benefits from focused guidance for a grounded answer or factual decision",
+      "result": "Use this working map if it adds leverage; stay with current question",
       "type": "forward"
     },
     {
       "from": "W",
       "to": "LP",
-      "when": "The requested result is understanding or skill transfer",
-      "result": "Use learning",
+      "when": "The governing question benefits from focused guidance for understanding or skill transfer",
+      "result": "Use this working map if it adds leverage; stay with current question",
       "type": "forward"
     },
     {
       "from": "W",
       "to": "F",
-      "when": "Changing question or context makes relevant grounding unclear or context interference costly",
-      "result": "Prepare or renew working context; return to selected process",
+      "when": "Load-bearing quality drivers, relationships or approach are insufficiently grounded; or context interference is costly",
+      "result": "Develop or refresh decision context; return to work/current question",
       "type": "hop"
     },
     {
@@ -1627,7 +1627,7 @@
     {
       "from": "KS",
       "to": "KN",
-      "when": "Existing project knowledge might answer gap",
+      "when": "Existing project knowledge might answer the decision or opportunity",
       "result": "Read narrow canonical owner",
       "type": "hop"
     },
@@ -1648,7 +1648,7 @@
     {
       "from": "KS",
       "to": "CA",
-      "when": "Gap is actual creation/observation rather than knowledge",
+      "when": "Useful improvement requires actual creation/observation rather than more knowledge",
       "result": "Find faithful operation",
       "type": "hop"
     },
@@ -2120,6 +2120,55 @@
       "type": "hop",
       "when": "Playable moment lacks intended weight, response or feedback",
       "result": "Focused game-feel practice"
+    },
+    {
+      "from": "SK",
+      "to": "F",
+      "when": "Demanding open quality is poorly grounded or a familiar approach risks missing the intended result",
+      "result": "Construct only decision-changing context, then proceed within scope",
+      "type": "hop"
+    },
+    {
+      "from": "F",
+      "to": "KS",
+      "when": "Consequential knowledge gap or plausible quality opportunity changes the approach",
+      "result": "Find applicable principles, alternatives and limits",
+      "type": "hop"
+    },
+    {
+      "from": "F",
+      "to": "CA",
+      "when": "Available or discoverable operation could materially improve fidelity, creation or observation",
+      "result": "Choose and validate proportionate operation",
+      "type": "hop"
+    },
+    {
+      "from": "F",
+      "to": "EX",
+      "when": "Consequential hypothesis or competing approach needs actual observation",
+      "result": "Obtain faithful probe and return evidence",
+      "type": "hop"
+    },
+    {
+      "from": "F",
+      "to": "RS",
+      "when": "Accepted intent or constraint relevant and not already grounded",
+      "result": "Read applicable canonical sections",
+      "type": "read"
+    },
+    {
+      "from": "F",
+      "to": "RW",
+      "when": "Decision context, driver hypothesis or open question costly to reconstruct",
+      "result": "Retain in existing work with provenance, status and relevant owner pointers",
+      "type": "write"
+    },
+    {
+      "from": "F",
+      "to": "KN",
+      "when": "Grounded task-specific domain relationship or validated lesson matters to later decisions",
+      "result": "Preserve reusable grounded knowledge at canonical owner",
+      "type": "hop"
     }
   ],
   "semantics": {
@@ -2133,5 +2182,5 @@
     "write": "durable authorized change",
     "exit": "scope stop"
   },
-  "common": "Every local call returns its actual result, evidence, limitations and affected constraints to the actual caller. Return arrows are implicit caller-specific, not fixed global graph edges. Area PROCESS and work own progression only within scope. Work directly selects area; focus.md is selective context refresh, not compulsory controller. The graph includes explicit I/O edges only; local methods may directly inspect known canonical sources and preserve material evidence at existing owners. POLICY is optional host injection, not a file all agents must reread. SKILL contains essential constraints independently. A known canonical owner can be read or written directly within established authority. Named I/O edges identify material occasions, not extra mandatory intermediate method reads. Same-question re-entry cannot recurse. Specialist technique leaves are conditional practice, not another area lifecycle. Prefer direct known leaves; use expertise discovery only for unmet consequential gaps. A completed local or area result returns to its actual caller or finishes; do not load work.md just to close bounded work."
+  "common": "Every local call returns its actual result, evidence, limitations and affected constraints to the actual caller. Return arrows are implicit caller-specific, not fixed global graph edges. Area PROCESS and work own progression only within scope. Work coordinates coherent quality-driven results; focus.md conditionally constructs or refreshes decision context, not as compulsory controller. The graph includes explicit I/O edges only; local methods may directly inspect known canonical sources and preserve material evidence at existing owners. POLICY is optional host injection, not a file all agents must reread. SKILL contains essential constraints independently. A known canonical owner can be read or written directly within established authority. Named I/O edges identify material occasions, not extra mandatory intermediate method reads. Same-question re-entry cannot recurse. Specialist technique leaves are conditional practice, not another area lifecycle. Prefer direct known leaves; use expertise discovery only for unmet consequential gaps. A completed local or area result returns to its actual caller or finishes; do not load work.md just to close bounded work. Quality drivers can couple areas. Area maps are optional support. Rich brief or clear action bypasses construction; no mandatory blueprint. No new record or inferred approval."
 }
