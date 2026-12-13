@@ -1,6 +1,6 @@
-# Authored interface routes v2.8
+# Authored interface routes v2.9
 
-Design-review inventory, not a runtime router. Local calls return to actual caller. Gardening is part of knowledge use, not a new lifecycle. See [INDEX](INDEX.md).
+Design-review inventory, not a runtime router. Local calls return to actual caller. Scope precedes generic work; areas are optional maps. See [INDEX](INDEX.md).
 
 ## POL | POLICY.md (profile root)
 
@@ -14,8 +14,8 @@ Native bootstrap, direct action, resume and conditional decision context
 
 - HOP → PR (environment/project.md): Managed project first entry, root or owner not established. Orient to actual project; return relevant owner pointers.
 - HOP → CO (environment/continuity.md): Current request continues previous work and context or side effects are uncertain. Recover active method and actual state; resume it directly.
-- HOP → I (core/intent.md): Consequential intent or authority still unclear after checking existing sources. Resolve the bounded decision or blocker.
-- FORWARD → W (core/work.md): Several meaningful results, dependencies or major uncertainty require coordination. Choose next ready focus; do not require a plan for bounded work.
+- HOP → I (core/intent.md): Consequential human-owned choice or authority unclear after grounding sources. Resolve bounded choice or blocker.
+- FORWARD → W (core/work.md): Several interdependent results or evolving work require coordination. Coordinate ready results; obtain local focus only if needed.
 - DIRECT → PP (areas/product/PROCESS.md): The governing question benefits from focused guidance on value, opportunity, or viability. Use this working map if it adds leverage; stay with current question.
 - DIRECT → CP (areas/creative/PROCESS.md): The governing question benefits from focused guidance on expression, identity, composition, or artifact quality. Use this working map if it adds leverage; stay with current question.
 - DIRECT → XP (areas/experience/PROCESS.md): The governing question benefits from focused guidance on human interaction or playable experience. Use this working map if it adds leverage; stay with current question.
@@ -26,19 +26,20 @@ Native bootstrap, direct action, resume and conditional decision context
 - DIRECT → CF (areas/creative/craft.md): Direction and composition already established; bounded artifact revision. Inspect and refine only affected quality.
 - DIRECT → XI (areas/experience/interaction.md): Known interaction scenario needs bounded revision. Observe and refine actual scenario.
 - DIRECT → XG (areas/experience/gameplay.md): Known gameplay question or tuning within delegated scope. Observe actual play and adjust.
-- DIRECT → DX (shared/diagnosis.md): Explicit causal diagnosis or investigation only. Return findings without unauthorized repair.
+- DIRECT → DX (shared/diagnosis.md): Explicit causal diagnosis of an observed symptom only. Return findings without unauthorized repair.
 - DIRECT → E (core/evidence.md): Explicit review or verification only. Return supported findings and limits.
 - DIRECT → KN (environment/knowledge.md): Explicit wiki/knowledge work. Retrieve or reconcile the authorized canonical owner.
 - DIRECT → IM (environment/improvement.md): Explicit retro, improvement or skill authoring. Run only the relevant improvement branch.
 - DIRECT → MA (environment/maintenance.md): Explicit install, migration or rollback. Work within authorized environment scope.
 - DIRECT → DE (shared/delivery.md): Explicit handoff or publication. Verify authority and actual delivery.
 - EXIT → END (Stop / report): Requested scope is satisfied, user stops, or no independent authorized progress remains. Report actual outcome, evidence and remaining limits; do not imply delivery.
-- HOP → F (core/focus.md): Demanding open quality is poorly grounded or a familiar approach risks missing the intended result. Construct only decision-changing context, then proceed within scope.
+- HOP → F (core/focus.md): Next consequential decision is poorly grounded; no coordination owner needed. Construct decision-changing context, then proceed within scope.
 - DIRECT → GR (shared/grilling.md): Explicit grilling or stress-test of shared design requested. Use the interview primitive; confirm shared understanding before acting on plan.
+- DIRECT → SP (shared/specification.md): Explicit design/specification drafting or contract amendment requested. Develop reviewable intended design within scope; no implied build.
 
 ## W | core/work.md
 
-Coordinate quality-driven results and decision frontier; integrate and selectively invalidate
+Coordinate meaningful results and dependencies; selectively reconcile frontier
 
 - FORWARD → PP (areas/product/PROCESS.md): The governing question benefits from focused guidance on value, opportunity, or viability. Use this working map if it adds leverage; stay with current question.
 - FORWARD → CP (areas/creative/PROCESS.md): The governing question benefits from focused guidance on expression, identity, composition, or artifact quality. Use this working map if it adds leverage; stay with current question.
@@ -48,7 +49,7 @@ Coordinate quality-driven results and decision frontier; integrate and selective
 - FORWARD → LP (areas/learning/PROCESS.md): The governing question benefits from focused guidance for understanding or skill transfer. Use this working map if it adds leverage; stay with current question.
 - HOP → F (core/focus.md): Load-bearing quality drivers, relationships or approach are insufficiently grounded; or context interference is costly. Develop or refresh decision context; return to work/current question.
 - HOP → I (core/intent.md): Material intent, scope, freedom or authority unresolved. Resolve the human-owned choice or record the dependency.
-- HOP → WF (shared/wayfinding.md): Large unresolved decision space or evolving dependencies exceed useful current context. Maintain one low-resolution decision map; resolve next ready question.
+- HOP → WF (shared/wayfinding.md): Large evolving decision space needs a persistent map. Map questions and dependencies; return ready frontier to work.
 - HOP → E (core/evidence.md): Material acceptance claim lacks matching proof. Acquire only missing evidence or state limit.
 - HOP → CO (environment/continuity.md): Meaningful focus change, interruption or recovery cost warrants checkpoint. Preserve current frontier and next action, reuse work record.
 - HOP → PR (environment/project.md): New/retired work or owner route changed. Expose canonical work or owner from index.
@@ -59,13 +60,13 @@ Coordinate quality-driven results and decision frontier; integrate and selective
 
 ## F | core/focus.md
 
-Discover quality drivers, expose material uncertainty and construct sufficient decision context
+Discover quality drivers and resolve decision-relative context gaps
 
 - HOP → KN (environment/knowledge.md): Missing or stale project claim changes this decision. Read narrow canonical sections and actual sources.
 - HOP → I (core/intent.md): Accepted constraints or authority unclear. Resolve only consequential gap.
 - READ → RA (Actual artifacts / tests / evidence / Git): Actual baseline/observation not yet grounded. Inspect relevant real artifact or state.
 - HOP → CO (environment/continuity.md): Expensive loss or authorized context transition. Checkpoint recoverable work and actual state.
-- TRANSFER → W (core/work.md): Governing objective or material dependency changed. Reconcile affected work; do not restart unrelated results.
+- TRANSFER → W (core/work.md): Governing objective or material dependency changed and no active work caller can reconcile it. Coordinate affected work; otherwise return findings to existing caller.
 - HOP → KS (shared/expertise.md): Consequential knowledge gap or plausible quality opportunity changes the approach. Find applicable principles, alternatives and limits.
 - HOP → CA (shared/capability.md): Available or discoverable operation could materially improve fidelity, creation or observation. Choose and validate proportionate operation.
 - HOP → EX (shared/experiment.md): Consequential hypothesis or competing approach needs actual observation. Obtain faithful probe and return evidence.
@@ -348,7 +349,7 @@ Ground and reconcile domain vocabulary and relationships against intent and real
 
 ## WF | shared/wayfinding.md
 
-Map unresolved decision space, ready frontier and in-scope fog across context
+Map evolving decision space, fog and ready questions
 
 - HOP → EX (shared/experiment.md): Question narrowed to a discriminating empirical probe. Return observed result.
 - HOP → I (core/intent.md): Consequential human-owned choice determines route. Resolve decision or blocker.
