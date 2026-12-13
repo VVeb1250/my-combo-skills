@@ -20,6 +20,14 @@ For material claims, compare against independent sources or actual artifact/beha
 
 Regenerate/check indexed views through their existing owner when meaningful canonical records change; do not reindex routine work edits. Expose a new owner only when discoverability matters. Return useful understanding or a reconciled claim to caller; no mandatory new record, audit pass or retrospective.
 
+## Garden at the point of use
+
+Keep understanding useful, not merely accumulated. On a consequential read or discovery, retain a sound record unchanged; if actual evidence, reader friction or changed meaning exposes a problem, choose the smallest justified intervention. Improve the connected explanation or scope; merge redundant current claims at the existing owner while retaining unique limits and evidence; split only for independent consumption; repair misleading discovery cues; narrow an overclaim; or retire superseded guidance. Age, low usage, document count and an opportunity to shorten text are not sufficient reasons. Preserve rare but consequential exceptions and reasoning. Do not conduct periodic or post-task blanket cleanup, invent lessons, or interrupt the active question for cosmetic edits.
+
+Before merging or retiring records, establish the surviving owner, inspect known direct links, stable IDs, typed references, actual consumers, authority and historical evidence. Transfer useful unique content, preserve recoverable history and update affected current routes before removing redundant current guidance. Where the existing compiler supports inactive states, use superseded for replaced knowledge (point to the replacement), rejected for a disproven candidate and archived for material retained as history but not current guidance. These are existing record conventions, not mandatory states for every MD. Do not retire binding design without authority or remove evidence because its interpretation changed. If dependency impact is uncertain, retain a qualified pointer or open question rather than a dangling reference. Never change a historical result into a current result.
+
+A small scoped repair may be made as part of authorized work; defer substantial unrelated gardening to the existing work frontier only when concrete decision cost or risk justifies it. Revalidate the changed understanding with a representative question, contrasting case or actual evidence and check affected links/index when appropriate. Return to the active question. No separate gardening ledger, default retro or new controller; hard stop and read-only still apply.
+
 ## At the point of need
 
 - Specific reusable claim needed: `.combo/knowledge/ or existing wiki`. Read relevant owner, ground actual evidence

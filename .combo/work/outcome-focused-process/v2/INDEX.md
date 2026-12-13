@@ -1,4 +1,4 @@
-**Current review candidate: [v2.7 document-authoring interface](interface/INDEX.md).** Earlier v2.1 graph is historical; the authored MD links now govern design review.
+**Current review candidate: [v2.8 knowledge-gardening interface](interface/INDEX.md).** Earlier v2.1 graph is historical; the authored MD links now govern design review.
 
 # Focus-first redesign v2 | current candidate
 

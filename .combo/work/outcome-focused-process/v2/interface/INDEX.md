@@ -1,4 +1,4 @@
-# Combo v2.7 | current design review
+# Combo v2.8 | current design review
 
 Design candidate only; no runtime approval.
 
@@ -6,7 +6,7 @@ Design candidate only; no runtime approval.
 |---|---|
 | What are we working on now, and what is unresolved? | [WORK.md](WORK.md) |
 | How does the current architecture work as a whole? | [DESIGN.md](DESIGN.md) |
-| How should .combo documents grow, link and stay grounded? | [DOCUMENTATION.md](DOCUMENTATION.md) |
+| How should .combo documents grow, link, stay grounded and retire obsolete guidance? | [DOCUMENTATION.md](DOCUMENTATION.md) |
 | What does the agent actually read? | [SKILL.md](skills/combo/SKILL.md) and its conditional links |
 | Which concrete MD owns a route or condition? | [routes.md](routes.md), [Explorer](explorer.html), [graph.json](graph.json) |
 | What evidence is still needed before promotion? | [EVAL-PLAN.md](EVAL-PLAN.md) |

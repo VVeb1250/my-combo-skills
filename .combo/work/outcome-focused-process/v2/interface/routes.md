@@ -1,6 +1,6 @@
-# Authored interface routes v2.7
+# Authored interface routes v2.8
 
-Design-review inventory, not a runtime router. Local calls return to actual caller. Documentation owners are semantic; no compulsory record or audit per action. See [INDEX](INDEX.md).
+Design-review inventory, not a runtime router. Local calls return to actual caller. Gardening is part of knowledge use, not a new lifecycle. See [INDEX](INDEX.md).
 
 ## POL | POLICY.md (profile root)
 
@@ -397,7 +397,7 @@ Orient/bootstrap and maintain semantic routes
 
 ## KN | environment/knowledge.md
 
-Build and maintain decision-useful mental models, semantic discovery cues and grounded claims
+Build, ground and garden decision-useful mental models, discovery cues and claims at use
 
 - READ → RK (.combo/knowledge/ or existing wiki): Specific reusable claim needed. Read relevant owner, ground actual evidence.
 - READ → RS (.combo/specs/ or existing canonical design/spec/GDD/Art Bible): Binding constraint or direction affects decision. Read authoritative owner; wiki not authority.

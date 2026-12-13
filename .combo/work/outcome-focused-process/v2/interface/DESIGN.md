@@ -1,4 +1,4 @@
-# Current Combo design candidate | v2.7
+# Current Combo design candidate | v2.8
 
 Design-only, not accepted runtime or installed behavior. Read [WORK.md](WORK.md) for active question, authority and blockers. The current [agent-facing drafts](skills/combo/SKILL.md) and [authored graph](graph.json) describe proposed behavior; they are not the active runtime. Historical proposals are rationale, not competing current specifications.
 
@@ -19,16 +19,16 @@ See [Adaptive Focus](ADAPTIVE-FOCUS.md) and [Decision Frontier](DECISION-FRONTIE
 
 ## Project documentation and recovery
 
-[Living documentation](DOCUMENTATION.md) owns the proposed authoring and navigation design. Intended design, grounded knowledge, mutable work and actual artifacts are distinct owners. Build connected mental models and semantic discovery cues, not transcripts; write as understanding changes, preserve accepted vs draft, trace affected consumers when a premise changes, and ground material knowledge in actual evidence. Existing specs and knowledge remain the primary indexed kinds. Use native owners where already authoritative. Stable generated index and mutable work shelf have distinct lifetimes. [Continuity](skills/combo/environment/continuity.md) restores actual state and the current question, not a fresh interview; never infer approval from saved text. No new storage service or mandatory record per action.
+[Living documentation](DOCUMENTATION.md) owns the proposed authoring and navigation design. Intended design, grounded knowledge, mutable work and actual artifacts are distinct owners. Build connected mental models and semantic discovery cues, not transcripts; write as understanding changes, preserve accepted vs draft, trace affected consumers when a premise changes, and ground material knowledge in actual evidence. Existing specs and knowledge remain the primary indexed kinds. Use native owners where already authoritative. Stable generated index and mutable work shelf have distinct lifetimes. [Continuity](skills/combo/environment/continuity.md) restores actual state and the current question, not a fresh interview; never infer approval from saved text. Knowledge gardening happens at use when evidence or reader friction warrants correction, consolidation, re-routing or retirement; preserve unique constraints, authority and evidence. It is not a default retro or separate lifecycle. No new storage service or mandatory record per action.
 
 ## Boundaries and verification
 
-Keep prior engineering correctness, independent evidence, causal repair, legitimate constraints, gardening, interruption and hard-stop behavior. One main agent by default. Runtime packaging, legacy parity and native activation remain pending; static graph/link checks do not establish agent outcome. Current graph contains 59 nodes and 258 explicit edges (52 file owners, 6 project-record nodes, exit). No new runtime MD in v2.7. [Evaluation plan](EVAL-PLAN.md) covers proposed controlled comparisons, including document comprehension and semantic drift. Do not claim improved quality or cost before evidence.
+Keep prior engineering correctness, independent evidence, causal repair, legitimate constraints, gardening, interruption and hard-stop behavior. One main agent by default. Runtime packaging, legacy parity and native activation remain pending; static graph/link checks do not establish agent outcome. Current graph contains 59 nodes and 258 explicit edges (52 file owners, 6 project-record nodes, exit). No new runtime MD in v2.7 or v2.8. [Evaluation plan](EVAL-PLAN.md) covers proposed controlled comparisons, including document comprehension and semantic drift. Do not claim improved quality or cost before evidence.
 
 ## Historical design rationale
 
 - [v2.2/v2.3 authoring and behavior review](BEHAVIOR-REVIEW.md): simplified routing, restored specialist precision and deepened area behavior.
 - [v2.4 Adaptive Focus](ADAPTIVE-FOCUS.md): shift from area-first to quality-driver-first.
 - [v2.5 Decision Frontier](DECISION-FRONTIER.md): context sufficiency and Matt-inspired discovery/grilling.
-- [v2.6/v2.7 documentation](DOCUMENTATION.md): living owners, authoring and reconciliation.
+- [v2.6-v2.8 documentation](DOCUMENTATION.md): living owners, authoring and reconciliation.
 - [Prior DESIGN.md snapshot](https://github.com/VVeb1250/my-combo-skills/blob/1dc40f4942d468b0a757ab7d7a9ea117e25c3727/.combo/work/outcome-focused-process/v2/interface/DESIGN.md): historical change log before this consolidation. [v2.1 graph](../graph/INDEX.md) is historical comparison.

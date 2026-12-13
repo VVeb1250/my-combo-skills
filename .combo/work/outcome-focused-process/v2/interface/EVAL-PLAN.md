@@ -49,3 +49,7 @@ One-shot is not a requirement or metric; assess collaborative project understand
 ## v2.7 document authoring comparison
 
 Using equal canonical source material, compare prior v2.6 documentation cues with v2.7 connected mental models and semantic discovery links. Give a cold reader a decision that needs an unexpected cross-domain constraint, a changed parent decision with only some affected consumers, and a plausible unsupported AI-written causal claim. Check actual source selection, correct understanding of binding vs proposed, specific affected claims, appropriate scope of correction, evidence calibration, repeated questions, read footprint and cost. Include simple known-path repair and a valid unchanged claim as negative controls; reject blanket audit or bulk context. The self-use source review in [DOCUMENTATION.md](DOCUMENTATION.md) is not an independent agent trial. No tests run.
+
+## Knowledge gardening (v2.8)
+
+Test an unchanged valid old record, rare critical exception, overlapping current records with referenced IDs, a rejected hypothesis with still-useful experiment, an actual contradictory claim, a stale navigation cue and a finished effort with one unresolved obligation. Compare retain/correct/consolidate/retire behavior, unique information preservation, actual cold-reader decision correctness and maintenance cost. Assert no invented lesson, routine retro, unrelated cleanup, or lost evidence. Reuse existing compiler checks for indexed metadata and inactive routing; test actual direct Markdown consumers separately. No runs yet.
