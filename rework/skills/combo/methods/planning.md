@@ -6,7 +6,7 @@ Use when dependencies, consequential uncertainty or multiple meaningful outcomes
 
 Recover requested stopping point, current authority, binding design revision, required acceptance and actual baseline. Compare desired with actual: preserve, reuse, remove, repair, extend or create. Inspect affected owners and actual callers; do not plan against a guessed baseline or discard valid prior work.
 
-Separate design exploration (resolve decisions/feasibility) from implementation (realize established behavior). A long uncertain design uses [wayfinding](wayfinding.md); an implementation plan must not silently turn an unresolved design into assumed requirements. A bounded prototype may be ready while production work remains blocked.
+Separate design exploration (resolve decisions/feasibility) from implementation (realize established behavior). A long uncertain design uses [wayfinding](wayfinding.md); an implementation plan must not silently turn an unresolved design into assumed requirements. A bounded decision experiment may be ready while production is blocked; its objective is evidence for a named decision, not construction of an assumed answer. A human-owned prerequisite is not ready until answered or delegated.
 
 ## Derive outcomes and dependencies
 
