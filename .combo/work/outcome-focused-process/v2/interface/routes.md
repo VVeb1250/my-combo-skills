@@ -35,7 +35,7 @@ Native bootstrap, direct action, resume and conditional decision context
 - EXIT → END (Stop / report): Requested scope is satisfied, user stops, or no independent authorized progress remains. Report actual outcome, evidence and remaining limits; do not imply delivery.
 - HOP → F (core/focus.md): Next consequential decision is poorly grounded; no coordination owner needed. Construct decision-changing context, then proceed within scope.
 - DIRECT → GR (shared/grilling.md): Explicit grilling or stress-test of shared design requested. Use the interview primitive; confirm shared understanding before acting on plan.
-- DIRECT → SP (shared/specification.md): Explicit design/specification drafting or contract amendment requested. Develop reviewable intended design within scope; no implied build.
+- DIRECT → SP (shared/specification.md): Explicit reviewable specification/contract drafting or amendment requested. Develop reviewable intended design within scope; no implied build.
 
 ## W | core/work.md
 
@@ -135,7 +135,7 @@ Subject-grounded identity and expressive thesis
 
 - HOP → CS (areas/creative/search.md): Underdetermined direction, first-candidate fixation or shallow alternatives. Explore genuinely different concepts and return rationale.
 - HOP → I (core/intent.md): Binding reference conflict or consequential human-owned taste choice. Resolve within actual authority.
-- FORWARD → CC (areas/creative/composition.md): Direction sufficiently coherent and current scope requires realizing whole composition. Externalize the whole.
+- FORWARD → CC (areas/creative/composition.md): Direction is coherent and whole composition is the assigned next result here, not owned by caller. Externalize the whole; otherwise return direction.
 - HOP → KN (environment/knowledge.md): Material grounded expressive lesson is useful in future. Preserve evidence/limits; not a universal style rule.
 - WRITE → RS (.combo/specs/ or existing canonical design/spec/GDD/Art Bible): Material direction is already authorized or a delegated decision is settled. Write at canonical design owner before dependent work; human taste approval remains separate.
 - WRITE → RW (.combo/work/<work>/WORK.md): Direction still provisional but important to next session or decision. Retain hypothesis, candidate references and next question in existing work.
@@ -154,7 +154,7 @@ Whole-first structure, hierarchy, relationships
 - HOP → CS (areas/creative/search.md): Structural options are superficial or need a different organizing principle. Explore alternatives without abandoning settled constraints.
 - HOP → EX (shared/experiment.md): Materially different layouts/sequences require actual comparison. Compare faithful whole candidates.
 - REVISIT → CD (areas/creative/direction.md): Actual composition contradicts the expressive premise. Reframe affected direction, respecting authority.
-- FORWARD → CF (areas/creative/craft.md): Whole sufficiently coherent and current scope includes detailed realization. Refine actual craft.
+- FORWARD → CF (areas/creative/craft.md): Whole coherent and detailed realization assigned here, not owned by caller. Refine actual craft; otherwise return whole candidate.
 - WRITE → RW (.combo/work/<work>/WORK.md): Whole candidate or rejected alternative has load-bearing implications or expensive recovery. Preserve artifact pointer, rationale, limitations and next question in current work.
 - HOP → TL (techniques/visual-layout.md): A 2D composition or layout requires focused visual construction or diagnosis. Use real content and whole arrangement; return candidate/finding.
 - HOP → TC (techniques/spatial-craft.md): A spatial or 3D composition requires focused form, massing or camera work. Use actual blockout/views; return spatial candidate.
@@ -234,7 +234,7 @@ Mechanisms, responsibilities, interfaces, invariants
 - HOP → XG (areas/experience/gameplay.md): Bounded gameplay behavior question. Return playable hypothesis or decision.
 - HOP → CD (areas/creative/direction.md): Bounded expressive requirement changes mechanism. Return direction constraint.
 - HOP → TM (techniques/contract-migration.md): Versioned callers or persistent state require migration design. Establish transition, compatibility, recovery.
-- FORWARD → EI (areas/engineering/implementation.md): Mechanism ready and active scope includes authorized build. Realize actual behavior.
+- FORWARD → EI (areas/engineering/implementation.md): Mechanism ready and authorized build assigned here, not owned by caller. Realize actual behavior; otherwise return design.
 - WRITE → RW (.combo/work/<work>/WORK.md): Consequential mechanism design remains a draft or has material open gaps. Preserve draft decision and next question in existing work/design owner.
 
 ## EI | areas/engineering/implementation.md
@@ -263,7 +263,7 @@ Remove disproven/obsolete owned complexity, preserve behavior
 
 Survey ownership/locality/seams across modules
 
-- FORWARD → ED (areas/engineering/design.md): Evidence supports a scoped intervention and design is authorized. Design responsible mechanism.
+- FORWARD → ED (areas/engineering/design.md): Evidence supports a scoped intervention and further design assigned here within authority. Design responsible mechanism; otherwise return findings.
 - HOP → TM (techniques/contract-migration.md): Independent deployed callers or persistent data create migration risk. Ground transition constraints.
 - HOP → E (core/evidence.md): Structural safety claim needs discriminating proof. Verify actual dependency risk.
 
@@ -305,6 +305,8 @@ Causal finding without repair ownership
 - HOP → CA (shared/capability.md): Actual failure cannot be faithfully observed. Acquire observation channel.
 - HOP → KS (shared/expertise.md): Specialist causal knowledge needed. Find applicable method.
 - HOP → E (core/evidence.md): Failure may be in verifier or claim. Compare independent expectation and real surface.
+- HOP → TS (techniques/state-lifetime.md): Symptom involves conflicting state, races, cancellation, resource lifetime or invalid transitions. Trace actual writer/owner and adversarial ordering.
+- HOP → TQ (techniques/query-diagnosis.md): Slow operation may arise from database round trips, query execution or data distribution. Trace actual callers and compare faithful plans/measurements.
 
 ## SP | shared/specification.md
 
@@ -333,7 +335,7 @@ Acquire decision-relevant expertise for gap or quality opportunity
 Discover or utilize proportionate operations improving fidelity, creation or observation
 
 - READ → RC (.combo/capabilities/ or existing tool docs): Project may already have applicable capability. Read existing invocation and limitations.
-- HOP → TR (techniques/runtime-verification.md): Actual user path/state needs repeatable driver. Observe real behavior.
+- HOP → TR (techniques/runtime-verification.md): Actual user path/state needs repeatable driver and runtime method is not already handling the question. Establish faithful runtime capability or scoped observation.
 - HOP → E (core/evidence.md): Proxy/shortcut faithfulness uncertain. Validate claim against actual primary surface.
 - HOP → TB (techniques/benchmark.md): Claimed measured cost/speed improvement. Compare equivalent accepted outcomes.
 - WRITE → RC (.combo/capabilities/ or existing tool docs): Proven reusable operation materially helps future work. Write canonical capability with evidence, invocation and limitations.
@@ -507,7 +509,7 @@ Fair measurement, limiter diagnosis and noise-aware sustained improvement
 
 Faithful actual product observation or reusable runtime verification capability
 
-- HOP → CA (shared/capability.md): Runtime operation or observation unavailable or too costly. Find faithful capability; return and use it.
+- HOP → CA (shared/capability.md): Runtime needs a missing operation or faithful fallback beyond this method. Supply the missing operation or precise limit; do not re-enter same runtime question.
 
 ## RI | .combo/INDEX.md + active-work shelf or existing tracker
 

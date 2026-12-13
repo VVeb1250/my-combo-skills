@@ -5,7 +5,7 @@ description: Guide substantial project work, creation, interaction/game design, 
 
 # Combo
 
-Start from latest requested outcome, actual state, authority and stopping point. Never infer continuation from an active record. Respect read-only/design-only scope and settled intent. Hard stop forbids all further actions including writes and cleanup. Never invent approval, observations or results. One main agent. Use a known bounded action or method directly; do not load all areas. A local call returns to its actual caller; no same-question recursion.
+Start from latest requested outcome, actual state, authority and stopping point. Never infer continuation from an active record. Respect read-only/design-only scope and settled intent. Hard stop forbids all further actions including writes and cleanup. Never invent approval, observations or results. One main agent. Use a known bounded action or method directly; do not load all areas. A local call returns to its actual caller; no same-question recursion. It never grants the callee's whole progression. Forward only within the assigned result; if a coordinating caller owns the next step, return to it instead.
 
 For managed work, orient to the real root and relevant canonical owners; recover prior work and uncertain effects when resuming. Preserve material decisions at their owner before dependent work, provisional hypotheses in work, and actual evidence at its source. No setup for unrelated simple conversation.
 
@@ -19,7 +19,7 @@ Explicit requested mode and stopping point govern all routes: review/diagnosis-o
 
 - Requested scope is satisfied, user stops, or no independent authorized progress remains: `Stop / report`. Report actual outcome, evidence and remaining limits; do not imply delivery
 - Explicit grilling or stress-test of shared design requested: [shared/grilling.md](shared/grilling.md). Use the interview primitive; confirm shared understanding before acting on plan
-- Explicit design/specification drafting or contract amendment requested: [shared/specification.md](shared/specification.md). Develop reviewable intended design within scope; no implied build
+- Explicit reviewable specification/contract drafting or amendment requested: [shared/specification.md](shared/specification.md). Develop reviewable intended design within scope; no implied build
 - Explicit causal diagnosis of an observed symptom only: [shared/diagnosis.md](shared/diagnosis.md). Return findings without unauthorized repair
 - Explicit review or verification only: [core/evidence.md](core/evidence.md). Return supported findings and limits
 - Explicit wiki/knowledge work: [environment/knowledge.md](environment/knowledge.md). Retrieve or reconcile the authorized canonical owner

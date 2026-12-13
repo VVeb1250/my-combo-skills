@@ -26,4 +26,4 @@ Triage discrepancies: doc drift → correct description; harness gap → repair 
 
 ## At the point of need
 
-- Runtime operation or observation unavailable or too costly: [shared/capability.md](../shared/capability.md). Find faithful capability; return and use it
+- Runtime needs a missing operation or faithful fallback beyond this method: [shared/capability.md](../shared/capability.md). Supply the missing operation or precise limit; do not re-enter same runtime question

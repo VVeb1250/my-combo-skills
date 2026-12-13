@@ -4,6 +4,6 @@ Survey actual architecture for a specific change or maintenance question. Inspec
 
 ## At the point of need
 
-- Evidence supports a scoped intervention and design is authorized: [areas/engineering/design.md](design.md). Design responsible mechanism
+- Evidence supports a scoped intervention and further design assigned here within authority: [areas/engineering/design.md](design.md). Design responsible mechanism; otherwise return findings
 - Independent deployed callers or persistent data create migration risk: [techniques/contract-migration.md](../../techniques/contract-migration.md). Ground transition constraints
 - Structural safety claim needs discriminating proof: [core/evidence.md](../../core/evidence.md). Verify actual dependency risk

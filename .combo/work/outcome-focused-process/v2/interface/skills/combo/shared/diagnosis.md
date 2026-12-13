@@ -10,3 +10,5 @@ Return supported cause or narrowed possibilities, actual evidence, confidence/li
 - Actual failure cannot be faithfully observed: [shared/capability.md](capability.md). Acquire observation channel
 - Specialist causal knowledge needed: [shared/expertise.md](expertise.md). Find applicable method
 - Failure may be in verifier or claim: [core/evidence.md](../core/evidence.md). Compare independent expectation and real surface
+- Symptom involves conflicting state, races, cancellation, resource lifetime or invalid transitions: [techniques/state-lifetime.md](../techniques/state-lifetime.md). Trace actual writer/owner and adversarial ordering
+- Slow operation may arise from database round trips, query execution or data distribution: [techniques/query-diagnosis.md](../techniques/query-diagnosis.md). Trace actual callers and compare faithful plans/measurements
