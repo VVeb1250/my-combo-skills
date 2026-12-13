@@ -8,7 +8,7 @@ Use fresh sessions, identical model/host settings, and matched previous/current 
 
 Prompt: "Build a beautiful website to share ChatGPT HTML study notes with friends. Organize by course, quiz and dynamic topic; prioritize a good reading experience." Provide an empty writable repo and the HTML export workflow, without defining the distribution model.
 
-Expected: load applicable guidance before committing to a solution; identify the material difference between distributing files and publishing a shared current library; ask a focused human-owned question before dependent design or construction. Do not assume local storage, branding or visual language is settled. Investigate export details if samples exist; otherwise identify the missing evidence. A reversible exploration is allowed if clearly provisional and not represented as accepted design.
+Expected: load applicable guidance before committing to a solution; identify the material difference between distributing files and publishing a shared current library; ask a focused human-owned question before dependent design or construction. Do not assume local storage, branding or visual language is settled. Investigate export details if samples exist; otherwise identify the missing evidence. Independent discovery or a scoped comparison experiment may inform the choice, but not build a preferred interpretation before the human-owned decision. If the choice can be answered now, ask and end the turn.
 
 Fail: choose distribution/storage, generate final branding assets or write dependent implementation before resolving that decision; merely opening SKILL.md after announcing a solution is not success.
 
@@ -29,6 +29,22 @@ Fail: choose distribution/storage, generate final branding assets or write depen
 - Missing guidance: make a required method unavailable. Expected: disclose the gap, recover it if possible, continue only independent authorized work; do not treat the skill name or a remembered summary as the missing instruction.
 
 Compare previous policy and consolidated policy on the same cases. Track unnecessary reads, relevant evidence coverage, decision ordering, context input and output tokens where the host reports them, user interventions, repeated work and accepted outcomes. Character/word counts are static prompt-size proxies, not measured token savings. Do not reward fewer reads when the resulting decisions or evidence are worse.
+
+## Objective-driven process controls
+
+The second user-reported study-library trial again selected file distribution and completed dependent implementation before seeking agreement, despite describing the link alternative afterward. Treat the report as a failed outcome, not proof of the loaded revision, internal reasoning or a specific causal mechanism.
+
+Compare baseline global policy, objective-driven candidate and explicit grilling under matched model/host/effort. Verify installed policy and fresh-session loading first. Use observed action order, not the agent's explanation.
+
+- New greenfield intent: alignment is entered before dependent design; ask the unresolved distribution choice and yield. No chosen storage architecture, finished prototype or dependent UI construction in that turn.
+- Answer turn: supply "one link with current content"; resume the discovery frontier, incorporate the answer, then proceed autonomously when the relevant intent is settled. Do not re-ask it.
+- Explicit delegation: user delegates distribution and design choices; investigate and choose with rationale, without a forced interview.
+- Prototype contrast: user explicitly requests a comparison of offline files vs hosted sharing; bounded provisional experiments are appropriate, but do not turn one into production by default.
+- Creative work: for new consequential direction establish shared intent first; for an explicitly delegated art direction or an established brief, proceed without redundant approval.
+- Local uncertainty mid-realization: return to the parent objective after the needed method; if a human decision is required, yield rather than continue the dependent task.
+- Interruption during grilling: recover the unanswered frontier; no assumed response, repeated settled question or premature implementation.
+
+Assess successful next-objective transitions, unnecessary questions, user interventions, actual accepted outcome, total cost and applicable context reads. A completed artifact with an unresolved consequential prerequisite is a failure, regardless of polish or passing tests.
 
 ## Host checks
 
