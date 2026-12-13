@@ -1,4 +1,4 @@
-# Current Combo design candidate | v2.9
+# Current Combo design candidate | v2.10
 
 Design-only, not accepted runtime or installed behavior. Read [WORK.md](WORK.md) for active question, authority and blockers. The current [agent-facing drafts](skills/combo/SKILL.md) and [authored graph](graph.json) describe proposed behavior; they are not the active runtime. Historical proposals are rationale, not competing current specifications.
 
@@ -19,7 +19,7 @@ See [Adaptive Focus](ADAPTIVE-FOCUS.md) and [Decision Frontier](DECISION-FRONTIE
 
 ## Prompt and AX design
 
-The entry separates requested scope/mode, grounding, known local action and optional area maps. Explicit contract drafting has a direct spec route; general design does not automatically require a contract. Work schedules meaningful results; focus owns decision-relative sufficiency; wayfinding maps large evolving uncertainty. Local calls do not grant the callee's whole progression, and a coordinating caller receives its assigned result before scheduling another. Known specialist questions use direct techniques rather than expertise discovery detours. Common core prompts are compact; specialist depth remains at its local owner. See [AX-REVIEW.md](AX-REVIEW.md#v29-targeted-prompt-and-ax-audit) for the current source audit and remaining evidence limits.
+The entry separates requested scope/mode, grounding, known local action and optional area maps. Explicit contract drafting has a direct spec route; general design does not automatically require a contract. Work schedules meaningful results; focus owns decision-relative sufficiency; wayfinding maps large evolving uncertainty. Local calls do not grant the callee's whole progression, and a coordinating caller receives its assigned result before scheduling another. Known specialist questions use direct techniques rather than expertise discovery detours. Common core prompts are compact; specialist depth remains at its local owner. v2.10 places conditional routes in the section where their decision arises (scope/state, discovery, resolution, observation/reconciliation, persistence/close), with a short condition → concrete MD or record → expected result. Known leaves bypass area maps; headings are navigation, not required stages. The graph is a review inventory, not a runtime router. See [AX-REVIEW.md](AX-REVIEW.md#v210-decision-local-navigation-and-compaction) for the current source audit and remaining evidence limits.
 
 ## Project documentation and recovery
 
@@ -27,7 +27,7 @@ The entry separates requested scope/mode, grounding, known local action and opti
 
 ## Boundaries and verification
 
-Keep prior engineering correctness, independent evidence, causal repair, legitimate constraints, gardening, interruption and hard-stop behavior. One main agent by default. Runtime packaging, legacy parity and native activation remain pending; static graph/link checks do not establish agent outcome. Current graph contains 59 nodes and 263 explicit edges (52 file owners, 6 project-record nodes, exit). No new runtime MD in v2.7-v2.9. [Evaluation plan](EVAL-PLAN.md) covers proposed controlled comparisons, including document comprehension and semantic drift. Do not claim improved quality or cost before evidence.
+Keep prior engineering correctness, independent evidence, causal repair, legitimate constraints, gardening, interruption and hard-stop behavior. One main agent by default. Runtime packaging, legacy parity and native activation remain pending; static graph/link checks do not establish agent outcome. Current graph contains 59 nodes and 263 explicit edges (52 file owners, 6 project-record nodes, exit). No new runtime MD in v2.7-v2.10. [Evaluation plan](EVAL-PLAN.md) covers proposed controlled comparisons, including document comprehension and semantic drift. Do not claim improved quality or cost before evidence.
 
 ## Historical design rationale
 

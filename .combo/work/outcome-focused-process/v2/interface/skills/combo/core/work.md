@@ -16,7 +16,7 @@ Select by dependencies, user priority, risk of wrong commitment, quality/informa
 - Material scope, intent, freedom or authority unresolved → [intent.md](intent.md): Resolve choice or block dependent commitment.
 - Large evolving question space needs a map → [wayfinding.md](../shared/wayfinding.md): Return ready frontier and fog.
 
-Resolve blocking premises before dependent commitment; reversible delegated probes and independent authorized work may proceed. Act directly or assign scoped result to useful method; receive it before choosing another.
+Resolve blocking premises before dependent commitment; reversible delegated probes and independent authorized work may proceed. Act directly or assign a scoped result to a known leaf without an area-map detour; receive it before choosing another. Use an area map when local method choice or progression needs guidance.
 
 ## Area maps (if local practice adds leverage)
 - Value, adoption or viability → [product/PROCESS.md](../areas/product/PROCESS.md): Ground next value decision.
@@ -30,7 +30,7 @@ Resolve blocking premises before dependent commitment; reversible delegated prob
 - Material acceptance claim lacks proof → [evidence.md](evidence.md): Get missing claim-matching evidence.
 - Changed proposition may invalidate cross-document claims → [knowledge.md](../environment/knowledge.md): Trace actual consumers and reconcile within scope.
 
-Inspect contribution to whole, using integrated evidence for coupled promises. Carry valid decisions, constraints, artifact refs and limits, not competing prior tasks. Reopen only affected results/evidence when premise changes; never rewrite intent to fit implementation. Stay with question for causal refinement; transfer only for new governing result/dependency. Repetition without evidence: diagnose, reframe or stop. Compose unmatched work locally, not new permanent workflow.
+Inspect contribution to whole, using integrated evidence for coupled promises. Carry valid decisions, constraints, artifact refs and limits, not competing prior tasks. Reopen only affected results/evidence when premise changes; never rewrite intent to fit implementation. Stay with question for causal refinement; transfer only for new governing result/dependency. Repeated attempts without new evidence or improvement: diagnose, reframe or stop. Compose unmatched work locally, not new permanent workflow.
 
 ## Close
 - Scope satisfied, stop or no authorized progress → `Stop / report`: Report actual outcome, evidence and limits; no implied delivery.

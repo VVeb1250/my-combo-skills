@@ -69,3 +69,44 @@ Specialist depth intentionally grew: formal 464 -> 4310, benchmark 621 -> 3487, 
 Fetched all 52 file nodes at `e36040de69e393acd9902867fb19cb8c7a8ba66a` in four batches of 13. Checked every relative Markdown link against graph file destinations in both directions and every graph edge's authored condition/result wording against its source MD. 222 relative links (batch totals 101/75/30/16); no missing pairs or wording mismatch. 59 total nodes, 263 explicit edges including named record I/O and exit, no dangling endpoints; embedded explorer graph exactly equals graph JSON. This checks source structure and presence of wording, not semantic exclusivity, actual routing/activation, Browser rendering or full native behavioral equivalence. No compiler or installer changes; no native test runs.
 
 Next: finish legacy parity where meaningful, then authorize/package isolated candidate and evaluate actual use, including context/token/tool overhead, user decisions, direct vs coordinated route, cold recovery, specialist checks and accepted outcomes. Do not expand prompts simply to improve static trace compliance.
+
+## v2.10 decision-local navigation and compaction
+
+Baseline v2.9 `fe1cb715ef982f9cedda3a61f7c62e4b8bc3910f`. User asked for further shortening while preserving behavior and good process navigation. Do not equate fewer characters with better decisions. Seven common-path owners are rewritten; unchanged specialist files retain full depth. Scope: candidate only, no new concepts, files or graph edges.
+
+### Navigation contract
+
+- Use compact condition → concrete linked MD/record → expected result, in the section where the question arises. Headings are choices, not workflow phases. A known exact leaf or record bypasses index/area discovery. Entry resolves scope/state, explicit requested result, next decision, bounded action or useful area map. Work schedules, focus constructs decision context, intent resolves authority, wayfinding maps uncertainty. Known leaf paths are direct; use an area map for a genuine progression or method-selection gap.
+- Read/write links specify actual owners and occasions. Keep accepted design, grounded knowledge, provisional work, and evidence distinct. No new documentation gate. Local hops return to actual caller, forward only for assigned continuation. Avoid same-question recursion and repeated discovery. Hard stop and read-only/design-only/learning boundaries preserved.
+- Shorten labels and redundant route prose, not the reasoning that changes behavior: breadth before costly commitment, plausible alternatives, domain opportunity, meaningful observation, readiness relative to next commitment, reversible provisional work, actual human choices, current/historical knowledge preservation and targeted invalidation. Grilling and all specialist leaves unchanged. No one-shot goal.
+
+### Static text footprint
+
+Full retrieved MD string lengths (UTF-16 code units, not tokens/read counts), same seven owners before/after:
+
+| Owner | v2.9 | v2.10 | Reduction |
+|---|---:|---:|---:|
+| SK | 6816 | 4564 | 33.0% |
+| W | 6813 | 4613 | 32.3% |
+| F | 6048 | 4342 | 28.2% |
+| I | 2832 | 2126 | 24.9% |
+| WF | 2702 | 2008 | 25.7% |
+| PR | 3567 | 1961 | 45.0% |
+| KN | 7047 | 4723 | 33.0% |
+| Total | 35825 | 24337 | 32.1% |
+
+No claim about runtime token usage, latency or accepted outcome. No route deleted; 59 nodes, 263 explicit edges. Source pair/wording recheck on seven changed owners: 59 relative links, 76 explicit route conditions/results, no mismatches; embedded Explorer graph equals JSON. Other 45 file nodes and their edges unchanged from v2.9 source audit. No new runtime MD or mandatory read. Native behavior, full legacy semantic parity, browser and packaging not tested.
+
+### Desk contrasts (not native execution)
+
+| Decision | Expected route | Failure to reject |
+|---|---|---|
+| Bounded known edit | SK → implementation directly; evidence as needed | Mandatory work/focus/spec read |
+| Open quality question | SK → focus or W → focus when coordination needed; discover before committing, resolve only material gap, return | First familiar idea, duplicated work/focus scheduling |
+| Explicit grill | SK → grilling; actual ready human decisions and canonical updates | automatic build, repeated settled question |
+| Large uncertain design | W → wayfinding; ready questions via appropriate owner; update same work | separate map and schedule, full project closure before reversible probe |
+| Stale claim | knowledge reads actual evidence and reconciles affected consumers; intent if authority changes | rewrite accepted design to fit reality, routine whole-wiki audit |
+| Known specialty | direct known technique; use shelf only if path unknown | mandatory expertise/index detour or compressed proof/benchmark/harness behavior |
+| Resume | continuity → work and relevant owners; next question | reread all prior instructions |
+
+Next: compare remaining legacy behavior and run matched isolated native tests when authorized; do not keep compressing on static length alone.

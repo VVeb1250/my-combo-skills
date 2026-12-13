@@ -61,3 +61,7 @@ Source review only, not executed. Extend the existing [navigation tests](../../.
 ## v2.9 prompt/AX comparison
 
 Use the source findings in [AX-REVIEW.md](AX-REVIEW.md#v29-targeted-prompt-and-ax-audit). Compare v2.8 and v2.9 under matched native conditions for real prompt exposure, accepted output, unnecessary reads/questions, repeated progression, premature commitments, missed prerequisites, token/tool/time cost and recovery. Compare restored specialist behavior against original Rework on actual formal drift, false benchmark shortcuts and real runtime harness scenarios. Test known state/query diagnosis and explicit spec-only vs ordinary design. Negative controls: no unrequested full grill, no obligatory map/spec/retro, no actual work following read-only or hard stop, no proof claim without execution. Character counts are static proxies only. No trials run.
+
+## v2.10 decision-local navigation comparison
+
+Compare v2.9 and v2.10 with matched model/harness/task/tools/authority. Measure actual reads, repeated reads, route selection, preservation of explicit mode, meaningful uncertainty discovery, questions to user, actual decisions and outcomes, context/time/tool cost. Include the same bounded action, grill/resume, unfamiliar quality problem, coupled drivers, stale knowledge and specialist scenarios in [AX-REVIEW.md](AX-REVIEW.md#v210-decision-local-navigation-and-compaction). Static text reduction and link validity are not behavioral parity. Reject compression if important decisions, evidence or authority regress. No native trials yet.
