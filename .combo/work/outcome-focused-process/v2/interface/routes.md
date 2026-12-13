@@ -1,6 +1,6 @@
-# Authored interface routes v2.4
+# Authored interface routes v2.5
 
-Design-review inventory, not a runtime router. Local calls return to actual caller. Area maps and focus construction are conditional. See [INDEX](INDEX.md).
+Design-review inventory, not a runtime router. Local calls return to actual caller. Area maps and context construction are conditional; readiness is next-commitment-relative. See [INDEX](INDEX.md).
 
 ## POL | POLICY.md (profile root)
 
@@ -34,6 +34,7 @@ Native bootstrap, direct action, resume and conditional decision context
 - DIRECT → DE (shared/delivery.md): Explicit handoff or publication. Verify authority and actual delivery.
 - EXIT → END (Stop / report): Requested scope is satisfied, user stops, or no independent authorized progress remains. Report actual outcome, evidence and remaining limits; do not imply delivery.
 - HOP → F (core/focus.md): Demanding open quality is poorly grounded or a familiar approach risks missing the intended result. Construct only decision-changing context, then proceed within scope.
+- DIRECT → GR (shared/grilling.md): Explicit grilling or stress-test of shared design requested. Use the interview primitive; confirm shared understanding before acting on plan.
 
 ## W | core/work.md
 
@@ -57,7 +58,7 @@ Coordinate quality-driven results and dependencies, integrate and selectively in
 
 ## F | core/focus.md
 
-Discover quality drivers and construct or refresh task-specific decision context when useful
+Discover quality drivers, expose material uncertainty and construct sufficient decision context
 
 - HOP → KN (environment/knowledge.md): Missing or stale project claim changes this decision. Read narrow canonical sections and actual sources.
 - HOP → I (core/intent.md): Accepted constraints or authority unclear. Resolve only consequential gap.
@@ -70,6 +71,8 @@ Discover quality drivers and construct or refresh task-specific decision context
 - READ → RS (.combo/intent/ or existing spec/GDD/Art Bible): Accepted intent or constraint relevant and not already grounded. Read applicable canonical sections.
 - WRITE → RW (.combo/work/<work>/WORK.md): Decision context, driver hypothesis or open question costly to reconstruct. Retain in existing work with provenance, status and relevant owner pointers.
 - HOP → KN (environment/knowledge.md): Grounded task-specific domain relationship or validated lesson matters to later decisions. Preserve reusable grounded knowledge at canonical owner.
+- HOP → WF (shared/wayfinding.md): Material in-scope questions and dependencies cannot yet be held or stated coherently. Map decision frontier and fog; return next useful question.
+- HOP → DM (shared/domain-modeling.md): Ambiguous domain concepts or relationships change quality drivers or interpretation. Ground meanings, contrasting cases and canonical vocabulary.
 
 ## I | core/intent.md
 
@@ -344,11 +347,15 @@ Ground meanings and relationships
 
 ## WF | shared/wayfinding.md
 
-Navigate a large unresolved decision space
+Map unresolved decision space, ready frontier and in-scope fog across context
 
 - HOP → EX (shared/experiment.md): Question narrowed to a discriminating empirical probe. Return observed result.
 - HOP → I (core/intent.md): Consequential human-owned choice determines route. Resolve decision or blocker.
 - HOP → KS (shared/expertise.md): Missing expertise materially obstructs route. Find specific knowledge.
+- HOP → CA (shared/capability.md): Actual operation is a prerequisite for resolving a question. Acquire faithful authorized capability.
+- HOP → HA (shared/human-assisted.md): Prerequisite genuinely requires human access or action. State precise prerequisite and blocker.
+- READ → RW (.combo/work/<work>/WORK.md): Existing map or decision frontier needed. Read selected work or tracker and relevant owner pointers.
+- WRITE → RW (.combo/work/<work>/WORK.md): Material decision, newly sharp question, changed fog/dependency or scope boundary. Update existing map and canonical pointers; no separate ledger.
 
 ## ST | shared/stakeholder.md
 
@@ -358,9 +365,14 @@ Acquire knowledge held by others
 
 ## GR | shared/grilling.md
 
-Resolve consequential human-owned decision
+Discover and resolve human-owned decision frontier with actual shared understanding
 
-No explicit outgoing link; return to caller or stop.
+- HOP → KN (environment/knowledge.md): Existing project terms, decisions or evidence may answer or constrain questions. Read relevant owner and actual evidence before asking.
+- HOP → DM (shared/domain-modeling.md): A term or relationship is ambiguous, changed or conflicts with project reality. Ground meaning and preserve agreed semantics.
+- HOP → QP (areas/inquiry/PROCESS.md): A frontier question depends on facts the agent can investigate. Obtain evidence; do not ask user to provide lookup facts.
+- HOP → EX (shared/experiment.md): Human-owned choice requires an actual comparison or prototype to be meaningful. Produce faithful bounded evidence; return for real human decision.
+- WRITE → RS (.combo/intent/ or existing spec/GDD/Art Bible): Material human-owned decision actually settled within authority. Write canonical intent/decision owner, not an inferred approval.
+- WRITE → RW (.combo/work/<work>/WORK.md): Unresolved frontier or significant answer costly to reconstruct. Update existing work map, dependency/status and canonical pointer.
 
 ## HA | shared/human-assisted.md
 

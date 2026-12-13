@@ -1,5 +1,5 @@
 {
-  "status": "v2.4 adaptive-focus candidate; design-only; not installed or behaviorally validated.",
+  "status": "v2.5 decision-frontier candidate; design-only; not installed or behaviorally validated.",
   "base": "interface/skills/combo/ (POLICY.md at interface root)",
   "nodes": [
     {
@@ -30,9 +30,9 @@
       "id": "F",
       "path": "core/focus.md",
       "group": "Core",
-      "role": "Discover quality drivers and construct or refresh task-specific decision context when useful",
+      "role": "Discover quality drivers, expose material uncertainty and construct sufficient decision context",
       "input": "Intent, subject, actual state, constraints, quality uncertainty or opportunity",
-      "output": "Decision-changing context, relationships, open questions and next useful action"
+      "output": "Decision-grounded context, residual uncertainty and next justified action"
     },
     {
       "id": "I",
@@ -230,9 +230,9 @@
       "id": "WF",
       "path": "shared/wayfinding.md",
       "group": "Shared",
-      "role": "Navigate a large unresolved decision space",
-      "input": "Goal, unknowns, constraints, alternatives",
-      "output": "Viable next question/strategy; not another lifecycle"
+      "role": "Map unresolved decision space, ready frontier and in-scope fog across context",
+      "input": "Destination, scope, known decisions, unknowns and dependencies",
+      "output": "Next resolvable question, updated map or sufficiently grounded destination"
     },
     {
       "id": "ST",
@@ -246,9 +246,9 @@
       "id": "GR",
       "path": "shared/grilling.md",
       "group": "Shared",
-      "role": "Resolve consequential human-owned decision",
-      "input": "Concrete options, consequences, missing choice",
-      "output": "User decision or blocked dependent work"
+      "role": "Discover and resolve human-owned decision frontier with actual shared understanding",
+      "input": "Destination, grounded context, accepted choices and open dependencies",
+      "output": "Actual decisions, unresolved frontier and confirmation when explicit"
     },
     {
       "id": "HA",
@@ -2169,6 +2169,97 @@
       "when": "Grounded task-specific domain relationship or validated lesson matters to later decisions",
       "result": "Preserve reusable grounded knowledge at canonical owner",
       "type": "hop"
+    },
+    {
+      "from": "SK",
+      "to": "GR",
+      "when": "Explicit grilling or stress-test of shared design requested",
+      "result": "Use the interview primitive; confirm shared understanding before acting on plan",
+      "type": "direct"
+    },
+    {
+      "from": "F",
+      "to": "WF",
+      "when": "Material in-scope questions and dependencies cannot yet be held or stated coherently",
+      "result": "Map decision frontier and fog; return next useful question",
+      "type": "hop"
+    },
+    {
+      "from": "F",
+      "to": "DM",
+      "when": "Ambiguous domain concepts or relationships change quality drivers or interpretation",
+      "result": "Ground meanings, contrasting cases and canonical vocabulary",
+      "type": "hop"
+    },
+    {
+      "from": "GR",
+      "to": "KN",
+      "when": "Existing project terms, decisions or evidence may answer or constrain questions",
+      "result": "Read relevant owner and actual evidence before asking",
+      "type": "hop"
+    },
+    {
+      "from": "GR",
+      "to": "DM",
+      "when": "A term or relationship is ambiguous, changed or conflicts with project reality",
+      "result": "Ground meaning and preserve agreed semantics",
+      "type": "hop"
+    },
+    {
+      "from": "GR",
+      "to": "QP",
+      "when": "A frontier question depends on facts the agent can investigate",
+      "result": "Obtain evidence; do not ask user to provide lookup facts",
+      "type": "hop"
+    },
+    {
+      "from": "GR",
+      "to": "EX",
+      "when": "Human-owned choice requires an actual comparison or prototype to be meaningful",
+      "result": "Produce faithful bounded evidence; return for real human decision",
+      "type": "hop"
+    },
+    {
+      "from": "GR",
+      "to": "RS",
+      "when": "Material human-owned decision actually settled within authority",
+      "result": "Write canonical intent/decision owner, not an inferred approval",
+      "type": "write"
+    },
+    {
+      "from": "GR",
+      "to": "RW",
+      "when": "Unresolved frontier or significant answer costly to reconstruct",
+      "result": "Update existing work map, dependency/status and canonical pointer",
+      "type": "write"
+    },
+    {
+      "from": "WF",
+      "to": "CA",
+      "when": "Actual operation is a prerequisite for resolving a question",
+      "result": "Acquire faithful authorized capability",
+      "type": "hop"
+    },
+    {
+      "from": "WF",
+      "to": "HA",
+      "when": "Prerequisite genuinely requires human access or action",
+      "result": "State precise prerequisite and blocker",
+      "type": "hop"
+    },
+    {
+      "from": "WF",
+      "to": "RW",
+      "when": "Existing map or decision frontier needed",
+      "result": "Read selected work or tracker and relevant owner pointers",
+      "type": "read"
+    },
+    {
+      "from": "WF",
+      "to": "RW",
+      "when": "Material decision, newly sharp question, changed fog/dependency or scope boundary",
+      "result": "Update existing map and canonical pointers; no separate ledger",
+      "type": "write"
     }
   ],
   "semantics": {
@@ -2182,5 +2273,5 @@
     "write": "durable authorized change",
     "exit": "scope stop"
   },
-  "common": "Every local call returns its actual result, evidence, limitations and affected constraints to the actual caller. Return arrows are implicit caller-specific, not fixed global graph edges. Area PROCESS and work own progression only within scope. Work coordinates coherent quality-driven results; focus.md conditionally constructs or refreshes decision context, not as compulsory controller. The graph includes explicit I/O edges only; local methods may directly inspect known canonical sources and preserve material evidence at existing owners. POLICY is optional host injection, not a file all agents must reread. SKILL contains essential constraints independently. A known canonical owner can be read or written directly within established authority. Named I/O edges identify material occasions, not extra mandatory intermediate method reads. Same-question re-entry cannot recurse. Specialist technique leaves are conditional practice, not another area lifecycle. Prefer direct known leaves; use expertise discovery only for unmet consequential gaps. A completed local or area result returns to its actual caller or finishes; do not load work.md just to close bounded work. Quality drivers can couple areas. Area maps are optional support. Rich brief or clear action bypasses construction; no mandatory blueprint. No new record or inferred approval."
+  "common": "Every local call returns its actual result, evidence, limitations and affected constraints to the actual caller. Return arrows are implicit caller-specific, not fixed global graph edges. Area PROCESS and work own progression only within scope. Work coordinates coherent quality-driven results; focus.md conditionally constructs or refreshes decision context, not as compulsory controller. The graph includes explicit I/O edges only; local methods may directly inspect known canonical sources and preserve material evidence at existing owners. POLICY is optional host injection, not a file all agents must reread. SKILL contains essential constraints independently. A known canonical owner can be read or written directly within established authority. Named I/O edges identify material occasions, not extra mandatory intermediate method reads. Same-question re-entry cannot recurse. Specialist technique leaves are conditional practice, not another area lifecycle. Prefer direct known leaves; use expertise discovery only for unmet consequential gaps. A completed local or area result returns to its actual caller or finishes; do not load work.md just to close bounded work. Quality drivers can couple areas. Area maps are optional support. Rich brief or clear action bypasses construction; no mandatory blueprint. No new record or inferred approval. Sufficiency is relative to the next commitment; actively expose material unknowns, contrast alternatives and recover canonical decisions first. Explicit grilling requires actual shared understanding and confirmation; ordinary work resolves only relevant human-owned choices. Keep fog distinct from sharp blocked questions and exclusions. One work map, no compulsory gate for bounded/reversible work."
 }
