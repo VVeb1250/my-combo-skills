@@ -27,3 +27,7 @@ See [BEHAVIOR-REVIEW.md](BEHAVIOR-REVIEW.md) for cognitive walkthroughs, evidenc
 ## v2.4 adaptive-focus revision
 
 [ADAPTIVE-FOCUS.md](ADAPTIVE-FOCUS.md) is the current decision record. Quality-driver-first, conditional context construction in existing focus.md, opportunity-driven expertise and capability utilization, integrated quality feedback and recoverable driver rationale. No additional runtime file owner. Previous v2.3 counts and audit are historical; graph and explorer updated for this candidate. Native behavior untested.
+
+## v2.5: context sufficiency and decision frontier
+
+[DECISION-FRONTIER.md](DECISION-FRONTIER.md) records the current revision, upstream Matt Pocock source review, adapted ownership, persistence and proposed tests. Sufficiency is relative to the next commitment, with active breadth-first uncertainty discovery and dependency-aware human decisions, not a confidence threshold or compulsory full-project grill. Existing work owner is the decision map when useful. No new runtime MD owner. Current graph: 59 nodes, 255 edges. No native trials.

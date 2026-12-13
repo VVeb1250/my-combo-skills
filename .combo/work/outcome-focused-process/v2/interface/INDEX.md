@@ -1,6 +1,6 @@
-# Combo v2.4 | adaptive-focus candidate
+# Combo v2.5 | context sufficiency and decision frontier
 
-Read [Adaptive Focus design and desk review](ADAPTIVE-FOCUS.md) first. [Behavioral review and static audit](BEHAVIOR-REVIEW.md) is the v2.3 historical snapshot; [architecture changes](DESIGN.md) preserve the v2.2 history. [Native evaluation plan](EVAL-PLAN.md) defines the next evidence gate. [Desk AX audit](AX-REVIEW.md) traces concrete draft routes and failure cases. [Agent entry](skills/combo/SKILL.md) is the proposed native interface. [Exact authored routes](routes.md), [graph inventory](graph.json) and [Explorer](explorer.html) reflect this candidate. Open [previous graph](../graph/INDEX.md) only for historical comparison, not current behavior.
+Read [Decision Frontier and Context Sufficiency](DECISION-FRONTIER.md) first. [Adaptive Focus design](ADAPTIVE-FOCUS.md) provides the v2.4 conceptual baseline. [Behavioral review and static audit](BEHAVIOR-REVIEW.md) is the v2.3 historical snapshot; [architecture changes](DESIGN.md) preserve the v2.2 history. [Native evaluation plan](EVAL-PLAN.md) defines the next evidence gate. [Desk AX audit](AX-REVIEW.md) traces concrete draft routes and failure cases. [Agent entry](skills/combo/SKILL.md) is the proposed native interface. [Exact authored routes](routes.md), [graph inventory](graph.json) and [Explorer](explorer.html) reflect this candidate. Open [previous graph](../graph/INDEX.md) only for historical comparison, not current behavior.
 
 ## Review by responsibility
 - Core: [core/work.md](skills/combo/core/work.md), [core/focus.md](skills/combo/core/focus.md), [core/intent.md](skills/combo/core/intent.md), [core/evidence.md](skills/combo/core/evidence.md)
@@ -9,4 +9,4 @@ Read [Adaptive Focus design and desk review](ADAPTIVE-FOCUS.md) first. [Behavior
 - Environment: [environment/project.md](skills/combo/environment/project.md), [environment/knowledge.md](skills/combo/environment/knowledge.md), [environment/continuity.md](skills/combo/environment/continuity.md), [environment/git.md](skills/combo/environment/git.md), [environment/improvement.md](skills/combo/environment/improvement.md), [environment/maintenance.md](skills/combo/environment/maintenance.md)
 - Techniques: [techniques/INDEX.md](skills/combo/techniques/INDEX.md)
 
-Next session: review v2.4 quality-driver-first routes and test decision-context leverage versus v2.3, preserving direct paths and exact old guarantees. No runtime or installer changes authorized by this record. Recheck latest authority and branch.
+Next session: review v2.5 decision-frontier cues and .combo recovery; compress duplicated cues and validate with isolated matched trials (v2.4 vs v2.5) when authorized. Full legacy parity, packaging and native activation still pending. Check latest user authority and actual branch; no installation/merge authorized by this record.

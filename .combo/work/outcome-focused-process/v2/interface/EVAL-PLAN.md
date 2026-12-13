@@ -37,3 +37,7 @@ Promote only if meaningful requested quality and/or cost per accepted result imp
 ## v2.4 comparison extension
 
 Compare v2.3 against v2.4 under matched task, model, harness, tools, budget and independent outcome checks. Include sparse high-ambition prompts and paired rich-context prompts; evaluate whether context changes consequential decisions, utilization of capabilities, integrated quality, and cost. Clear bounded repairs and fidelity-locked tasks reject unnecessary discovery. Recover load-bearing relationships from .combo in a fresh session. Separate quality from activation or trace adherence. No mandatory blueprint in test briefs. No runs yet.
+
+## v2.5 comparison extension
+
+Compare v2.4 and v2.5 under matched conditions. See [DECISION-FRONTIER.md](DECISION-FRONTIER.md) for ambiguity/hidden decision/late evidence and negative control cases. Distinguish premature commitment and resulting rework, useful grounding, human-vs-agent decision routing, unnecessary questions, artifact quality, cost and cold recovery. Explicit grill requires actual human exchange or controlled labeled script; no model-invented approval. No runs yet.
