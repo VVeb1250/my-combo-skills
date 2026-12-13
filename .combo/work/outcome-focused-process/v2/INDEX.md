@@ -1,4 +1,4 @@
-**Current review candidate: [v2.8 knowledge-gardening interface](interface/INDEX.md).** Earlier v2.1 graph is historical; the authored MD links now govern design review.
+**Current review candidate: [v2.9 prompt/AX interface](interface/INDEX.md).** Earlier v2.1 graph is historical; the authored MD links now govern design review.
 
 # Historical v2 architecture snapshot
 

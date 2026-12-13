@@ -19,3 +19,53 @@ Design simulation, not executed Agent trials.
 
 ## Gates
 All 48 proposed file owners have actual draft MD; historical Rework and v2.1 unchanged. Graph inventory reflects authored conditional links and named I/O; implicit returns are dynamic caller semantics. Critical old guarantees selectively restored. Full original technique review, packaging, single entry activation versus thin aliases, native matched trials and human quality evaluation remain pending. Measure actual artifact/play/interaction quality, technical behavior, false hops, context footprint, rework, authority and cost per accepted outcome. No live Agent trials, installer changes or compiler run.
+
+## v2.9 targeted prompt and AX audit
+
+Status: design-only, not installed. Baseline v2.8 `988031dd284523a4f27a041bd0864182f0e43af5`. Audited source candidate `e36040de69e393acd9902867fb19cb8c7a8ba66a`. Scope: reduce recurring cognitive overhead, restore missing specialist behavior, keep actual user authority and living documentation. Storm Passage remains reference, not a one-shot support requirement. This is a targeted source/desk audit, not an exhaustive legacy semantic equivalence or native-agent evaluation.
+
+### Causal changes
+
+- Entry formerly mixed scope, coordination, area routing, direct edits and exit in one undifferentiated list; focus/grilling were appended after exit. Grouped routes by requested scope/explicit mode, grounding, known action and optional area maps. Explicit reviewable spec drafting now has a direct route, but general design does not require a contract.
+- Entry/work/focus/wayfinding repeated long readiness, breadth, uncertainty and persistence guidance. Keep short decision cues at entry; focus owns quality drivers and sufficiency; work owns scheduling, dependency integration and one mutable work record; wayfinding maps sharp questions, blocked dependencies and fog for large spaces; intent owns authority. Grilling remains a dependency-aware interview, not a default full-project interrogation.
+- Local direction/composition/design/architecture forward transitions could cause a leaf to execute the caller's entire progression. Forward only for an assigned next result; when the coordinating caller owns scheduling, return scoped findings. Work and capability routes clarify same-question re-entry.
+- State/lifetime and query diagnosis already had specialist files but a known problem typically had to route via expertise and technique shelf. Direct diagnosis links now expose these leaves; no mandatory expertise detour.
+- Formal, benchmark and runtime methods had lost important Rework behavior during condensation. Restored original method bodies with path/return adaptation: formal model/implementation correspondence, drift sync, broken variants and counterexample interpretation; benchmark actual work equivalence, error counts, comparable conditions, profiling vs timing, sustained improvement and honest noise; runtime actual public surfaces, readiness/doctor/drive/evidence/cleanup, feature-map drift and faithful bounded checks. Local tool support only when needed; no mandatory new runtime harness, proof tool or measurement framework. The five prior verbatim technique restorations remain unchanged. Other old method guarantees require further targeted comparison.
+
+### Static footprint
+
+The following counts are JavaScript string lengths of complete retrieved MD text at pinned revisions (UTF-16 code units, not tokenizer counts, actual read tokens or runtime usage). Common-path figures are illustrative sums, not mandatory read sequences.
+
+| Owner | v2.8 | v2.9 | Change |
+|---|---:|---:|---:|
+| SKILL | 7232 | 6816 | -416 |
+| Work | 10211 | 6813 | -3398 |
+| Focus | 7586 | 6048 | -1538 |
+| Intent | 3531 | 2832 | -699 |
+| Specification | 3961 | 2945 | -1016 |
+| Wayfinding | 4075 | 2702 | -1373 |
+| Six combined | 36596 | 28156 | -8440 (23.1%) |
+
+Specialist depth intentionally grew: formal 464 -> 4310, benchmark 621 -> 3487, runtime 755 -> 5793. Do not count that as common-path overhead unless the specialist is actually needed. Whole repository size is not the objective; measure real model exposure and accepted outcome cost in native tests.
+
+### Desk routing contrasts
+
+| Request or condition | Expected scoped path | Reject |
+|---|---|---|
+| Explicit bounded code fix | SK -> EI; DX only if cause unclear; relevant evidence | mandatory W/F/spec or discovery |
+| Open demanding creative work with coupled qualities | SK -> F if local context insufficient, or W -> F if coordination needed; suitable creative/experience/engineering methods together | all-area pass, duplicate discovery, first familiar template |
+| Large uncertain project design | W -> WF for map; I/GR for actual human decisions, other methods for facts/probes; return map to W | two competing schedulers, mandatory full project closure |
+| Explicit spec-only | SK -> SP; I/ED/other local questions if needed; return draft/contract | build without authority |
+| Ordinary design exploration | use appropriate area or focus, spec only for material binding design | every design becomes contract |
+| Creative map coordinates direction and composition | CP -> CD returns direction; CP selects next assigned result. CD may continue to CC only when delegated and caller does not own next step | CD and CP both schedule composition |
+| Actual stale-state failure | DX -> TS; adversarial ordering and actual owner | unnecessary KS -> TI if technique known |
+| Slow query | DX -> TQ; compare actual workload and plans; benchmark if needed | plan-shape-only improvement claim |
+| Formal proof drift | TF examines actual correspondence, reachable states and broken variants | old passing model treated as implementation proof |
+| Existing runtime capability and one known check | native surface directly; use TR for consequential scoped observation or reusable driver where useful | recreate framework or TR/CA same-question loop |
+| Hard stop or read-only review | no write after stop; review findings without repair | gardening, auto retro, implicit approval |
+
+### Source verification
+
+Fetched all 52 file nodes at `e36040de69e393acd9902867fb19cb8c7a8ba66a` in four batches of 13. Checked every relative Markdown link against graph file destinations in both directions and every graph edge's authored condition/result wording against its source MD. 222 relative links (batch totals 101/75/30/16); no missing pairs or wording mismatch. 59 total nodes, 263 explicit edges including named record I/O and exit, no dangling endpoints; embedded explorer graph exactly equals graph JSON. This checks source structure and presence of wording, not semantic exclusivity, actual routing/activation, Browser rendering or full native behavioral equivalence. No compiler or installer changes; no native test runs.
+
+Next: finish legacy parity where meaningful, then authorize/package isolated candidate and evaluate actual use, including context/token/tool overhead, user decisions, direct vs coordinated route, cold recovery, specialist checks and accepted outcomes. Do not expand prompts simply to improve static trace compliance.

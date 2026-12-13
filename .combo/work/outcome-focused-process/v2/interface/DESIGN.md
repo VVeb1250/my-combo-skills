@@ -1,4 +1,4 @@
-# Current Combo design candidate | v2.8
+# Current Combo design candidate | v2.9
 
 Design-only, not accepted runtime or installed behavior. Read [WORK.md](WORK.md) for active question, authority and blockers. The current [agent-facing drafts](skills/combo/SKILL.md) and [authored graph](graph.json) describe proposed behavior; they are not the active runtime. Historical proposals are rationale, not competing current specifications.
 
@@ -17,13 +17,17 @@ A governing quality question can couple several areas (e.g. game feel links phys
 
 See [Adaptive Focus](ADAPTIVE-FOCUS.md) and [Decision Frontier](DECISION-FRONTIER.md) for design rationale and desk examples, not a second runtime contract.
 
+## Prompt and AX design
+
+The entry separates requested scope/mode, grounding, known local action and optional area maps. Explicit contract drafting has a direct spec route; general design does not automatically require a contract. Work schedules meaningful results; focus owns decision-relative sufficiency; wayfinding maps large evolving uncertainty. Local calls do not grant the callee's whole progression, and a coordinating caller receives its assigned result before scheduling another. Known specialist questions use direct techniques rather than expertise discovery detours. Common core prompts are compact; specialist depth remains at its local owner. See [AX-REVIEW.md](AX-REVIEW.md#v29-targeted-prompt-and-ax-audit) for the current source audit and remaining evidence limits.
+
 ## Project documentation and recovery
 
 [Living documentation](DOCUMENTATION.md) owns the proposed authoring and navigation design. Intended design, grounded knowledge, mutable work and actual artifacts are distinct owners. Build connected mental models and semantic discovery cues, not transcripts; write as understanding changes, preserve accepted vs draft, trace affected consumers when a premise changes, and ground material knowledge in actual evidence. Existing specs and knowledge remain the primary indexed kinds. Use native owners where already authoritative. Stable generated index and mutable work shelf have distinct lifetimes. [Continuity](skills/combo/environment/continuity.md) restores actual state and the current question, not a fresh interview; never infer approval from saved text. Knowledge gardening happens at use when evidence or reader friction warrants correction, consolidation, re-routing or retirement; preserve unique constraints, authority and evidence. It is not a default retro or separate lifecycle. No new storage service or mandatory record per action.
 
 ## Boundaries and verification
 
-Keep prior engineering correctness, independent evidence, causal repair, legitimate constraints, gardening, interruption and hard-stop behavior. One main agent by default. Runtime packaging, legacy parity and native activation remain pending; static graph/link checks do not establish agent outcome. Current graph contains 59 nodes and 258 explicit edges (52 file owners, 6 project-record nodes, exit). No new runtime MD in v2.7 or v2.8. [Evaluation plan](EVAL-PLAN.md) covers proposed controlled comparisons, including document comprehension and semantic drift. Do not claim improved quality or cost before evidence.
+Keep prior engineering correctness, independent evidence, causal repair, legitimate constraints, gardening, interruption and hard-stop behavior. One main agent by default. Runtime packaging, legacy parity and native activation remain pending; static graph/link checks do not establish agent outcome. Current graph contains 59 nodes and 263 explicit edges (52 file owners, 6 project-record nodes, exit). No new runtime MD in v2.7-v2.9. [Evaluation plan](EVAL-PLAN.md) covers proposed controlled comparisons, including document comprehension and semantic drift. Do not claim improved quality or cost before evidence.
 
 ## Historical design rationale
 
