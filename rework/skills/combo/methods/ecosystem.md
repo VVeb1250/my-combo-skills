@@ -1,6 +1,6 @@
 # Project ecosystem
 
-Use on first authorized managed-project entry when `.combo/INDEX.md` is absent, unclear or inconsistent with its owners; also for ecosystem restructuring and integration. A managed project is a project Combo is authorized to create, develop or maintain. A read-only request, foreign checkout or unrelated conversation does not authorize bootstrap. The index is mandatory for managed writable projects; its contents grow with actual needs. Existing valid indexes need no reconstruction.
+Use on first authorized managed-project entry when `.combo/INDEX.md` is absent, unclear or inconsistent with its owners; also for ecosystem restructuring and integration. A managed project is a project Combo is authorized to create, develop or maintain. A read-only request, foreign checkout or unrelated conversation does not authorize bootstrap. The index is mandatory for managed writable projects; its contents grow with actual needs. Existing valid indexes need no reconstruction. Greenfield bootstrap happens automatically within ordinary authorized work; ordinary brownfield entry also needs only the minimal usable routes for current work. For explicitly requested existing-project onboarding use [combo-init](../../combo-init/SKILL.md) to recover broader context before establishing routes. Maintain an onboarded project via knowledge I/O and [gardening](gardening.md), not a re-init cycle.
 
 ## Bootstrap or reconcile
 

@@ -10,7 +10,7 @@ import unittest
 ROOT = Path(__file__).resolve().parents[1]
 SKILLS = ROOT / 'skills'
 IMPLICIT = {'combo-engineering', 'combo-diagnose', 'combo-assurance', 'combo-research', 'combo-learning', 'combo-production'}
-EXPLICIT = {'combo', 'combo-wiki', 'combo-retro', 'combo-maintain', 'combo-author'}
+EXPLICIT = {'combo', 'combo-wiki', 'combo-retro', 'combo-maintain', 'combo-author', 'combo-init'}
 
 
 class CandidateChecks(unittest.TestCase):

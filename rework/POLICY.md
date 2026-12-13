@@ -18,4 +18,4 @@
 - Explicit grilling → `methods/grilling.md`; otherwise grill only consequential unresolved human choices, not technical unknowns.
 - Raw external request → `methods/intake.md`; human-only prerequisite → `methods/human-assisted.md`; requested recurring/unattended or unmatched substantial workflow → `methods/custom-workflow.md`; requested delivery → `methods/delivery.md`.
 - Explicit retro or material process-level weakness → `methods/improvement.md#selective-retrospective`; skill/policy authoring → `methods/improvement.md#skill-authoring` (read shared causal discipline first). Ordinary correction is not retro.
-- Requested project knowledge work → `methods/wiki.md`; Combo installation/rollback → `methods/maintenance.md`.
+- Requested existing-project onboarding → `../combo-init/SKILL.md`; ordinary greenfield bootstrap stays automatic, ongoing maintenance stays in knowledge I/O and gardening. Requested project knowledge work → `methods/wiki.md`; Combo installation/rollback → `methods/maintenance.md`.

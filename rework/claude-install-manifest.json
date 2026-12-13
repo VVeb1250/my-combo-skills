@@ -23,6 +23,10 @@
       "target": "skills/combo-engineering"
     },
     {
+      "source": "skills/combo-init",
+      "target": "skills/combo-init"
+    },
+    {
       "source": "skills/combo-learning",
       "target": "skills/combo-learning"
     },

@@ -10,6 +10,8 @@
 
 **Process-guided execution refinement:** see [process interface review](PROCESS-INTERFACE.md). This supersedes the previous routing-first agent-facing interface, not the underlying four-loop design. Source review and static checks only; no new native/behavioral results.
 
+**Brownfield onboarding delta:** [onboarding evaluation cases](BROWNFIELD-INIT.md) define the scope, distinguishing controls and unverified behavior. Metadata and installation regression coverage are extended; no fresh native or behavioral acceptance is claimed.
+
 ## Historical evidence
 
 Candidate checks: `python -B -m unittest discover -s rework/tests -v` passed (7 tests), including metadata, local links, method discoverability, static recovery hook command, selective technique discovery/no legacy catalog dependency, and baseline oracle discrimination. First pass rejected a semicolon in the static echo command; removed it, reran the check. Public fixture baseline: `cd rework/evals/fixtures/commander && python -B -m unittest discover -s tests -v` passed (5 tests). Independent oracle baseline passes and smoke/threshold target phases reject the unchanged baseline. The oracle also accepts synthetic corrected variants and rejects a manual-order regression. This is not a live agent result or host hook delivery test.

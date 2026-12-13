@@ -93,11 +93,13 @@ class CandidateInstallation(unittest.TestCase):
                     receipt = installer.apply(changes, home / (host + "-new-backup"), target)
                     self.assertFalse(old_entry.exists())
                     self.assertTrue((target / "skills/combo-engineering/SKILL.md").is_file())
+                    self.assertTrue((target / "skills/combo-init/SKILL.md").is_file())
                     self.assertEqual(unrelated.read_bytes(), b"preserve")
                     self.assertEqual(installer.build_plan(home, manifest), [])
                     installer.rollback(receipt, target)
                     self.assertEqual(old_entry.read_bytes(), old_bytes)
                     self.assertFalse((target / "skills/combo-engineering/SKILL.md").exists())
+                    self.assertFalse((target / "skills/combo-init/SKILL.md").exists())
                     self.assertEqual(unrelated.read_bytes(), b"preserve")
                     self.assertEqual(installer.build_plan(home), [])
 
@@ -115,6 +117,12 @@ class CandidateInstallation(unittest.TestCase):
                 rendered = {Path(c["path"]).relative_to(home / host).as_posix(): c["after"] for c in changes}
                 expected = (ROOT / "rework/skills/combo-engineering/SKILL.md").read_bytes()
                 self.assertEqual(rendered["skills/combo-engineering/SKILL.md"], expected)
+                init = rendered["skills/combo-init/SKILL.md"].decode("utf-8")
+                self.assertIn("disable-model-invocation: true", init)
+                self.assertIn("user-invocable: true", init)
+                self.assertEqual(rendered["skills/combo-init/SKILL.md"], (ROOT / "rework/skills/combo-init/SKILL.md").read_bytes())
+                if host == ".codex":
+                    self.assertIn(b"allow_implicit_invocation: false", rendered["skills/combo-init/agents/openai.yaml"])
                 self.assertIn("skills/combo/tools/project_kb.py", rendered)
                 self.assertIn("skills/combo/tools/project_kb_v3.py", rendered)
                 self.assertNotIn("skills/combo-deliver/SKILL.md", rendered)

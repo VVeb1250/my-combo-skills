@@ -1,0 +1,21 @@
+---
+name: combo-init
+description: >
+  Explicitly onboard an existing project into Combo; recover intent and actual mechanisms, resolve consequential context gaps, and establish navigable project knowledge.
+disable-model-invocation: true
+user-invocable: true
+---
+
+# Brownfield onboarding
+
+Use only for requested onboarding of an existing project. Greenfield uses automatic [ecosystem bootstrap](../combo/methods/ecosystem.md) during normal work; an already onboarded project uses targeted [knowledge I/O](../combo/methods/wiki.md) and [gardening](../combo/methods/gardening.md), not re-init. A minimal index alone does not mean onboarding is complete.
+
+## Explore → synthesize → resolve → establish → validate
+
+1. **Explore** the actual project root/worktree and writable scope. Follow existing requirements, design docs, trackers, entrypoints, representative code/data/state paths, tests, tool commands and relevant history. Trace important cross-domain relationships and risky boundaries; search beyond the README where evidence is thin or contradictory. Reuse established knowledge, not a full file inventory. Do not change product code, dependencies, deployment or shared state to onboard.
+2. **Synthesize** a working mental model: purpose/domain, intended outcomes and constraints, actual mechanisms/ownership, load-bearing rationale, direction/work in progress, and ways to verify. Distinguish accepted intent, observed behavior, evidence, proposals and unknowns; code, comments and prior AI explanations are not approval. Challenge the model with representative future changes, contrary evidence and plausible mistaken interpretations. Identify consequential missing context, not just absent documentation.
+3. **Resolve** gaps before establishing dependent claims. For facts, follow primary sources or [research](../combo/methods/research.md); probe consequential uncertainty safely with [experiment](../combo/methods/experiment.md). Resolve delegated technical questions yourself. If consequential intent, rationale, boundaries or direction remain unknown or conflicting after investigation, use [alignment](../combo/methods/alignment.md) and **[grilling](../combo/methods/grilling.md)**: ask grounded contrasting questions of the decision owner, give recommendations, resolve the ready decision frontier and incorporate answers; use [wayfinding](../combo/methods/wayfinding.md) for a large/interrupted decision space. Repeat exploration or questioning where answers expose material gaps. Do not ask users to explain what evidence can answer. If a necessary owner is unavailable or a decision is deferred, preserve the gap and block only dependent claims; do not infer approval.
+4. **Establish** when the model supports safe representative future decisions or routes to their owners, and unresolved consequential gaps are resolved or explicitly bounded. Use [ecosystem](../combo/methods/ecosystem.md) and [knowledge I/O](../combo/methods/wiki.md) to link existing canonical owners, capture grounded reusable relationships and persist confirmed intent at its contract. Add useful work pointers and validated capability/verification routes only where needed; use [capability engineering](../combo/methods/capability.md) for genuine leverage, not a tool inventory. No new folders, duplicate spec/wiki, migration, refactor or full design approval by default. Respect generated indexes and preserve legacy records.
+5. **Validate** from a cold reader's entrypoint: trace representative questions (mechanism owner, intended constraint versus actual behavior, cross-domain change and faithful verification; resume when relevant) to primary sources and appropriate evidence. Check whether answers are correct, limitations visible and reading proportional; repair missing/misleading routes and repeat affected probes. No mandatory additional agent or live runtime check; disclose what was not exercised. Do not mark onboarding complete if material context still prevents safe future work.
+
+Exit with usable project navigation, grounded knowledge, confirmed intent and explicit remaining limitations/blocked areas. Report what changed and what remains unknown. Maintain thereafter through ordinary Combo processes. Stop at onboarding; no implicit implementation, publication or installation.
