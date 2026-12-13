@@ -38,7 +38,7 @@ Native bootstrap, direct action, resume and conditional decision context
 
 ## W | core/work.md
 
-Coordinate quality-driven results and dependencies, integrate and selectively invalidate
+Coordinate quality-driven results and decision frontier; integrate and selectively invalidate
 
 - FORWARD → PP (areas/product/PROCESS.md): The governing question benefits from focused guidance on value, opportunity, or viability. Use this working map if it adds leverage; stay with current question.
 - FORWARD → CP (areas/creative/PROCESS.md): The governing question benefits from focused guidance on expression, identity, composition, or artifact quality. Use this working map if it adds leverage; stay with current question.
@@ -48,12 +48,12 @@ Coordinate quality-driven results and dependencies, integrate and selectively in
 - FORWARD → LP (areas/learning/PROCESS.md): The governing question benefits from focused guidance for understanding or skill transfer. Use this working map if it adds leverage; stay with current question.
 - HOP → F (core/focus.md): Load-bearing quality drivers, relationships or approach are insufficiently grounded; or context interference is costly. Develop or refresh decision context; return to work/current question.
 - HOP → I (core/intent.md): Material intent, scope, freedom or authority unresolved. Resolve the human-owned choice or record the dependency.
-- HOP → WF (shared/wayfinding.md): Unclear how to navigate a large decision space. Return a viable next question and affected dependencies.
+- HOP → WF (shared/wayfinding.md): Large unresolved decision space or evolving dependencies exceed useful current context. Maintain one low-resolution decision map; resolve next ready question.
 - HOP → E (core/evidence.md): Material acceptance claim lacks matching proof. Acquire only missing evidence or state limit.
 - HOP → CO (environment/continuity.md): Meaningful focus change, interruption or recovery cost warrants checkpoint. Preserve current frontier and next action, reuse work record.
 - HOP → PR (environment/project.md): New/retired work or owner route changed. Expose canonical work or owner from index.
 - READ → RW (.combo/work/<work>/WORK.md): Existing frontier not yet grounded or materially stale. Read the existing work owner, reconcile actual state.
-- WRITE → RW (.combo/work/<work>/WORK.md): New substantial work, material transfer, invalidation, finish or blocker. Update same work owner; do not log routine actions.
+- WRITE → RW (.combo/work/<work>/WORK.md): New substantial work, material decision/frontier/fog change, transfer, invalidation, finish or blocker. Update same work/map and canonical pointers; do not log routine actions.
 - EXIT → END (Stop / report): Requested scope is satisfied, user stops, or no independent authorized progress remains. Report actual outcome, evidence and remaining limits; do not imply delivery.
 
 ## F | core/focus.md
@@ -339,7 +339,7 @@ Discover or utilize proportionate operations improving fidelity, creation or obs
 
 ## DM | shared/domain-modeling.md
 
-Ground meanings and relationships
+Ground and reconcile domain vocabulary and relationships against intent and reality
 
 - HOP → ST (shared/stakeholder.md): Domain semantics require actual expert/stakeholder knowledge. Ground answer or gap.
 - HOP → QP (areas/inquiry/PROCESS.md): External domain facts matter. Return evidence.
@@ -512,7 +512,7 @@ No explicit outgoing link; return to caller or stop.
 
 ## RW | .combo/work/<work>/WORK.md
 
-Mutable work frontier and active focus
+Mutable work frontier, decision map when useful and active focus
 
 No explicit outgoing link; return to caller or stop.
 
