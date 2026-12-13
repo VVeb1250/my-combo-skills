@@ -16,6 +16,10 @@ See [human design](../DESIGN.md), especially §5–6 and §27. Product (intent �
 | Ambiguous control of plan and task execution | Planning prepares ready task from actual baseline/spec/knowledge; active work realizes and checks it, updates plan and continues. Planning-only stops before construction. |
 | Internal method menus before the operation | Engineering links the main path, local failure/feasibility/observation links sit in realization where needed; diagnosis, assurance, research and production entries directly use their respective loops. |
 
+## Objective-driven refinement
+
+The subsequent objective-driven candidate retains the same six-part engineering progression but makes each result a prerequisite for its dependent work. New or changed substantial intent enters alignment as active work; unresolved consequential human decisions require asking and yielding. Reversible construction cannot stand in for an answer. Independent authorized work and scoped decision experiments remain available. Hops retain the calling objective; recovery restores its unmet condition. Other native processes retain their own outcomes. This is prompt-level transition control, not a new runtime or mandatory artifact. See [global grounding and objective-transition evaluation](GLOBAL-GROUNDING.md).
+
 ## Distinguishing desk cases (expected, not executed agent traces)
 
 - Small understood edit: inspect → change → focused check; no plan, full map, interview or work-control record.
