@@ -29,9 +29,9 @@ Ask for the intended result in normal language. For example, "Add draft autosave
 | [5 techniques](skills/combo/techniques/INDEX.md) | Problem-first specialist checks |
 | Project environment | Spec, knowledge, work, capabilities and evidence at canonical owners |
 
-Six implicitly discoverable entries: engineering, diagnosis, assurance, research, learning and production. Five explicit-only entries: combo, wiki, retro, author and maintain. One main agent by default; bounded assistance only when quality, risk or total cost warrants it. No required controller, new runtime, database, tracker or per-action record.
+Six implicitly discoverable entries: engineering, diagnosis, assurance, research, learning and production. Six explicit-only entries: combo, init, wiki, retro, author and maintain. One main agent by default; bounded assistance only when quality, risk or total cost warrants it. No required controller, new runtime, database, tracker or per-action record.
 
-For authorized writable managed projects, maintain a minimal `.combo/INDEX.md`; add other artifacts as needed, retain existing canonical owners. Human specs preserve design authority; agent wiki provides grounded working knowledge; plans prepare tasks just in time from actual state and relevant context. RTCC is optional context organization, not a correctness gate. Reuse applicable evidence and context, reconcile changes and checkpoint meaningful progress during work.
+For authorized writable managed projects, maintain a minimal `.combo/INDEX.md`; add other artifacts as needed, retain existing canonical owners. Human specs preserve design authority; agent wiki provides grounded working knowledge; plans prepare tasks just in time from actual state and relevant context. RTCC is optional context organization, not a correctness gate. Greenfield bootstrap is automatic during ordinary work; [combo-init](skills/combo-init/SKILL.md) is explicit brownfield onboarding: explore, synthesize, resolve consequential context gaps (grill human-owned gaps after investigation), establish routes and validate cold retrieval. Ongoing maintenance remains knowledge I/O and gardening, not re-init. Reuse applicable evidence and context, reconcile changes and checkpoint meaningful progress during work.
 
 ![Just-in-time task context from spec, plan, wiki and actual state](../docs/readme/task-context.svg)
 

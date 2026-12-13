@@ -44,7 +44,7 @@ Combo เป็นชุด native skills, shared methods และ project prac
 <details>
 <summary><b>Native skills และการเรียกโดยตรง</b></summary>
 
-Rework มี 6 ทางเข้าที่รองรับ implicit discovery และ 5 ทางเข้าที่เป็น explicit-only
+Rework มี 6 ทางเข้าที่รองรับ implicit discovery และ 6 ทางเข้าที่เป็น explicit-only
 
 | งาน | Entry |
 | --- | --- |
@@ -55,6 +55,7 @@ Rework มี 6 ทางเข้าที่รองรับ implicit discov
 | อธิบายและพัฒนาความเข้าใจ | [combo-learning](rework/skills/combo-learning/SKILL.md) |
 | สร้างเอกสาร งานภาพ สื่อ | [combo-production](rework/skills/combo-production/SKILL.md) |
 | ค้น Method | [combo](rework/skills/combo/SKILL.md) |
+| เตรียมโปรเจกต์เดิมให้ Agent ทำงานต่อได้ | [combo-init](rework/skills/combo-init/SKILL.md) |
 | จัดการ Project Knowledge | [combo-wiki](rework/skills/combo-wiki/SKILL.md) |
 | Retrospective | [combo-retro](rework/skills/combo-retro/SKILL.md) |
 | ปรับ Combo หรือ Skill | [combo-author](rework/skills/combo-author/SKILL.md) |
@@ -121,6 +122,8 @@ Task Spec หรือ RTCC ใช้จัดข้อมูลเมื่อ�
 
 Rework ต้องมี INDEX ขั้นต่ำสำหรับ managed project ที่ได้รับอนุญาตให้เขียน ส่วนโฟลเดอร์อื่นและ artifacts สร้างเท่าที่ต้องใช้ โดยอ้าง canonical owner เดิมก่อน งาน read-only หรือคำถามทั่วไปไม่ต้อง bootstrap ระบบใหม่
 
+โปรเจกต์ใหม่ bootstrap อัตโนมัติระหว่างทำงาน ไม่ต้องเรียก Init; สำหรับโปรเจกต์ที่มีอยู่แล้วและต้องการ onboard ให้เรียก `$combo-init` (Codex) หรือ `/combo-init` (Claude Code) เพื่อสำรวจระบบ กู้คืนเจตนาและข้อจำกัด ถามแบบ Grilling เมื่อค้นเองแล้วยังมีการตัดสินใจสำคัญที่ต้องให้เจ้าของตอบ จากนั้นจัด Context และตรวจเส้นทางค้นข้อมูลสำหรับ Agent ที่ไม่รู้จักโปรเจกต์มาก่อน การมี INDEX ขั้นต่ำไม่ได้หมายความว่า onboard ครบแล้ว หลัง Init ใช้ Knowledge I/O และ Gardening ตามปกติ ไม่มี Re-init และไม่แก้ตัวโปรเจกต์โดยอัตโนมัติ
+
 <details>
 <summary><b>ดูตัวอย่างโครงสร้างและ Architecture</b></summary>
 
@@ -157,7 +160,7 @@ Agent หลักหนึ่งตัวเป็นค่าเริ่ม�
 | | Legacy | Rework |
 | --- | --- | --- |
 | Source | [skills/](skills/) | [rework/](rework/) |
-| Native entries | 15 | 11 |
+| Native entries | 15 | 12 |
 | Installer | Default manifest | Explicit candidate manifest |
 | สถานะ | Profile เดิม | Candidate สำหรับตรวจรับก่อนเปลี่ยน default |
 

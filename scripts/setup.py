@@ -31,7 +31,7 @@ ADAPTER_TARGET = "agents/combo-worker.toml"  # legacy ownership/migration
 SUBCOMBO_ROLES = ("research", "implement", "verify")
 ADAPTER_TARGETS = {ADAPTER_TARGET, *(f"agents/subcombo-{r}.toml" for r in SUBCOMBO_ROLES)}
 OWNERSHIP_INDEX = "skills/combo/.combo-owned.json"
-REWORK_PACKAGES = frozenset({"combo", "combo-assurance", "combo-author", "combo-diagnose", "combo-engineering", "combo-learning", "combo-maintain", "combo-production", "combo-research", "combo-retro", "combo-wiki"})
+REWORK_PACKAGES = frozenset({"combo", "combo-assurance", "combo-author", "combo-diagnose", "combo-engineering", "combo-init", "combo-learning", "combo-maintain", "combo-production", "combo-research", "combo-retro", "combo-wiki"})
 LEGACY_PACKAGES = frozenset({"combo", "combo-author", "combo-business", "combo-content", "combo-debug", "combo-deliver", "combo-investigate", "combo-learning", "combo-maintain", "combo-media", "combo-plan", "combo-productivity", "combo-research", "combo-review", "combo-verify"})
 
 

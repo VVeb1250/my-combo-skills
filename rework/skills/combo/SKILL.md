@@ -34,7 +34,8 @@ Use this index only when a route is unknown or explicitly requested. For substan
 
 ## Persistent environment and improvement
 
-- [Ecosystem](methods/ecosystem.md): absent/unclear index, artifact owners, work records or integration.
+- [Brownfield onboarding](../combo-init/SKILL.md): explicitly requested existing-project onboarding and consequential context recovery.
+- [Ecosystem](methods/ecosystem.md): absent/unclear index, automatic bootstrap, artifact owners, work records or integration.
 - [Knowledge I/O](methods/wiki.md): locate/ground required knowledge, admit and reconcile changed claims.
 - [Git](methods/git.md): owned checkpoints, isolation, history, integration and recovery; [continuity](methods/continuity.md): interruption, compaction, handoff and actual resume state.
 - [Improvement](methods/improvement.md): ordinary causal correction; [selective retrospective](methods/improvement.md#selective-retrospective): requested or material process-level weakness; [skill authoring](methods/improvement.md#skill-authoring): improve agent mechanisms.
