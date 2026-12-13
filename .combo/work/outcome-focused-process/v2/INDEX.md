@@ -1,8 +1,8 @@
 **Current review candidate: [v2.8 knowledge-gardening interface](interface/INDEX.md).** Earlier v2.1 graph is historical; the authored MD links now govern design review.
 
-# Focus-first redesign v2 | current candidate
+# Historical v2 architecture snapshot
 
-Status: design proposal, supersedes v0.1 as the preferred *review candidate*, not accepted runtime policy. User correction: upgrade does not mean preserving existing architecture; rework entry, process, MD ownership and persistent environment where justified. Baseline remains Rework at 7611a7f. Main, installed skills and manifests unchanged. v0.1 remains historical comparison.
+Historical design proposal, superseded for current review by the interface linked above; not accepted runtime policy. User correction: upgrade does not mean preserving existing architecture; rework entry, process, MD ownership and persistent environment where justified. Baseline remains Rework at 7611a7f. Main, installed skills and manifests unchanged. v0.1 remains historical comparison.
 
 **Current detailed design: [Exact MD workflow graph v2.1](graph/INDEX.md).** This supersedes the v2 macro canvas for file-level navigation. Read the graph's decision contract and linked node wiki for concrete conditional hops and .combo I/O. Read [architecture](architecture.md) for the conceptual baseline. [Workflow canvas](workflow.svg) is a visual review aid. [Focus contract](focus.md) defines the attention mechanism; [file ownership and migration](files.md) defines actual proposed paths and what is removed. [Persistent environment](persistence.md) defines project state and cold resume. [Desk traces and validation](review.md) records decisions, alternatives, tests, unresolved risks. Area process design: [product](areas/product.md), [creative](areas/creative.md), [experience](areas/experience.md), [engineering](areas/engineering.md), [inquiry and learning](areas/inquiry-learning.md).
 
