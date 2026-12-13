@@ -6,5 +6,5 @@ For authorized writable managed project without valid navigation, create minimal
 
 ## At the point of need
 
-- First managed entry or unknown/stale route: `.combo/INDEX.md`. Read index and actual root; follow relevant owner
-- Authorized bootstrap or meaningful stable route change: `.combo/INDEX.md`. Write canonical root or generator; preserve legacy owners
+- First managed entry or unknown/stale domain or active-work route: `.combo/INDEX.md + active-work shelf or existing tracker`. Read stable index and actual root; read active shelf only when recovering/locating work
+- Authorized bootstrap or meaningful stable route or active-work lifecycle change: `.combo/INDEX.md + active-work shelf or existing tracker`. Update the relevant navigation owner only; never hand-edit generated views or reindex for routine work changes

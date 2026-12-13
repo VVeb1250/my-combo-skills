@@ -358,8 +358,8 @@ Authorized external handoff
 
 Orient/bootstrap and maintain semantic routes
 
-- READ → RI (.combo/INDEX.md): First managed entry or unknown/stale route. Read index and actual root; follow relevant owner.
-- WRITE → RI (.combo/INDEX.md): Authorized bootstrap or meaningful stable route change. Write canonical root or generator; preserve legacy owners.
+- READ → RI (.combo/INDEX.md + active-work shelf or existing tracker): First managed entry or unknown/stale domain or active-work route. Read stable index and actual root; read active shelf only when recovering/locating work.
+- WRITE → RI (.combo/INDEX.md + active-work shelf or existing tracker): Authorized bootstrap or meaningful stable route or active-work lifecycle change. Update the relevant navigation owner only; never hand-edit generated views or reindex for routine work changes.
 ## KN | environment/knowledge.md
 
 Read, ground, admit and reconcile project knowledge
@@ -456,7 +456,7 @@ Comparable performance/cost measurement
 Faithful actual user path and state observation
 
 - HOP → CA (shared/capability.md): Runtime operation or observation unavailable or too costly. Find faithful capability; return and use it.
-## RI | .combo/INDEX.md
+## RI | .combo/INDEX.md + active-work shelf or existing tracker
 
 Stable project/domain navigation; route to active work shelf or native tracker
 

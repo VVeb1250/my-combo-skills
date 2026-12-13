@@ -2,6 +2,8 @@
 
 Status: design-only candidate, not installed or measured. Baseline v2.3: b335e2b9d46e9caafd3c62eeff1f9a75502c3141. User supplied a concept extraction from discussion of Storm Passage and artistic wannabe on 2026-12-13 and agreed to re-audit architecture. This motivates a hypothesis, not causal proof. Original prompt authorship, model contribution and outcome not independently verified in this revision.
 
+**Later scope correction (v2.6):** Storm Passage is inspiration for quality focus; one-shot support is not a requirement. See [Living project documentation](DOCUMENTATION.md).
+
 ## Core change
 Quality driver, not Area, determines the governing question. Areas are optional maps/practices. Work coordinates meaningful results; intent establishes authority; focus.md owns conditional construction/refresh of decision context, not scheduling. A rich brief or clear bounded task bypasses extra construction. One agent may construct useful context for its own next actions. No mandatory co-design, moodboard, blueprint, research report, separate prompt generation, reset, multi-agent or new taxonomy. No additional runtime MD owner.
 

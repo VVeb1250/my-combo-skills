@@ -41,3 +41,7 @@ Compare v2.3 against v2.4 under matched task, model, harness, tools, budget and 
 ## v2.5 comparison extension
 
 Compare v2.4 and v2.5 under matched conditions. See [DECISION-FRONTIER.md](DECISION-FRONTIER.md) for ambiguity/hidden decision/late evidence and negative control cases. Distinguish premature commitment and resulting rework, useful grounding, human-vs-agent decision routing, unnecessary questions, artifact quality, cost and cold recovery. Explicit grill requires actual human exchange or controlled labeled script; no model-invented approval. No runs yet.
+
+## v2.6 documentation evaluation
+
+One-shot is not a requirement or metric; assess collaborative project understanding, premature commitments, useful discovery, and actual outcome. Compare cold-reader questions and recovery under equal source content, including accepted vs draft, conflicting reality, changed parent decision, two active efforts and bounded repair negative control. Measure decision accuracy, repeat questions, read footprint, stale or duplicate claims. Test generated-root compatibility separately before any compiler change. No tests run.

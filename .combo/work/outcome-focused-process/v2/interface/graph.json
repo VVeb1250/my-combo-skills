@@ -388,7 +388,7 @@
     },
     {
       "id": "RI",
-      "path": ".combo/INDEX.md",
+      "path": ".combo/INDEX.md + active-work shelf or existing tracker",
       "group": "Project records",
       "role": "Stable project/domain navigation; route to active work shelf or native tracker",
       "input": "Project owners and meaningful route changes",
@@ -1760,15 +1760,15 @@
     {
       "from": "PR",
       "to": "RI",
-      "when": "First managed entry or unknown/stale route",
-      "result": "Read index and actual root; follow relevant owner",
+      "when": "First managed entry or unknown/stale domain or active-work route",
+      "result": "Read stable index and actual root; read active shelf only when recovering/locating work",
       "type": "read"
     },
     {
       "from": "PR",
       "to": "RI",
-      "when": "Authorized bootstrap or meaningful stable route change",
-      "result": "Write canonical root or generator; preserve legacy owners",
+      "when": "Authorized bootstrap or meaningful stable route or active-work lifecycle change",
+      "result": "Update the relevant navigation owner only; never hand-edit generated views or reindex for routine work changes",
       "type": "write"
     },
     {
@@ -2273,5 +2273,5 @@
     "write": "durable authorized change",
     "exit": "scope stop"
   },
-  "common": "Every local call returns its actual result, evidence, limitations and affected constraints to the actual caller. Return arrows are implicit caller-specific, not fixed global graph edges. Area PROCESS and work own progression only within scope. Work coordinates coherent quality-driven results; focus.md conditionally constructs or refreshes decision context, not as compulsory controller. The graph includes explicit I/O edges only; local methods may directly inspect known canonical sources and preserve material evidence at existing owners. POLICY is optional host injection, not a file all agents must reread. SKILL contains essential constraints independently. A known canonical owner can be read or written directly within established authority. Named I/O edges identify material occasions, not extra mandatory intermediate method reads. Same-question re-entry cannot recurse. Specialist technique leaves are conditional practice, not another area lifecycle. Prefer direct known leaves; use expertise discovery only for unmet consequential gaps. A completed local or area result returns to its actual caller or finishes; do not load work.md just to close bounded work. Quality drivers can couple areas. Area maps are optional support. Rich brief or clear action bypasses construction; no mandatory blueprint. No new record or inferred approval. Sufficiency is relative to the next commitment; actively expose material unknowns, contrast alternatives and recover canonical decisions first. Explicit grilling requires actual shared understanding and confirmation; ordinary work resolves only relevant human-owned choices. Keep fog distinct from sharp blocked questions and exclusions. One work map, no compulsory gate for bounded/reversible work. Existing work is the only mutable coordination owner; canonical decisions, domain facts and evidence live once at their existing owners. Read low-resolution map then zoom into relevant prerequisites. Recompute frontier after material resolution; persist only recoverable decision context. Documentation grows with decisions, not lifecycle paperwork. Use existing specs/knowledge and native owners; work maps are mutable pointers and unresolved state. Generated stable index and active-work shelf have separate lifecycles. Storm Passage is inspiration for focus, not a one-shot support requirement."
+  "common": "Every local call returns its actual result, evidence, limitations and affected constraints to the actual caller. Return arrows are implicit caller-specific, not fixed global graph edges. Area PROCESS and work own progression only within scope. Work coordinates coherent quality-driven results; focus.md conditionally constructs or refreshes decision context, not as compulsory controller. The graph includes explicit I/O edges only; local methods may directly inspect known canonical sources and preserve material evidence at existing owners. POLICY is optional host injection, not a file all agents must reread. SKILL contains essential constraints independently. A known canonical owner can be read or written directly within established authority. Named I/O edges identify material occasions, not extra mandatory intermediate method reads. Same-question re-entry cannot recurse. Specialist technique leaves are conditional practice, not another area lifecycle. Prefer direct known leaves; use expertise discovery only for unmet consequential gaps. A completed local or area result returns to its actual caller or finishes; do not load work.md just to close bounded work. Quality drivers can couple areas. Area maps are optional support. Rich brief or clear action bypasses construction; no mandatory blueprint. No new record or inferred approval. Sufficiency is relative to the next commitment; actively expose material unknowns, contrast alternatives and recover canonical decisions first. Explicit grilling requires actual shared understanding and confirmation; ordinary work resolves only relevant human-owned choices. Keep fog distinct from sharp blocked questions and exclusions. One work map, no compulsory gate for bounded/reversible work. Existing work is the only mutable coordination owner; canonical decisions, domain facts and evidence live once at their existing owners. Read low-resolution map then zoom into relevant prerequisites. Recompute frontier after material resolution; persist only recoverable decision context. Documentation grows with decisions, not lifecycle paperwork. Use existing specs/knowledge and native owners; work maps are mutable pointers and unresolved state. Generated stable index and active-work shelf have separate lifecycles. Storm Passage is inspiration for focus, not a one-shot support requirement. Navigation node includes two independently maintained views: stable project knowledge and active work discovery. The existing legacy compiler does not index work; use its known active-work shelf directly, pending a verified generator enhancement."
 }

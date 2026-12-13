@@ -31,3 +31,7 @@ See [BEHAVIOR-REVIEW.md](BEHAVIOR-REVIEW.md) for cognitive walkthroughs, evidenc
 ## v2.5: context sufficiency and decision frontier
 
 [DECISION-FRONTIER.md](DECISION-FRONTIER.md) records the current revision, upstream Matt Pocock source review, adapted ownership, persistence and proposed tests. Sufficiency is relative to the next commitment, with active breadth-first uncertainty discovery and dependency-aware human decisions, not a confidence threshold or compulsory full-project grill. Existing work owner is the decision map when useful. No new runtime MD owner. Current graph: 59 nodes, 255 edges. No native trials.
+
+## v2.6: living project documentation
+
+[DOCUMENTATION.md](DOCUMENTATION.md) is the proposed authoring and navigation contract. User clarified that one-shot is a reference, not a support requirement. Existing specs/knowledge remain primary indexed owners; work is mutable, separate from stable knowledge index. Native documents stay canonical. Current [WORK.md](WORK.md) owns continuation. Candidate only; no compiler, accepted contract, main or runtime changes.

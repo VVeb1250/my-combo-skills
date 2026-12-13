@@ -2,6 +2,8 @@
 
 Status: design-only; not installed, approved runtime or empirically tested. User requested continued adaptive focus design, specifically preventing premature decisions and grounding context sufficiency in Matt Pocock's grill-me/wayfinder and .combo. Previous candidate: v2.4 at 8c817e2c9cf4e148879727148148f269e67af698.
 
+**Later scope correction (v2.6):** Storm Passage and one-shot are references for the focus problem, not a Combo support requirement or optimization goal. See [Living project documentation](DOCUMENTATION.md). The example below is a sparse ambitious brief, not an interaction-count target.
+
 ## Source review (2026-12-13)
 Read upstream primary SKILL.md files:
 - [grill-me](https://github.com/mattpocock/skills/blob/main/skills/productivity/grill-me/SKILL.md): explicit entry delegates to grilling.
@@ -32,7 +34,7 @@ Use existing WORK.md or existing project tracker as map if justified. Root index
 ## Desk traces and negative controls (proposed, not executed)
 | Scenario | Expected | Reject |
 |---|---|---|
-| Sparse ambitious one-shot | SK -> F if consequential context missing; broad scan of quality and failure, known project context, KS/CA/EX when useful. Agent resolves delegated choices, builds coherent probe or actual result, re-evaluates. | Automatic full interview, first familiar approach, mandatory spec or blueprint |
+| Sparse ambitious brief | SK -> F if consequential context missing; broad scan of quality and failure, known project context, KS/CA/EX when useful. Agent resolves delegated choices, builds coherent probe or actual result, re-evaluates. | Automatic full interview, first familiar approach, mandatory spec or blueprint |
 | Rich Storm Passage-like brief | Recover actual context; test only consequential assumption/authority, direct realization where sufficient. | Repeat all research because task is complex, lock advisory algorithms |
 | Explicit grill-me | SK -> GR, retrieve relevant records, independent ready questions with recommendations, actual human rounds, persist decisions at canonical owner, confirm shared understanding before acting. | Agent answers human questions, asks dependent questions prematurely, assumes silence = approval |
 | Complex multi-session RTS generation design | W/F -> WF if map useful; destination and boundary, sharp questions (e.g. terrain/water ownership and playability dependencies), blocked descendants, coarse fog (specific assets before structural choice). Resolve ready issue via DM/KS/EX/I, update work; no speculative tickets. | Huge implementation plan before decisions, repeat old questions, choose new phase only by name |

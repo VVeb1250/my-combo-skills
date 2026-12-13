@@ -1,4 +1,4 @@
-**Current review candidate: [v2.5 decision-frontier interface](interface/INDEX.md).** Earlier v2.1 graph is historical; the authored MD links now govern design review.
+**Current review candidate: [v2.6 living-documentation interface](interface/INDEX.md).** Earlier v2.1 graph is historical; the authored MD links now govern design review.
 
 # Focus-first redesign v2 | current candidate
 
