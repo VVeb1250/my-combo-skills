@@ -1,0 +1,1913 @@
+{
+  "status": "Design-only candidate v2.1; not installed or accepted. Graph is a review surface, not an executable workflow or runtime registry.",
+  "base": "focus/skills/combo/ unless marked",
+  "nodes": [
+    {
+      "id": "POL",
+      "path": "POLICY.md (profile root)",
+      "group": "Entry",
+      "role": "Host invariants only; authority, actual outcome, single agent",
+      "input": "Request, host constraints",
+      "output": "Guardrails; not a work process"
+    },
+    {
+      "id": "SK",
+      "path": "SKILL.md",
+      "group": "Entry",
+      "role": "Bootstrap or resume; bounded direct path",
+      "input": "Latest request, actual project, authority",
+      "output": "Current process/method or finish"
+    },
+    {
+      "id": "W",
+      "path": "core/work.md",
+      "group": "Core",
+      "role": "Work framing, dependency frontier, scheduling, invalidation",
+      "input": "Outcome, baseline, settled decisions, unresolved results",
+      "output": "Next ready focus, revised frontier, or finish"
+    },
+    {
+      "id": "F",
+      "path": "core/focus.md",
+      "group": "Core",
+      "role": "Prepare focus, retain constraints, integrate and transfer",
+      "input": "Ready question, artifact, relevant context, authority",
+      "output": "Focused result and next decision; not per-action router"
+    },
+    {
+      "id": "I",
+      "path": "core/intent.md",
+      "group": "Core",
+      "role": "Resolve and preserve purpose, direction, authority, delegated freedom",
+      "input": "Current request, existing contract, unresolved choices",
+      "output": "Settled intent or explicit open issue"
+    },
+    {
+      "id": "E",
+      "path": "core/evidence.md",
+      "group": "Core",
+      "role": "Claim-matching evidence, review, local/integrated acceptance",
+      "input": "Claim, actual revision, applicable evidence, limits",
+      "output": "Supported finding or missing obligation; no automatic repair"
+    },
+    {
+      "id": "PP",
+      "path": "areas/product/PROCESS.md",
+      "group": "Product",
+      "role": "Value discovery progression",
+      "input": "Desired outcome and observed current practice",
+      "output": "Grounded opportunity/decision"
+    },
+    {
+      "id": "PD",
+      "path": "areas/product/discovery.md",
+      "group": "Product",
+      "role": "Critical assumption, solution hypotheses, value/viability evidence",
+      "input": "Stakeholder behavior, opportunities, constraints",
+      "output": "Decision, risk or discriminating probe"
+    },
+    {
+      "id": "CP",
+      "path": "areas/creative/PROCESS.md",
+      "group": "Creative",
+      "role": "Expressive artifact progression; choose current unresolved quality",
+      "input": "Subject, purpose, audience, fidelity, actual artifact",
+      "output": "Coherent expression and artifact, unresolved limits"
+    },
+    {
+      "id": "CD",
+      "path": "areas/creative/direction.md",
+      "group": "Creative",
+      "role": "Subject-grounded identity and expressive thesis",
+      "input": "Intent, references, medium, freedom",
+      "output": "Direction and consequences; not a styling adjective list"
+    },
+    {
+      "id": "CS",
+      "path": "areas/creative/search.md",
+      "group": "Creative",
+      "role": "Explore distinct organizing principles; escape fixation",
+      "input": "Question, constraints, prior candidates",
+      "output": "Promising alternative directions and rationale"
+    },
+    {
+      "id": "CC",
+      "path": "areas/creative/composition.md",
+      "group": "Creative",
+      "role": "Whole-first structure, hierarchy, relationships",
+      "input": "Direction, actual content, candidate/render",
+      "output": "Coherent whole composition before needless detail"
+    },
+    {
+      "id": "CF",
+      "path": "areas/creative/craft.md",
+      "group": "Creative",
+      "role": "Realize and refine medium-specific quality; grounded critique",
+      "input": "Direction, composition, actual artifact, observation surface",
+      "output": "Improved actual artifact; comparison and limits"
+    },
+    {
+      "id": "XP",
+      "path": "areas/experience/PROCESS.md",
+      "group": "Experience",
+      "role": "Human/player experience progression",
+      "input": "Goals, actual scenario or playable state",
+      "output": "Interaction/playable decision or experience result"
+    },
+    {
+      "id": "XI",
+      "path": "areas/experience/interaction.md",
+      "group": "Experience",
+      "role": "Mental model, scenario, action/feedback/recovery",
+      "input": "User goal, current state, visible controls, context",
+      "output": "Interaction decision and actual walkthrough evidence"
+    },
+    {
+      "id": "XG",
+      "path": "areas/experience/gameplay.md",
+      "group": "Experience",
+      "role": "Player fantasy, dynamics, choices, game feel",
+      "input": "Experience pillars, playable loop, observed play",
+      "output": "Playable hypothesis or settled behavior and limits"
+    },
+    {
+      "id": "EP",
+      "path": "areas/engineering/PROCESS.md",
+      "group": "Engineering",
+      "role": "Actual software behavior progression",
+      "input": "Accepted intent, baseline, owners, constraints",
+      "output": "Real mechanism and verified scoped behavior"
+    },
+    {
+      "id": "ED",
+      "path": "areas/engineering/design.md",
+      "group": "Engineering",
+      "role": "Mechanisms, responsibilities, interfaces, invariants",
+      "input": "Actual callers, domain semantics, intended behavior",
+      "output": "Coherent feasible mechanism and open risks"
+    },
+    {
+      "id": "EI",
+      "path": "areas/engineering/implementation.md",
+      "group": "Engineering",
+      "role": "Implement and check real behavioral slices",
+      "input": "Ready contract, actual owner, independent expectation",
+      "output": "Working behavior, integration and evidence"
+    },
+    {
+      "id": "EG",
+      "path": "areas/engineering/gardening.md",
+      "group": "Engineering",
+      "role": "Remove disproven/obsolete owned complexity, preserve behavior",
+      "input": "Actual mechanism, contract, evidence, structural friction",
+      "output": "Justified cleaner structure and equivalence evidence"
+    },
+    {
+      "id": "EA",
+      "path": "areas/engineering/architecture.md",
+      "group": "Engineering",
+      "role": "Survey ownership/locality/seams across modules",
+      "input": "Actual dependencies and change hotspots",
+      "output": "Bounded structural opportunity or evidence of no change"
+    },
+    {
+      "id": "QP",
+      "path": "areas/inquiry/PROCESS.md",
+      "group": "Inquiry",
+      "role": "Question, evidence, competing explanations, synthesis",
+      "input": "Question, decision, sources, uncertainty",
+      "output": "Grounded conclusion and limitations"
+    },
+    {
+      "id": "LP",
+      "path": "areas/learning/PROCESS.md",
+      "group": "Learning",
+      "role": "Teach, practice, transfer; adapt to learner",
+      "input": "Learner goal, current model, topic",
+      "output": "Understanding and observed practice when requested"
+    },
+    {
+      "id": "EX",
+      "path": "shared/experiment.md",
+      "group": "Shared",
+      "role": "Faithful bounded probe or candidate comparison",
+      "input": "Caller question, alternatives, criteria, baseline, authority",
+      "output": "Actual observation, comparability and limits; caller selects"
+    },
+    {
+      "id": "DX",
+      "path": "shared/diagnosis.md",
+      "group": "Shared",
+      "role": "Causal explanation of observed failure/deficit",
+      "input": "Actual symptom, expectation, evidence, hypotheses",
+      "output": "Supported cause and confidence/limits"
+    },
+    {
+      "id": "SP",
+      "path": "shared/specification.md",
+      "group": "Shared",
+      "role": "Reviewable material design/contract and authority",
+      "input": "Settled intent, design, freedom, evidence",
+      "output": "Accepted contract or reviewable draft/open gaps"
+    },
+    {
+      "id": "KS",
+      "path": "shared/expertise.md",
+      "group": "Shared",
+      "role": "Acquire domain knowledge/practice for a specific gap",
+      "input": "Decision, current gap, applicability",
+      "output": "Grounded knowledge/technique and limitations"
+    },
+    {
+      "id": "CA",
+      "path": "shared/capability.md",
+      "group": "Shared",
+      "role": "Find or establish faithful operation/observation",
+      "input": "Missing or costly creation/observation, native tools",
+      "output": "Usable operation, evidence and limits"
+    },
+    {
+      "id": "DM",
+      "path": "shared/domain-modeling.md",
+      "group": "Shared",
+      "role": "Ground meanings and relationships",
+      "input": "Domain evidence, terms, conflicts",
+      "output": "Semantics, constraints, ownership, open ambiguity"
+    },
+    {
+      "id": "WF",
+      "path": "shared/wayfinding.md",
+      "group": "Shared",
+      "role": "Navigate a large unresolved decision space",
+      "input": "Goal, unknowns, constraints, alternatives",
+      "output": "Viable next question/strategy; not another lifecycle"
+    },
+    {
+      "id": "IN",
+      "path": "shared/intake.md",
+      "group": "Shared",
+      "role": "Raw report/request disposition and readiness",
+      "input": "Issue, proposal, report and actual state",
+      "output": "Grounded scope, owner, next action"
+    },
+    {
+      "id": "ST",
+      "path": "shared/stakeholder.md",
+      "group": "Shared",
+      "role": "Acquire knowledge held by others",
+      "input": "Question, relevant person/evidence, authority",
+      "output": "Answer or explicit gap; no invented evidence"
+    },
+    {
+      "id": "GR",
+      "path": "shared/grilling.md",
+      "group": "Shared",
+      "role": "Resolve consequential human-owned decision",
+      "input": "Concrete options, consequences, missing choice",
+      "output": "User decision or blocked dependent work"
+    },
+    {
+      "id": "HA",
+      "path": "shared/human-assisted.md",
+      "group": "Shared",
+      "role": "Human-only prerequisite",
+      "input": "Actual blocked operation and authority",
+      "output": "Result or precise unresolved prerequisite"
+    },
+    {
+      "id": "DE",
+      "path": "shared/delivery.md",
+      "group": "Shared",
+      "role": "Authorized external handoff",
+      "input": "Accepted scope, actual artifact, destination, permissions",
+      "output": "Confirmed delivery or reported limitation"
+    },
+    {
+      "id": "CW",
+      "path": "shared/custom-workflow.md",
+      "group": "Shared",
+      "role": "Compose bounded unmatched or recurring work",
+      "input": "Outcome, prerequisites, authority, available tools",
+      "output": "Fitting trajectory/operation; no new permanent skill"
+    },
+    {
+      "id": "PR",
+      "path": "environment/project.md",
+      "group": "Environment",
+      "role": "Orient/bootstrap and maintain semantic routes",
+      "input": "Actual root, index, owners, authority",
+      "output": "Usable project navigation; no forced migration"
+    },
+    {
+      "id": "KN",
+      "path": "environment/knowledge.md",
+      "group": "Environment",
+      "role": "Read, ground, admit and reconcile project knowledge",
+      "input": "Decision need or material reusable discovery",
+      "output": "Applicable context or durable grounded record"
+    },
+    {
+      "id": "CO",
+      "path": "environment/continuity.md",
+      "group": "Environment",
+      "role": "Checkpoint, recover, interrupt, renew context",
+      "input": "Latest authority, work record, actual state",
+      "output": "Reconciled current focus and next action"
+    },
+    {
+      "id": "GI",
+      "path": "environment/git.md",
+      "group": "Environment",
+      "role": "Recoverable owned checkpoints and isolation",
+      "input": "Actual branch, dirty state, ownership, authority",
+      "output": "Coherent checkpoint or safe blocker"
+    },
+    {
+      "id": "IM",
+      "path": "environment/improvement.md",
+      "group": "Environment",
+      "role": "Causal recurrence prevention, selective retro, authoring",
+      "input": "Material process weakness or explicit request",
+      "output": "Validated improvement proposal or no change"
+    },
+    {
+      "id": "MA",
+      "path": "environment/maintenance.md",
+      "group": "Environment",
+      "role": "Authorized install/migrate/rollback",
+      "input": "Profile, host, manifests, permissions",
+      "output": "Verified migration/rollback or limits"
+    },
+    {
+      "id": "TI",
+      "path": "techniques/INDEX.md",
+      "group": "Techniques",
+      "role": "Problem-first shelf; read only when route unknown",
+      "input": "Specific technical/practice gap",
+      "output": "One relevant leaf or no match"
+    },
+    {
+      "id": "TS",
+      "path": "techniques/state-lifetime.md",
+      "group": "Techniques",
+      "role": "Stale state, concurrency, lifetime, cancellation",
+      "input": "Actual state/lifetime failure",
+      "output": "Discriminating check and guidance"
+    },
+    {
+      "id": "TQ",
+      "path": "techniques/query-diagnosis.md",
+      "group": "Techniques",
+      "role": "Slow data access, row count, query-plan change",
+      "input": "Actual query, plan, data conditions",
+      "output": "Cause/probe and limits"
+    },
+    {
+      "id": "TM",
+      "path": "techniques/contract-migration.md",
+      "group": "Techniques",
+      "role": "Versioned caller/data migration",
+      "input": "Existing and target contracts, consumers",
+      "output": "Migration checks and constraints"
+    },
+    {
+      "id": "TV",
+      "path": "techniques/spatial-verification.md",
+      "group": "Techniques",
+      "role": "Geometry, motion, contact and spatial output",
+      "input": "Actual geometry/artifact, relevant views",
+      "output": "Spatial checks and counterexamples"
+    },
+    {
+      "id": "TE",
+      "path": "techniques/evaluation-validity.md",
+      "group": "Techniques",
+      "role": "Evaluation validity, noise, leakage, proxy metrics",
+      "input": "Claim, comparator, inputs, measurement",
+      "output": "Valid comparison design and limits"
+    },
+    {
+      "id": "TF",
+      "path": "techniques/formal-verification.md",
+      "group": "Techniques",
+      "role": "Consequential invariant beyond examples",
+      "input": "Model, invariants, assumptions",
+      "output": "Scoped proof or limitation"
+    },
+    {
+      "id": "TB",
+      "path": "techniques/benchmark.md",
+      "group": "Techniques",
+      "role": "Comparable performance/cost measurement",
+      "input": "Baseline, inputs, environment, claim",
+      "output": "Measured comparison and limitations"
+    },
+    {
+      "id": "TR",
+      "path": "techniques/runtime-verification.md",
+      "group": "Techniques",
+      "role": "Faithful actual user path and state observation",
+      "input": "Scenario, runtime, expected behavior",
+      "output": "Observed real path and failure evidence"
+    },
+    {
+      "id": "RI",
+      "path": ".combo/INDEX.md",
+      "group": "Project records",
+      "role": "Project purpose, canonical owners, active work routes",
+      "input": "Project owners and meaningful route changes",
+      "output": "Discoverable intent/work/knowledge/capabilities"
+    },
+    {
+      "id": "RW",
+      "path": ".combo/work/<work>/WORK.md",
+      "group": "Project records",
+      "role": "Mutable work frontier and active focus",
+      "input": "Outcome, scope, focus, hypotheses, next action, refs",
+      "output": "Recoverable next decision; not design authority"
+    },
+    {
+      "id": "RS",
+      "path": ".combo/intent/ or existing spec/GDD/Art Bible",
+      "group": "Project records",
+      "role": "Canonical accepted purpose, direction, binding constraints and freedom",
+      "input": "Authorized material decision",
+      "output": "Binding scope and revision; proposals separate"
+    },
+    {
+      "id": "RK",
+      "path": ".combo/knowledge/ or existing wiki",
+      "group": "Project records",
+      "role": "Grounded reusable project knowledge",
+      "input": "Verified discovery, applicability and source",
+      "output": "Advisory knowledge with limits"
+    },
+    {
+      "id": "RC",
+      "path": ".combo/capabilities/ or existing tool docs",
+      "group": "Project records",
+      "role": "Demonstrated reusable creation/observation operation",
+      "input": "Operation, invocation, evidence, limits",
+      "output": "Reusable capability route"
+    },
+    {
+      "id": "RA",
+      "path": "Actual artifacts / tests / evidence / Git",
+      "group": "Project records",
+      "role": "Primary actual state and scoped observation",
+      "input": "Real output, revision, conditions, evidence",
+      "output": "Actual behavior/artifact; not automatic approval"
+    },
+    {
+      "id": "END",
+      "path": "Stop / report",
+      "group": "Exit",
+      "role": "Respect requested stopping point and authority",
+      "input": "Actual result, claims and remaining obligations",
+      "output": "Accepted / partial / blocked / read-only findings"
+    }
+  ],
+  "edges": [
+    {
+      "from": "POL",
+      "to": "SK",
+      "type": "start",
+      "when": "Substantial relevant request or explicit invocation; host loads policy",
+      "result": "Apply invariants throughout"
+    },
+    {
+      "from": "SK",
+      "to": "END",
+      "type": "exit",
+      "when": "Unrelated/simple request or hard stop",
+      "result": "Native direct answer or stop; no Combo paperwork"
+    },
+    {
+      "from": "SK",
+      "to": "PR",
+      "type": "hop",
+      "when": "Managed project first entry or owner/index unclear",
+      "result": "Orient actual project and return to bootstrap"
+    },
+    {
+      "from": "SK",
+      "to": "CO",
+      "type": "hop",
+      "when": "Resuming active work after fresh context, interruption or uncertain side effect",
+      "result": "Return reconciled active method and next action"
+    },
+    {
+      "from": "SK",
+      "to": "I",
+      "type": "hop",
+      "when": "Material intent/authority unclear and relevant to next decision",
+      "result": "Return settled scope or blocker"
+    },
+    {
+      "from": "SK",
+      "to": "IN",
+      "type": "hop",
+      "when": "Raw issue/report/proposal needs disposition",
+      "result": "Return grounded scope"
+    },
+    {
+      "from": "SK",
+      "to": "W",
+      "type": "forward",
+      "when": "Substantial work needs coordinated results or current frontier changes",
+      "result": "Work owns coarse trajectory and next focus"
+    },
+    {
+      "from": "SK",
+      "to": "F",
+      "type": "forward",
+      "when": "Substantial single coherent focus; coordination unnecessary",
+      "result": "Prepare focused work without separate plan"
+    },
+    {
+      "from": "SK",
+      "to": "PP",
+      "type": "direct",
+      "when": "Known bounded value question",
+      "result": "Direct process; stop at requested decision"
+    },
+    {
+      "from": "SK",
+      "to": "CP",
+      "type": "direct",
+      "when": "Known bounded expressive creation/revision",
+      "result": "Direct process or known leaf"
+    },
+    {
+      "from": "SK",
+      "to": "XP",
+      "type": "direct",
+      "when": "Known bounded interaction/game design",
+      "result": "Direct process or known leaf"
+    },
+    {
+      "from": "SK",
+      "to": "EP",
+      "type": "direct",
+      "when": "Known bounded software change",
+      "result": "Direct process or known leaf"
+    },
+    {
+      "from": "SK",
+      "to": "QP",
+      "type": "direct",
+      "when": "Known bounded research question",
+      "result": "Direct inquiry"
+    },
+    {
+      "from": "SK",
+      "to": "LP",
+      "type": "direct",
+      "when": "Known teaching goal",
+      "result": "Direct learning"
+    },
+    {
+      "from": "SK",
+      "to": "DX",
+      "type": "direct",
+      "when": "Explicit diagnosis-only",
+      "result": "Return causal findings; no repair unless authorized"
+    },
+    {
+      "from": "SK",
+      "to": "E",
+      "type": "direct",
+      "when": "Explicit review/verify-only",
+      "result": "Return evidence/findings; no repair"
+    },
+    {
+      "from": "SK",
+      "to": "IM",
+      "type": "direct",
+      "when": "Explicit retro or skill authoring",
+      "result": "Return scoped improvement"
+    },
+    {
+      "from": "SK",
+      "to": "MA",
+      "type": "direct",
+      "when": "Explicit install/migrate/rollback",
+      "result": "Return actual status"
+    },
+    {
+      "from": "SK",
+      "to": "KN",
+      "type": "direct",
+      "when": "Explicit wiki/knowledge task",
+      "result": "Return grounded retrieval or authorized update"
+    },
+    {
+      "from": "SK",
+      "to": "DE",
+      "type": "direct",
+      "when": "Explicit authorized handoff only",
+      "result": "Return delivery status"
+    },
+    {
+      "from": "SK",
+      "to": "CW",
+      "type": "direct",
+      "when": "No fitting process or requested recurring workflow",
+      "result": "Return bounded route"
+    },
+    {
+      "from": "W",
+      "to": "I",
+      "type": "hop",
+      "when": "Outcome, constraints or delegated freedom materially unsettled",
+      "result": "Settled intent / blocker"
+    },
+    {
+      "from": "W",
+      "to": "F",
+      "type": "forward",
+      "when": "Next meaningful result ready by dependency, risk, quality value and user priority",
+      "result": "Focus preparation; work keeps remaining frontier"
+    },
+    {
+      "from": "W",
+      "to": "WF",
+      "type": "hop",
+      "when": "Cannot choose next meaningful result due to unresolved large decision space",
+      "result": "Next question or viable trajectory"
+    },
+    {
+      "from": "W",
+      "to": "E",
+      "type": "hop",
+      "when": "Requested outcome appears complete but material acceptance evidence missing",
+      "result": "Scoped evidence or unresolved claim"
+    },
+    {
+      "from": "W",
+      "to": "CO",
+      "type": "hop",
+      "when": "Meaningful checkpoint/renewal or interruption allowed",
+      "result": "Recoverable state; no routine reset"
+    },
+    {
+      "from": "W",
+      "to": "RW",
+      "type": "write",
+      "when": "New work, changed frontier/scope, dependency invalidation, meaningful focus transfer or finish",
+      "result": "Update existing work owner; no action log"
+    },
+    {
+      "from": "W",
+      "to": "END",
+      "type": "exit",
+      "when": "Authorized result supported, no independent authorized progress, cancel or stop",
+      "result": "Report actual state and limits"
+    },
+    {
+      "from": "F",
+      "to": "KN",
+      "type": "hop",
+      "when": "Current question needs missing/stale project knowledge",
+      "result": "Narrow applicable context, not bulk reload"
+    },
+    {
+      "from": "F",
+      "to": "I",
+      "type": "hop",
+      "when": "Focus is blocked by unsettled intent or authority",
+      "result": "Decision or blocker; preserve work scope"
+    },
+    {
+      "from": "F",
+      "to": "PP",
+      "type": "forward",
+      "when": "Dominant unresolved result concerns value/opportunity",
+      "result": "Open product process, return meaningful result"
+    },
+    {
+      "from": "F",
+      "to": "CP",
+      "type": "forward",
+      "when": "Dominant unresolved result concerns expression/composition/craft",
+      "result": "Open creative process"
+    },
+    {
+      "from": "F",
+      "to": "XP",
+      "type": "forward",
+      "when": "Dominant unresolved result concerns interaction or gameplay",
+      "result": "Open experience process"
+    },
+    {
+      "from": "F",
+      "to": "EP",
+      "type": "forward",
+      "when": "Dominant unresolved result concerns real mechanism/behavior",
+      "result": "Open engineering process"
+    },
+    {
+      "from": "F",
+      "to": "QP",
+      "type": "forward",
+      "when": "Dominant unresolved result concerns knowledge or factual decision",
+      "result": "Open inquiry process"
+    },
+    {
+      "from": "F",
+      "to": "LP",
+      "type": "forward",
+      "when": "Dominant unresolved result concerns understanding/transfer",
+      "result": "Open learning process"
+    },
+    {
+      "from": "F",
+      "to": "E",
+      "type": "hop",
+      "when": "Meaningful local or whole claim lacks matching evidence",
+      "result": "Evidence or explicit limit; integrate only affected claims"
+    },
+    {
+      "from": "F",
+      "to": "W",
+      "type": "transfer",
+      "when": "Coherent result achieved and next objective differs, prior premise invalidated, or blocked dependency requires replan",
+      "result": "Reconcile affected frontier; choose next focus"
+    },
+    {
+      "from": "F",
+      "to": "CO",
+      "type": "hop",
+      "when": "Costly context transition or interruption, and checkpoint authorized",
+      "result": "Persist enough to resume; renew only if host supports"
+    },
+    {
+      "from": "F",
+      "to": "END",
+      "type": "exit",
+      "when": "Single focus or bounded task satisfies requested scope with evidence",
+      "result": "Report actual result, limits, no implicit delivery"
+    },
+    {
+      "from": "I",
+      "to": "ST",
+      "type": "hop",
+      "when": "Required knowledge is held by stakeholder",
+      "result": "Grounded answer, not decision unless stakeholder owns it"
+    },
+    {
+      "from": "I",
+      "to": "GR",
+      "type": "hop",
+      "when": "Consequential human-owned choice unresolved",
+      "result": "Actual authority/decision or blocker"
+    },
+    {
+      "from": "I",
+      "to": "SP",
+      "type": "hop",
+      "when": "Settled material intent/design needs reviewable binding contract",
+      "result": "Contract or explicit proposal"
+    },
+    {
+      "from": "I",
+      "to": "RS",
+      "type": "write",
+      "when": "Material intent accepted or delegated freedom settled within authority",
+      "result": "Update canonical owner before dependent work"
+    },
+    {
+      "from": "I",
+      "to": "RS",
+      "type": "read",
+      "when": "Existing accepted intent affects decision",
+      "result": "Recover binding scope and revision"
+    },
+    {
+      "from": "E",
+      "to": "RA",
+      "type": "read",
+      "when": "Verify actual claim at its real surface",
+      "result": "Reuse only applicable evidence, inspect actual revision"
+    },
+    {
+      "from": "E",
+      "to": "TR",
+      "type": "hop",
+      "when": "Need repeatable actual user path/state observation",
+      "result": "Runtime evidence and limits"
+    },
+    {
+      "from": "E",
+      "to": "TF",
+      "type": "hop",
+      "when": "Consequential invariant beyond examples",
+      "result": "Scoped model proof/limits"
+    },
+    {
+      "from": "E",
+      "to": "TB",
+      "type": "hop",
+      "when": "Claim depends on comparable performance/cost",
+      "result": "Measurement and comparability"
+    },
+    {
+      "from": "E",
+      "to": "CA",
+      "type": "hop",
+      "when": "Required observation unavailable or too costly",
+      "result": "Faithful observation operation"
+    },
+    {
+      "from": "E",
+      "to": "DX",
+      "type": "hop",
+      "when": "Observed contradiction requires causal finding",
+      "result": "Cause; repair only when separately authorized"
+    },
+    {
+      "from": "E",
+      "to": "F",
+      "type": "return",
+      "when": "Focus-level evidence gathered or gap established",
+      "result": "Return claim, result and limits to requesting focus; standalone review returns to entry/stop"
+    },
+    {
+      "from": "E",
+      "to": "RA",
+      "type": "write",
+      "when": "New consequential evidence must remain recoverable",
+      "result": "Store real evidence or pointer with subject, revision, conditions, limits"
+    },
+    {
+      "from": "PP",
+      "to": "PD",
+      "type": "forward",
+      "when": "Value/opportunity or solution premise materially unresolved",
+      "result": "Ground critical assumption and evidence"
+    },
+    {
+      "from": "PD",
+      "to": "ST",
+      "type": "hop",
+      "when": "Need actual stakeholder knowledge/behavior",
+      "result": "Grounded answer or gap"
+    },
+    {
+      "from": "PD",
+      "to": "QP",
+      "type": "hop",
+      "when": "Factual/market/domain uncertainty changes decision",
+      "result": "Evidence and limits"
+    },
+    {
+      "from": "PD",
+      "to": "EX",
+      "type": "hop",
+      "when": "Critical assumption needs an empirical probe",
+      "result": "Observed result; product owns interpretation"
+    },
+    {
+      "from": "PD",
+      "to": "XI",
+      "type": "hop",
+      "when": "Bounded usability question needed to test value hypothesis",
+      "result": "Scenario/prototype evidence; product resumes"
+    },
+    {
+      "from": "PD",
+      "to": "ED",
+      "type": "hop",
+      "when": "Bounded feasibility question needed",
+      "result": "Mechanism/feasibility limits; no unauthorized production"
+    },
+    {
+      "from": "PD",
+      "to": "I",
+      "type": "hop",
+      "when": "Material product tradeoff requires human decision",
+      "result": "Settled intent or blocker"
+    },
+    {
+      "from": "PD",
+      "to": "PP",
+      "type": "return",
+      "when": "Decision or explicit risk grounded enough",
+      "result": "Resume product outcome"
+    },
+    {
+      "from": "PP",
+      "to": "F",
+      "type": "return",
+      "when": "Product result ready, unresolved risk or material next objective",
+      "result": "Integrate/transfer; direct path may finish"
+    },
+    {
+      "from": "CP",
+      "to": "CD",
+      "type": "forward",
+      "when": "Expressive identity/direction unresolved or disproven",
+      "result": "Meaningful direction"
+    },
+    {
+      "from": "CP",
+      "to": "CC",
+      "type": "forward",
+      "when": "Direction sufficient but whole composition unresolved",
+      "result": "Actual whole candidate / composition"
+    },
+    {
+      "from": "CP",
+      "to": "CF",
+      "type": "forward",
+      "when": "Direction/whole established or revision targets local craft",
+      "result": "Actual artifact and refinement"
+    },
+    {
+      "from": "CD",
+      "to": "CS",
+      "type": "hop",
+      "when": "Direction underdetermined, options superficial or fixation",
+      "result": "Distinct concepts and rationale; direction chooses"
+    },
+    {
+      "from": "CD",
+      "to": "I",
+      "type": "hop",
+      "when": "Binding reference/identity conflict or consequential taste choice",
+      "result": "Authorized direction or blocker"
+    },
+    {
+      "from": "CD",
+      "to": "CC",
+      "type": "forward",
+      "when": "Direction coherent enough to externalize whole; within scope",
+      "result": "Composition candidate; no component-first by default"
+    },
+    {
+      "from": "CS",
+      "to": "EX",
+      "type": "hop",
+      "when": "Reasoning cannot distinguish concepts; actual candidates needed",
+      "result": "Comparable artifacts and observations; search/direction select"
+    },
+    {
+      "from": "CS",
+      "to": "KS",
+      "type": "hop",
+      "when": "Need unfamiliar organizing principles or medium knowledge",
+      "result": "Grounded stimulus/practice"
+    },
+    {
+      "from": "CS",
+      "to": "CD",
+      "type": "return",
+      "when": "Meaningfully different alternatives found or uncertainty bounded",
+      "result": "Direction decides; not mandatory candidate count"
+    },
+    {
+      "from": "CC",
+      "to": "EX",
+      "type": "hop",
+      "when": "Structural arrangements materially differ or uncertain",
+      "result": "Actual whole alternatives, not superficial variants"
+    },
+    {
+      "from": "CC",
+      "to": "CF",
+      "type": "forward",
+      "when": "Whole coherent enough to realize and refine detail",
+      "result": "Craft at responsible scale"
+    },
+    {
+      "from": "CC",
+      "to": "CD",
+      "type": "revisit",
+      "when": "Actual composition exposes weak expressive thesis; change allowed",
+      "result": "Reframe only affected direction; binding change uses work/intent"
+    },
+    {
+      "from": "CF",
+      "to": "CC",
+      "type": "revisit",
+      "when": "Dominant deficit is whole hierarchy/relationships, not detail",
+      "result": "Composition correction then craft"
+    },
+    {
+      "from": "CF",
+      "to": "CD",
+      "type": "revisit",
+      "when": "Evidence undermines expressive premise itself",
+      "result": "Reframe; not endless polish"
+    },
+    {
+      "from": "CF",
+      "to": "KS",
+      "type": "hop",
+      "when": "Medium-specific craft gap materially limits quality",
+      "result": "Applicable specialist practice"
+    },
+    {
+      "from": "CF",
+      "to": "CA",
+      "type": "hop",
+      "when": "Cannot create or perceive real artifact faithfully",
+      "result": "Actual rendering/playback/native operation"
+    },
+    {
+      "from": "CF",
+      "to": "XI",
+      "type": "hop",
+      "when": "Bounded discoverability/interaction problem affects expressive artifact",
+      "result": "Scenario finding; retain direction"
+    },
+    {
+      "from": "CF",
+      "to": "EI",
+      "type": "hop",
+      "when": "Bounded real software mechanism required for current creative probe/artifact",
+      "result": "Actual authorized implementation or blocker; creative retains objective"
+    },
+    {
+      "from": "CF",
+      "to": "CP",
+      "type": "return",
+      "when": "Actual artifact improved, limits known, next quality question or stop",
+      "result": "Return composition/craft result"
+    },
+    {
+      "from": "CP",
+      "to": "F",
+      "type": "return",
+      "when": "Creative focus result or constraint conflict ready for integration",
+      "result": "Transfer only if next governing objective differs"
+    },
+    {
+      "from": "XP",
+      "to": "XI",
+      "type": "forward",
+      "when": "Human scenario/action/feedback is primary question",
+      "result": "Interaction candidate and evidence"
+    },
+    {
+      "from": "XP",
+      "to": "XG",
+      "type": "forward",
+      "when": "Playable experience/dynamics/game feel is primary question",
+      "result": "Playable hypothesis or settled decision"
+    },
+    {
+      "from": "XI",
+      "to": "EX",
+      "type": "hop",
+      "when": "Interaction model uncertain; faithful prototype/walkthrough needed",
+      "result": "Observed interaction, not synthetic user proof"
+    },
+    {
+      "from": "XI",
+      "to": "CF",
+      "type": "hop",
+      "when": "Bounded visual hierarchy/feedback defect blocks scenario",
+      "result": "Actual expressive intervention; scenario resumes"
+    },
+    {
+      "from": "XI",
+      "to": "ED",
+      "type": "hop",
+      "when": "Bounded interaction feasibility/behavior mechanism unresolved",
+      "result": "Mechanism constraint/option"
+    },
+    {
+      "from": "XI",
+      "to": "PD",
+      "type": "hop",
+      "when": "Bounded value premise needs evidence",
+      "result": "Decision/limit; material invalidation transfers through work"
+    },
+    {
+      "from": "XI",
+      "to": "TR",
+      "type": "hop",
+      "when": "Need actual path/state/recovery walkthrough",
+      "result": "Runtime evidence from relevant observation channel"
+    },
+    {
+      "from": "XI",
+      "to": "XP",
+      "type": "return",
+      "when": "Scenario decision or unresolved human validation identified",
+      "result": "Experience process integrates"
+    },
+    {
+      "from": "XG",
+      "to": "EX",
+      "type": "hop",
+      "when": "Dynamics, balance, gameplay or feel hypothesis requires playable probe",
+      "result": "Real play observations; not human fun proof"
+    },
+    {
+      "from": "XG",
+      "to": "ED",
+      "type": "hop",
+      "when": "Bounded mechanism/feasibility blocks gameplay probe",
+      "result": "Design or constraints"
+    },
+    {
+      "from": "XG",
+      "to": "EI",
+      "type": "hop",
+      "when": "Minimal playable behavior needed and authorized",
+      "result": "Working probe; gameplay owns interpretation"
+    },
+    {
+      "from": "XG",
+      "to": "CF",
+      "type": "hop",
+      "when": "Visual/audio/motion feedback needed for faithful feel/readability",
+      "result": "Craft result; return to playable question"
+    },
+    {
+      "from": "XG",
+      "to": "KS",
+      "type": "hop",
+      "when": "Specialist game design/domain knowledge gap",
+      "result": "Applicable practice or evidence"
+    },
+    {
+      "from": "XG",
+      "to": "XP",
+      "type": "return",
+      "when": "Playable result/hypothesis settled enough or evidence limit clear",
+      "result": "Experience process integrates"
+    },
+    {
+      "from": "XP",
+      "to": "F",
+      "type": "return",
+      "when": "Experience focus result or next governing objective",
+      "result": "Transfer to creative/engineering etc only when needed"
+    },
+    {
+      "from": "EP",
+      "to": "ED",
+      "type": "forward",
+      "when": "Mechanism, ownership, structure or contract unclear",
+      "result": "Design responsible mechanism"
+    },
+    {
+      "from": "EP",
+      "to": "EI",
+      "type": "forward",
+      "when": "Behavior and mechanism sufficiently established, bounded build authorized",
+      "result": "Realize/check without compulsory spec/plan"
+    },
+    {
+      "from": "EP",
+      "to": "EA",
+      "type": "forward",
+      "when": "Explicit architecture survey or material cross-module friction",
+      "result": "Ground structural opportunity"
+    },
+    {
+      "from": "EP",
+      "to": "EG",
+      "type": "forward",
+      "when": "Authorized structural maintenance with valid behavior pinned",
+      "result": "Justified reshape"
+    },
+    {
+      "from": "ED",
+      "to": "DM",
+      "type": "hop",
+      "when": "Domain meanings/relationships determine mechanism",
+      "result": "Ground semantics"
+    },
+    {
+      "from": "ED",
+      "to": "KS",
+      "type": "hop",
+      "when": "Technical/domain gap changes mechanism decision",
+      "result": "Applicable knowledge"
+    },
+    {
+      "from": "ED",
+      "to": "EX",
+      "type": "hop",
+      "when": "Feasibility/behavior uncertainty needs real probe",
+      "result": "Evidence and limits"
+    },
+    {
+      "from": "ED",
+      "to": "SP",
+      "type": "hop",
+      "when": "Consequential binding design or accepted contract change",
+      "result": "Reviewable contract/authority; unresolved blocks dependent build"
+    },
+    {
+      "from": "ED",
+      "to": "XI",
+      "type": "hop",
+      "when": "Bounded intended interaction gap",
+      "result": "Interaction decision; substantial uncertainty transfers via F/W"
+    },
+    {
+      "from": "ED",
+      "to": "XG",
+      "type": "hop",
+      "when": "Bounded gameplay behavior question",
+      "result": "Playable design/limits; substantial uncertainty transfers via F/W"
+    },
+    {
+      "from": "ED",
+      "to": "CD",
+      "type": "hop",
+      "when": "Bounded expressive requirement affects mechanism",
+      "result": "Direction constraint; substantial unresolved work transfers"
+    },
+    {
+      "from": "ED",
+      "to": "EI",
+      "type": "forward",
+      "when": "Mechanism ready and authority to realize",
+      "result": "Implement actual behavior"
+    },
+    {
+      "from": "EI",
+      "to": "DX",
+      "type": "hop",
+      "when": "Unexplained actual failure/regression or plausible shortcut",
+      "result": "Causal finding"
+    },
+    {
+      "from": "EI",
+      "to": "EX",
+      "type": "hop",
+      "when": "Implementation hypothesis needs discriminating probe",
+      "result": "Actual result and limits"
+    },
+    {
+      "from": "EI",
+      "to": "EG",
+      "type": "hop",
+      "when": "Justified owned complexity/obsolete attempt impedes slice",
+      "result": "Verified cleanup; preserve valid behavior"
+    },
+    {
+      "from": "EI",
+      "to": "E",
+      "type": "hop",
+      "when": "Independent/public evidence missing for consequential claim",
+      "result": "Scoped proof and adjacent regressions"
+    },
+    {
+      "from": "EI",
+      "to": "GI",
+      "type": "hop",
+      "when": "Meaningful owned checkpoint or risky transition, authorized",
+      "result": "Coherent checkpoint or safe blocker"
+    },
+    {
+      "from": "EI",
+      "to": "EP",
+      "type": "return",
+      "when": "Real behavioral slice done/verified or blocker identified",
+      "result": "Next local slice or focus result"
+    },
+    {
+      "from": "EA",
+      "to": "ED",
+      "type": "forward",
+      "when": "Survey finds a justified design intervention",
+      "result": "Design it within authorized scope"
+    },
+    {
+      "from": "EA",
+      "to": "EP",
+      "type": "return",
+      "when": "Review-only or no supported structural change",
+      "result": "Return findings"
+    },
+    {
+      "from": "EG",
+      "to": "E",
+      "type": "hop",
+      "when": "Equivalence/affected behavior not yet established",
+      "result": "Independent evidence/limits"
+    },
+    {
+      "from": "EG",
+      "to": "EP",
+      "type": "return",
+      "when": "Structure improved and evidence adequate, or justified no-op",
+      "result": "Engineering continues"
+    },
+    {
+      "from": "EP",
+      "to": "F",
+      "type": "return",
+      "when": "Engineering focus result, changed premise or next governing objective",
+      "result": "Integrate actual behavior"
+    },
+    {
+      "from": "QP",
+      "to": "KS",
+      "type": "hop",
+      "when": "Specialized knowledge/practice or version-sensitive gap",
+      "result": "Applicable source and limits"
+    },
+    {
+      "from": "QP",
+      "to": "ST",
+      "type": "hop",
+      "when": "Material knowledge held by other person",
+      "result": "Answer or limitation"
+    },
+    {
+      "from": "QP",
+      "to": "EX",
+      "type": "hop",
+      "when": "Evidence cannot settle empirical decision",
+      "result": "Observed result"
+    },
+    {
+      "from": "QP",
+      "to": "DM",
+      "type": "hop",
+      "when": "Domain ambiguity undermines interpretation",
+      "result": "Grounded model"
+    },
+    {
+      "from": "QP",
+      "to": "F",
+      "type": "return",
+      "when": "Supported answer/decision with uncertainty",
+      "result": "Integrate or direct finish"
+    },
+    {
+      "from": "LP",
+      "to": "KS",
+      "type": "hop",
+      "when": "Missing topic or pedagogical expertise",
+      "result": "Applicable knowledge/practice"
+    },
+    {
+      "from": "LP",
+      "to": "QP",
+      "type": "hop",
+      "when": "Material factual question needs grounding",
+      "result": "Supported explanation"
+    },
+    {
+      "from": "LP",
+      "to": "CF",
+      "type": "hop",
+      "when": "Bounded teaching artifact expression/craft needed",
+      "result": "Actual artifact; learning retains learner objective"
+    },
+    {
+      "from": "LP",
+      "to": "F",
+      "type": "return",
+      "when": "Understanding/practice objective reached or limits",
+      "result": "Integrate or direct finish"
+    },
+    {
+      "from": "EX",
+      "to": "CA",
+      "type": "hop",
+      "when": "Probe cannot be faithfully created/observed",
+      "result": "Faithful operation"
+    },
+    {
+      "from": "EX",
+      "to": "GI",
+      "type": "hop",
+      "when": "Risky competing candidate requires isolation or baseline",
+      "result": "Recoverable owned baseline"
+    },
+    {
+      "from": "EX",
+      "to": "TB",
+      "type": "hop",
+      "when": "Measured comparison materially relevant",
+      "result": "Comparable measurements"
+    },
+    {
+      "from": "EX",
+      "to": "EI",
+      "type": "hop",
+      "when": "Probe requires bounded real mechanism and authority",
+      "result": "Actual prototype, not production proof"
+    },
+    {
+      "from": "EX",
+      "to": "RA",
+      "type": "write",
+      "when": "Consequential probe/candidate evidence needed later",
+      "result": "Actual artifact pointer + inputs, conditions, observation, limitations"
+    },
+    {
+      "from": "DX",
+      "to": "EX",
+      "type": "hop",
+      "when": "Competing causal explanations require discriminating probe",
+      "result": "Observation, not assumed cause"
+    },
+    {
+      "from": "DX",
+      "to": "CA",
+      "type": "hop",
+      "when": "Actual symptom cannot be observed faithfully",
+      "result": "Observation operation"
+    },
+    {
+      "from": "DX",
+      "to": "KS",
+      "type": "hop",
+      "when": "Specialist causal gap",
+      "result": "Applicable technique and limits"
+    },
+    {
+      "from": "SP",
+      "to": "I",
+      "type": "hop",
+      "when": "Material intent/approval unresolved",
+      "result": "Authority or blocker; draft remains draft"
+    },
+    {
+      "from": "SP",
+      "to": "ED",
+      "type": "hop",
+      "when": "Consequential technical mechanism missing",
+      "result": "Mechanism design or gap"
+    },
+    {
+      "from": "SP",
+      "to": "CD",
+      "type": "hop",
+      "when": "Unsettled direction materially changes binding contract",
+      "result": "Bounded direction or work-level transfer"
+    },
+    {
+      "from": "SP",
+      "to": "EX",
+      "type": "hop",
+      "when": "Feasibility or quality uncertain",
+      "result": "Evidence; hypothesis stays provisional"
+    },
+    {
+      "from": "SP",
+      "to": "RS",
+      "type": "write",
+      "when": "Binding decision actually approved/authorized",
+      "result": "Canonical intent/contract with authority and revision"
+    },
+    {
+      "from": "SP",
+      "to": "W",
+      "type": "transfer",
+      "when": "Accepted contract change invalidates dependent work",
+      "result": "Selective replan; do not silently overwrite contract"
+    },
+    {
+      "from": "KS",
+      "to": "KN",
+      "type": "hop",
+      "when": "Project already has relevant grounded knowledge",
+      "result": "Applicable known practice"
+    },
+    {
+      "from": "KS",
+      "to": "TI",
+      "type": "hop",
+      "when": "Technique route unknown and problem-specific guidance likely exists",
+      "result": "One targeted leaf, not shelf bulk load"
+    },
+    {
+      "from": "KS",
+      "to": "QP",
+      "type": "hop",
+      "when": "External domain/primary evidence needed",
+      "result": "Grounded knowledge and applicability"
+    },
+    {
+      "from": "KS",
+      "to": "CA",
+      "type": "hop",
+      "when": "Gap is actual operation, not reasoning guidance",
+      "result": "Usable capability"
+    },
+    {
+      "from": "CA",
+      "to": "RC",
+      "type": "read",
+      "when": "Existing project operation may satisfy need",
+      "result": "Applicable invocation and limits"
+    },
+    {
+      "from": "CA",
+      "to": "RC",
+      "type": "write",
+      "when": "Reusable operation proven valuable and faithful",
+      "result": "Durable capability; not every tool trial"
+    },
+    {
+      "from": "CA",
+      "to": "E",
+      "type": "hop",
+      "when": "Faithfulness of shortcut/observation needs verification",
+      "result": "Claim-specific validation"
+    },
+    {
+      "from": "DM",
+      "to": "ST",
+      "type": "hop",
+      "when": "Domain semantics depend on expert knowledge",
+      "result": "Grounded answer or gap"
+    },
+    {
+      "from": "DM",
+      "to": "QP",
+      "type": "hop",
+      "when": "External domain facts needed",
+      "result": "Evidence"
+    },
+    {
+      "from": "WF",
+      "to": "EX",
+      "type": "hop",
+      "when": "Large decision space narrowed to discriminating question",
+      "result": "Probe result"
+    },
+    {
+      "from": "WF",
+      "to": "I",
+      "type": "hop",
+      "when": "Decision space includes consequential human-owned choice",
+      "result": "Authority"
+    },
+    {
+      "from": "IN",
+      "to": "I",
+      "type": "hop",
+      "when": "Raw request requires consequential intent clarification",
+      "result": "Scope and authority"
+    },
+    {
+      "from": "IN",
+      "to": "DX",
+      "type": "hop",
+      "when": "Report contains observed failure requiring diagnosis",
+      "result": "Causal evidence or limits"
+    },
+    {
+      "from": "ST",
+      "to": "HA",
+      "type": "hop",
+      "when": "Human-only action genuinely needed to obtain knowledge",
+      "result": "Actual answer or blocker"
+    },
+    {
+      "from": "GR",
+      "to": "END",
+      "type": "exit",
+      "when": "User stops or no independent authorized work remains",
+      "result": "Stop dependent work; do not invent approval"
+    },
+    {
+      "from": "HA",
+      "to": "END",
+      "type": "exit",
+      "when": "No independent authorized work and prerequisite unavailable",
+      "result": "Report precise blocker"
+    },
+    {
+      "from": "DE",
+      "to": "E",
+      "type": "hop",
+      "when": "Requested delivery needs scoped final evidence",
+      "result": "Applicable proof or blocker"
+    },
+    {
+      "from": "DE",
+      "to": "RA",
+      "type": "read",
+      "when": "Verify actual artifact and destination state before delivery/retry",
+      "result": "Actual revision and outcome"
+    },
+    {
+      "from": "CW",
+      "to": "W",
+      "type": "return",
+      "when": "Unmatched work has meaningful coordinated trajectory",
+      "result": "Work takes frontier; bounded operation returns to caller"
+    },
+    {
+      "from": "PR",
+      "to": "RI",
+      "type": "read",
+      "when": "Managed entry, new work, unknown/stale owner or project mismatch",
+      "result": "Read root once; follow only relevant routes"
+    },
+    {
+      "from": "PR",
+      "to": "RI",
+      "type": "write",
+      "when": "Authorized bootstrap or material route/active work link changes",
+      "result": "Update canonical root or generator; not every task"
+    },
+    {
+      "from": "KN",
+      "to": "RK",
+      "type": "read",
+      "when": "Decision requires relevant reusable knowledge",
+      "result": "Ground claim against source/actual evidence when material"
+    },
+    {
+      "from": "KN",
+      "to": "RS",
+      "type": "read",
+      "when": "Need binding constraint or intent owner",
+      "result": "Use accepted scope, not wiki authority"
+    },
+    {
+      "from": "KN",
+      "to": "RA",
+      "type": "read",
+      "when": "Ground actual mechanism or observation",
+      "result": "Primary evidence and applicability"
+    },
+    {
+      "from": "KN",
+      "to": "RK",
+      "type": "write",
+      "when": "Material grounded discovery/changed mechanism/reusable lesson matters later",
+      "result": "Patch canonical knowledge; no routine logs or unsupported claims"
+    },
+    {
+      "from": "CO",
+      "to": "RW",
+      "type": "read",
+      "when": "Resume or reconcile uncertain work frontier",
+      "result": "Recover scope, active focus, method, hypothesis, next action"
+    },
+    {
+      "from": "CO",
+      "to": "RS",
+      "type": "read",
+      "when": "Accepted intent/authority matters for resume",
+      "result": "Verify current authority, not saved approval assumption"
+    },
+    {
+      "from": "CO",
+      "to": "RA",
+      "type": "read",
+      "when": "Resume, uncertain effects, changed baseline",
+      "result": "Inspect actual checkout/artifacts/runtime before retry"
+    },
+    {
+      "from": "CO",
+      "to": "RW",
+      "type": "write",
+      "when": "Meaningful focus transfer, costly interruption or recoverable WIP and authorized",
+      "result": "Save current question, return point, next action and pointers"
+    },
+    {
+      "from": "CO",
+      "to": "GI",
+      "type": "hop",
+      "when": "Owned coherent checkpoint useful for recovery and authorized",
+      "result": "Actual revision/dirty state"
+    },
+    {
+      "from": "CO",
+      "to": "F",
+      "type": "return",
+      "when": "Current focus recoverable and still within latest scope",
+      "result": "Resume known local method directly if sufficient"
+    },
+    {
+      "from": "CO",
+      "to": "W",
+      "type": "transfer",
+      "when": "Actual scope/contract/frontier changed or stale",
+      "result": "Reconcile only affected work; no wholesale restart"
+    },
+    {
+      "from": "GI",
+      "to": "RA",
+      "type": "read",
+      "when": "Before Git write or uncertain operation",
+      "result": "Inspect actual branch/HEAD/dirty ownership and effects"
+    },
+    {
+      "from": "GI",
+      "to": "RA",
+      "type": "write",
+      "when": "Authorized coherent owned checkpoint or isolated candidate",
+      "result": "Preserve revision; no implicit remote publication"
+    },
+    {
+      "from": "IM",
+      "to": "DX",
+      "type": "hop",
+      "when": "Material process failure needs causal evidence",
+      "result": "Supported process cause"
+    },
+    {
+      "from": "IM",
+      "to": "EX",
+      "type": "hop",
+      "when": "Proposed skill/process improvement needs scoped test",
+      "result": "Evidence/limits; no automatic global activation"
+    },
+    {
+      "from": "IM",
+      "to": "KN",
+      "type": "hop",
+      "when": "Validated reusable lesson affects future work",
+      "result": "Grounded canonical record"
+    },
+    {
+      "from": "MA",
+      "to": "GI",
+      "type": "hop",
+      "when": "Migration/rollback needs safe baseline",
+      "result": "Actual revision and recovery"
+    },
+    {
+      "from": "MA",
+      "to": "E",
+      "type": "hop",
+      "when": "Installer/profile compatibility needs actual verification",
+      "result": "Scoped proof or limits"
+    },
+    {
+      "from": "TI",
+      "to": "TS",
+      "type": "hop",
+      "when": "Stale state/race/lifetime/cancellation",
+      "result": "Targeted check"
+    },
+    {
+      "from": "TI",
+      "to": "TQ",
+      "type": "hop",
+      "when": "Slow query/unexpected row count",
+      "result": "Targeted check"
+    },
+    {
+      "from": "TI",
+      "to": "TM",
+      "type": "hop",
+      "when": "Versioned callers or persistent data migration",
+      "result": "Targeted check"
+    },
+    {
+      "from": "TI",
+      "to": "TV",
+      "type": "hop",
+      "when": "Spatial geometry/motion/contact validity",
+      "result": "Targeted check"
+    },
+    {
+      "from": "TI",
+      "to": "TE",
+      "type": "hop",
+      "when": "Evaluation/noise/leakage/proxy validity",
+      "result": "Targeted check"
+    },
+    {
+      "from": "TI",
+      "to": "TF",
+      "type": "hop",
+      "when": "Consequential invariant beyond examples",
+      "result": "Scoped proof"
+    },
+    {
+      "from": "TI",
+      "to": "TB",
+      "type": "hop",
+      "when": "Measured performance/cost",
+      "result": "Comparable evidence"
+    },
+    {
+      "from": "TI",
+      "to": "TR",
+      "type": "hop",
+      "when": "Repeatable actual user path/state",
+      "result": "Runtime evidence"
+    },
+    {
+      "from": "TB",
+      "to": "TE",
+      "type": "hop",
+      "when": "Comparator or metric validity uncertain",
+      "result": "Evaluation design"
+    },
+    {
+      "from": "TR",
+      "to": "CA",
+      "type": "hop",
+      "when": "Runtime observation/control unavailable",
+      "result": "Faithful operation"
+    },
+    {
+      "from": "SK",
+      "to": "EI",
+      "type": "direct",
+      "when": "Bounded implementation; exact actual mechanism and contract known",
+      "result": "Inspect baseline, make smallest complete change, verify; no full lifecycle"
+    },
+    {
+      "from": "SK",
+      "to": "CF",
+      "type": "direct",
+      "when": "Bounded expressive revision; direction and whole already established",
+      "result": "Inspect actual artifact and refine only affected quality"
+    },
+    {
+      "from": "SK",
+      "to": "XI",
+      "type": "direct",
+      "when": "Bounded interaction refinement; scenario and constraints known",
+      "result": "Observe actual interaction, refine and check"
+    },
+    {
+      "from": "SK",
+      "to": "XG",
+      "type": "direct",
+      "when": "Bounded gameplay/feel tuning within delegated design freedom",
+      "result": "Observe playable result, preserve binding pillars"
+    },
+    {
+      "from": "SK",
+      "to": "PD",
+      "type": "direct",
+      "when": "Bounded value assumption is already the requested question",
+      "result": "Ground that assumption; stop at decision"
+    },
+    {
+      "from": "SP",
+      "to": "XI",
+      "type": "hop",
+      "when": "Unsettled interaction behavior materially affects binding design",
+      "result": "Bounded scenario decision or unresolved issue; no independent full lifecycle"
+    },
+    {
+      "from": "SP",
+      "to": "XG",
+      "type": "hop",
+      "when": "Unsettled gameplay behavior materially affects binding design",
+      "result": "Bounded playable decision or hypothesis; no premature contract"
+    },
+    {
+      "from": "W",
+      "to": "RW",
+      "type": "read",
+      "when": "Existing coordinated work not yet recovered or frontier materially stale",
+      "result": "Use existing work owner, verify actual state before trusting statuses"
+    },
+    {
+      "from": "W",
+      "to": "PR",
+      "type": "hop",
+      "when": "Create/retire work or changed route needs root discoverability",
+      "result": "Expose existing work owner in root or generator; return to work"
+    },
+    {
+      "from": "F",
+      "to": "RA",
+      "type": "read",
+      "when": "New focus needs actual baseline, candidate or evidence not yet grounded",
+      "result": "Inspect relevant artifact/state and applicable observation only"
+    },
+    {
+      "from": "KN",
+      "to": "PR",
+      "type": "hop",
+      "when": "A new durable owner or changed route is not discoverable",
+      "result": "Update canonical navigation; no index churn for routine content"
+    },
+    {
+      "from": "CA",
+      "to": "PR",
+      "type": "hop",
+      "when": "New reusable capability needs discoverable route",
+      "result": "Expose canonical capability; return to operation"
+    }
+  ],
+  "semantics": {
+    "start": "host/bootstrap",
+    "direct": "bounded/explicit route",
+    "forward": "local progression; skip settled work",
+    "hop": "conditional bounded question; return to actual caller",
+    "return": "representative normal result return; direct bounded work can exit",
+    "revisit": "evidence-driven correction; not unconditional recursion",
+    "transfer": "new focus or material invalidation via work frontier",
+    "read": "retrieve canonical context",
+    "write": "durable change only under authority",
+    "exit": "stop/report at requested scope"
+  },
+  "common": "All active methods may directly use KS for material expertise gap, CA for missing faithful operation, I for material intent/authority gap, DX for unexplained observed failure, E for missing claim evidence, CO for costly interruption, and F/W for meaningful transfer/invalidation. These are conditional inherited links, never compulsory routing through F or an all-to-all graph. Each callee returns to its actual caller unless a material work-level transfer is required. Hard stop overrides every write. A local call cannot inherit the callee's forward progression: e.g. ED called for feasibility returns a design finding, not EI; CD called for direction returns direction, not whole composition. Follow forward edges only when the caller's authorized question actually requires the next result. On re-entry of an active method for the same question, return the unresolved gap or transfer once rather than recurse. PR returns active work pointers to SK; SK owns the decision to resume through CO. I writes accepted intent; SP writes consequential contract at its existing owner; CO and W update the same work record. Direct entry paths bypass coordination, not authority/evidence."
+}

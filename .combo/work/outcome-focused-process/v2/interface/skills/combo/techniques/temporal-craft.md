@@ -1,0 +1,7 @@
+# Temporal craft: motion and changing attention
+
+Use when animation, editing, interactive motion or audiovisual sequence materially carries meaning or feel. Begin with the intended beat: what changes, what remains continuous, where attention should go, what the audience/player should understand, and how the change relates to input or narrative. Plan a few meaningful poses, states or beats rather than attach an effect to every element.
+
+Block the sequence with actual timing and representative assets. Observe at intended playback speed first; then scrub frames or inspect input-response timing to locate a specific cause. Consider staging, anticipation where appropriate, trajectory, acceleration/deceleration, overlap, follow-through, holds, cuts and audio alignment according to intended expression. Not all motion benefits from anticipation or exaggeration; direct controls may need immediate response. For UI distinguish feedback tied to an action from decorative animation; preserve readability, interruption/reversal behavior, reduced-motion needs and user control. For film/animation inspect continuity and changing composition across beats, not just attractive stills.
+
+Adjust the cause (duration, relative timing, path, pose, staging, order, easing or audio event) and compare actual playback with the baseline. Avoid random effect layering. A still image or list of animation parameters is not proof of temporal quality. Return real playback or scoped observation, limits and improvement to caller.

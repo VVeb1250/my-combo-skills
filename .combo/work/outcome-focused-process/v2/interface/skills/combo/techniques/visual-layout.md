@@ -1,0 +1,9 @@
+# Visual layout: from content to composition
+
+Use when visual identity or layout quality materially depends on the relationships of 2D content (web, slides, editorial, UI, poster). Do not treat it as a universal style or an obligatory frontend workflow. Preserve approved systems and reference fidelity.
+
+**Build the actual arrangement.** Select the content's primary visual or semantic event; decide how secondary content relates to it. Arrange real words/images/data at meaningful sizes before filling containers. Explore whether a continuous surface, distinct grouping, sequence, spatial frame or another relationship serves the material. Choose typography for meaning, legibility, hierarchy and voice; choose spacing and alignment to establish relationships. Use appropriate images/assets rather than placeholder decoration if those are central to the direction. Avoid treating cards, gradients, type pairings or animation as automatically good or bad.
+
+**Read the whole.** Inspect a full-page/slide/spread view and then normal reading scale. Trace entry point, hierarchy and transitions; locate repeated structures that flatten emphasis, disconnected groupings, accidental alignment, competing focal points, crowded or stranded content. For responsive work observe meaningful size changes and content wrapping, not only scale a desktop screenshot. Test actual variable-length content and state when material. A simplified thumbnail can reveal mass and rhythm but cannot prove legibility. Inspect actual type, image cropping and contrast at intended viewing size.
+
+**Intervene.** Change the relationship that causes the deficit (e.g. relative prominence, grouping, position, sequence or typographic rhythm), then compare actual candidate at the same and relevant alternate sizes. Do not hide missing interaction behind visual composition. Return actual artifact/finding to caller. If direction itself is the issue, say so; do not independently rebrand.
