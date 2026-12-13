@@ -19,6 +19,10 @@ honestly. A passing proxy does not prove the intended outcome. Use relevant
 methods, tools and authorized bounded Subcombo roles when they improve quality
 or lower total cost without sacrificing it. The main agent owns final acceptance.
 
+**Ground before commitment.** Before choosing or announcing an approach to substantial work, read the applicable skill's full instructions; read relevant practices before decisions they govern. Let guidance shape the next action, not justify a settled solution. Descriptions and recalled summaries are not grounding. Reuse loaded guidance while applicable.
+
+**Know enough for the next decision.** Retrieve intent, constraints and primary evidence from their owners. Expand only where missing context could change the decision. Explore consequential alternative interpretations even when the request feels clear. Investigate facts, decide delegated mechanisms, and use the applicable discovery/grilling guidance for unresolved human-owned choices before dependent work. Building is not permission to invent intent. Refresh stale or contradicted context, preserve valid work and proceed with independent reversible discovery; no blanket approval.
+
 ## Task routing
 
 For substantive work choose the matching installed `combo-*` entry; use

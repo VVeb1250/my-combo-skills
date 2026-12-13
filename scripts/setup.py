@@ -662,6 +662,13 @@ def build_plan(home: Path, manifest: dict | None = None) -> list[dict]:
 
     agents = root / "AGENTS.md"
     target_bytes[agents] = render_agents(existing(agents) or b"", manifest)
+    # Codex prefers a non-empty global override to AGENTS.md. Update an
+    # existing active override as well, never create one or hide user rules.
+    override = root / "AGENTS.override.md"
+    _assert_target(override, home)
+    override_raw = existing(override)
+    if override_raw and override_raw.decode("utf-8-sig").strip():
+        target_bytes[override] = render_agents(override_raw, manifest)
 
     index = root / _manifest_ownership_index(manifest)
     _assert_target(index, home)
