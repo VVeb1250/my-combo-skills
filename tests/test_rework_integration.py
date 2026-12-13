@@ -131,5 +131,63 @@ class CandidateInstallation(unittest.TestCase):
                 self.assertIn(policy, rendered[policy_path].decode("utf-8"))
 
 
+    def test_codex_active_override_receives_global_policy(self):
+        codex = load("override_codex_setup", "scripts/setup.py")
+        manifest = json.loads((ROOT / "rework/install-manifest.json").read_text(encoding="utf-8"))
+        with tempfile.TemporaryDirectory() as tmp:
+            home = Path(tmp)
+            target = home / ".codex"
+            target.mkdir()
+            (target / "config.toml").write_text('model = "keep"\n')
+            override = target / "AGENTS.override.md"
+            original = b"# Personal override\nKeep my rules.\n"
+            override.write_bytes(original)
+            receipt = codex.apply(codex.build_plan(home, manifest), home / "backup", target)
+            self.assertIn(original.rstrip(), override.read_bytes())
+            self.assertIn(b"Ground before commitment", override.read_bytes())
+            self.assertEqual(override.read_bytes().count(b"<!-- BEGIN COMBO -->"), 1)
+            self.assertEqual(codex.build_plan(home, manifest), [])
+            codex.rollback(receipt, target)
+            self.assertEqual(override.read_bytes(), original)
+
+    def test_antigravity_preserves_global_rules_and_rolls_back(self):
+        agy = load("antigravity_setup", "scripts/setup-antigravity.py")
+        with tempfile.TemporaryDirectory() as tmp:
+            home = Path(tmp)
+            target = home / ".gemini"
+            target.mkdir()
+            rules = target / "GEMINI.md"
+            original = b"# My rules\r\nKeep exactly this.\r\n"
+            rules.write_bytes(original)
+            unrelated = target / "unrelated"
+            unrelated.write_bytes(b"keep")
+            receipt = agy.helpers.apply(agy.build_plan(home), home / "backup", target)
+            self.assertTrue(rules.read_bytes().startswith(original))
+            policy = (ROOT / "rework/POLICY.md").read_text(encoding="utf-8").strip()
+            self.assertIn(policy, rules.read_text(encoding="utf-8"))
+            entry = target / "config/skills/combo-engineering/SKILL.md"
+            self.assertTrue(entry.is_file())
+            self.assertEqual(agy.build_plan(home), [])
+            self.assertEqual(unrelated.read_bytes(), b"keep")
+            entry.write_bytes(b"local edit")
+            with self.assertRaises(ValueError):
+                agy.build_plan(home)
+            entry.write_bytes((ROOT / "rework/skills/combo-engineering/SKILL.md").read_bytes())
+            agy.helpers.rollback(receipt, target)
+            self.assertEqual(rules.read_bytes(), original)
+            self.assertFalse(entry.exists())
+            self.assertEqual(unrelated.read_bytes(), b"keep")
+
+    def test_antigravity_global_rule_update_is_bounded(self):
+        agy = load("antigravity_render", "scripts/setup-antigravity.py")
+        raw = b"before\r\n<!-- BEGIN COMBO -->\nold\n<!-- END COMBO -->\r\nafter\n"
+        updated = agy.render_global(raw, "new")
+        self.assertEqual(updated, raw.replace(b"old", b"new"))
+        self.assertEqual(agy.render_global(updated, "new"), updated)
+        for invalid in (b"<!-- END COMBO -->", b"<!-- END COMBO -->\n<!-- BEGIN COMBO -->"):
+            with self.assertRaises(ValueError):
+                agy.render_global(invalid, "new")
+
+
 if __name__ == "__main__":
     unittest.main()
