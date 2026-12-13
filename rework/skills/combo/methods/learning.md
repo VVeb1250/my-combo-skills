@@ -1,6 +1,6 @@
 # Learning
 
-Use for conceptual explanation, guided practice, exam preparation or a continuing learning program. Choose the teaching mode before choosing interaction; a read-only lesson must teach its scope independently without requiring a learner response.
+Develop the requested understanding or ability. Use for conceptual explanation, guided practice, exam preparation or a continuing learning program. Choose the teaching mode before interaction; a read-only lesson must teach its scope independently without requiring a learner response.
 
 ## Learning process and continuity
 
