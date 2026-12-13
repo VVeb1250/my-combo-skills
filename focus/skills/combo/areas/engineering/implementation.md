@@ -1,21 +1,50 @@
-# Implement and check real behavioral slices
+# Implementation: build one real piece and watch it work
 
-Begin only when dependent intent, mechanism and authority are established, including for reversible implementation. If a human answer is required, return the blocker or ask and yield. A slice remains open until its actual result and required evidence hold.
+**You are here because** the goal and the mechanism are clear and it is time to change code.
+**Bring back** the piece working, how you saw it, and anything you could not check.
 
-Use the ready result from work if one exists, otherwise inspect actual baseline, owner, callers and relevant contract. Establish independent observable expectations before consequential edits. If intent or design gap blocks construction, resolve responsible decision instead of guessing. Choose a meaningful slice; no mandatory RTCC form. Use public seams and real input/state/constraint dependence.
+Still missing a decision from the user? Ask now and stop here, even for a first version. Code built on a guessed answer looks finished, which makes the guess harder to undo.
 
-For testable missing behavior or reproducible defect, observe failing case for intended reason when feasible. Implement the smallest complete real mechanism, observe success for intended reason, then inspect contrasting input or invariant that would expose a fixture-specific shortcut. Legitimate constants/configuration/exceptions remain valid. Do not ship fake placeholder behavior, duplicate owners, weaken safeguards, generate expected values from the implementation under test or bulk-write imagined tests. If no useful red is feasible, choose a faithful alternative and report limits. Verify original symptom and affected callers, integration, negative cases and performance when relevant. Pin deterministic fixtures, seeds and isolated state; property checks require independent non-vacuous invariants and real counterexamples. Reuse project-native valid gates and broaden coverage for changed interfaces, configurations, trust boundaries and integrated outcomes. Characterize behavior before refactor; justify changed expectations using independent scenarios. Inspect failed-attempt residue and obsolete owned paths before closing a consequential slice. Necessary workarounds require a grounded reason, limits and retirement condition; unsupported rationale must not become a permanent comment or wiki claim. Preserve valid previous work and only remove owned obsolete paths after equivalent behavior is established.
+## 1. Before the first edit
 
-When observed result fails, investigate causal owner instead of trying random patches. When an earlier premise fails, revise affected work before further dependent construction. Stop at the caller's scope; bounded prototype does not authorize production. Preserve meaningful evidence and grounded reusable changes.
+Read the code you will change and whatever calls it. Write down what you will observe when it works, taken from the requirement and not from the code you are about to write.
 
-## At the point of need
+Choose a piece that someone could use or see, small enough to check on its own.
 
-- Necessary mechanism or ownership remains unresolved: [areas/engineering/design.md](design.md). Resolve bounded design before dependent build
-- Unexplained failure, regression or plausible shortcut: [shared/diagnosis.md](../../shared/diagnosis.md). Return causal finding; repair at actual owner
-- Mechanism feasibility or emergent behavior needs probe: [shared/experiment.md](../../shared/experiment.md). Observe real outcome
-- Owned obsolete complexity impedes real mechanism: [areas/engineering/gardening.md](gardening.md). Perform justified cleanup preserving valid behavior
-- Consequential public/independent evidence missing: [core/evidence.md](../../core/evidence.md). Claim-matching evidence; do not weaken valid gate
-- Meaningful coherent checkpoint or risky isolation is authorized: [environment/git.md](../../environment/git.md). Preserve actual state
-- Established mechanism, failure mode or ownership changed materially: [environment/knowledge.md](../../environment/knowledge.md). Reconcile canonical project knowledge
-- Earlier binding premise/dependency invalidated: [core/work.md](../../core/work.md). Reopen affected work and evidence only
-- Consequential independent observation or behavior verification needed for later work: `Actual artifacts / tests / evidence / Git`. Preserve real scoped evidence, revision and applicable conditions
+## 2. Build it
+
+When a test is practical, see it fail for the right reason first. Then write the smallest complete version of the real mechanism and see it pass.
+
+Then try an input you did not have in mind while writing. This catches the most tempting shortcut: code that produces the right answer for the example and nothing else.
+
+Wrong: `square(10)` returns 100 because the test asks for 100.
+Right: the result depends on the input, and -3 and 0 work too.
+
+Real constants, settings and exceptions are fine. Placeholder behavior that looks finished is not. If no failing test is possible, choose another honest check and say what it misses.
+
+Use the project's own tests and checks, and extend them where the change reaches further. Do not write a pile of tests for behavior you only imagine. Keep tests repeatable: fixed seeds, separate data, expected values worked out independently. Before reshaping code, capture what it does now.
+
+## 3. When it does not work
+
+Find out why before changing more. If a second attempt fails, stop and use diagnosis. Remove what your failed attempts left behind. If an assumption behind the design was wrong, repair the design first.
+
+A workaround is sometimes right. Write down why it is needed, where it stops working and when it can go. Do not describe it as an optimization or a design choice if it is not one.
+
+## 4. Before calling the piece finished
+
+- The original problem is gone, seen where the user would see it.
+- Existing callers still work, and so do errors and empty states.
+- The old path is removed once nothing needs it. Other people's changes are untouched.
+
+A prototype is finished when it has answered its question. It is not permission to build the product.
+
+## Open next if
+
+- You cannot say which part should do this: [design](design.md). Return with the mechanism.
+- Something fails and you cannot explain it: [diagnosis](../../shared/diagnosis.md). Return with the cause.
+- You are not sure that the mechanism can work: [experiment](../../shared/experiment.md). Return with what happened.
+- Old code is in the way of the real fix: [gardening](gardening.md). Return with it cleaned and the behavior unchanged.
+- You are about to write "done": [evidence](../../core/evidence.md). Return with what you saw, and keep what later work will rely on.
+- A finished piece is worth saving, or the next step is risky: [git](../../environment/git.md). Return with the commit.
+- You changed how something works, or learned a surprising reason: [knowledge](../../environment/knowledge.md). Return with the page corrected.
+- An agreed assumption turned out wrong: [work](../../core/work.md). Return with only the affected parts reopened.

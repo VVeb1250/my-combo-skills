@@ -1,16 +1,38 @@
-# Faithful bounded probe or candidate comparison
+# Experiment: try it to find out
 
-A decision experiment returns evidence for a named choice. Keep options explicitly provisional; if a human answer is already required, ask and wait before dependent construction.
+**You are here because** reasoning cannot settle a question, two options both look right, or the user needs to see options before choosing.
+**Bring back** what happened, under what conditions, and what it does and does not settle.
 
-Name caller's decision, competing hypothesis and observation that would change it. Before producing candidates establish the consequential difference you intend to learn about, preserve an applicable baseline and specify a discriminating observation. For creative comparisons allow meaningful expression to vary while preserving subject and intent; for causal claims control the variables that matter. For open-ended concept search do not demand a numerical success metric or pretend an aesthetic judgment is controlled scientific proof. Use a single discriminating probe when enough. Compare materially different actual candidates only when meaningful uncertainty remains. Choose question-driven fidelity: real mechanism, representative whole artifact, actual interaction/play, simulation, or bounded prototype. Preserve baseline and comparable inputs/seeds/settings/conditions, independence of criteria, and isolation of mutable data/ports/side effects. Use authorized disposable outputs; do not promote scaffolding to production by default.
+## 1. Know what you are asking
 
-Observe actual result, including meaningful negative or contrasting cases. Distinguish measured observation from inference, artifact quality from performance, and automated behavior from human taste/enjoyment. For spatial/generative output use relevant multiple seeds and integrated views, not a single favorable example. If comparing candidates keep strongest coherent base; do not blend incompatible designs. Caller owns interpretation/selection. Return actual artifacts or executable paths when required, not merely descriptions of proposed candidates. If the experiment yields an ambiguous result, name the specific remaining question rather than silently making the first candidate the winner. Return result, method, conditions, limits and actual artifact references. Preserve consequential evidence and clean up only owned disposable material after needed evidence is recoverable.
+Write the decision this serves, and what you would have to see to change your mind. If no result would change it, skip the experiment.
 
-## At the point of need
+An experiment does not decide for the user. If the choice is theirs, make the options real enough to judge and let them pick. Building only the one you like is not an experiment.
 
-- Cannot create or observe faithful probe: [shared/capability.md](capability.md). Acquire actual operation
-- Risky candidate or competing implementations need isolation: [environment/git.md](../environment/git.md). Preserve owned baseline and side-effect isolation
-- Probe requires bounded real mechanism and authorized construction: [areas/engineering/implementation.md](../areas/engineering/implementation.md). Create actual prototype; return, not production progression
-- Comparable measured performance/cost is consequential: [techniques/benchmark.md](../techniques/benchmark.md). Run valid measurement
-- Comparator/criteria or metric validity uncertain: [techniques/evaluation-validity.md](../techniques/evaluation-validity.md). Repair evaluation design
-- Consequential experiment evidence needed later: `Actual artifacts / tests / evidence / Git`. Persist actual observation and references, conditions and limits
+## 2. Make the smallest honest version
+
+- One question that a single test can settle: run one test.
+- Really different options: make each one real enough that the difference shows. Two variants of the same idea teach nothing.
+- For cause and effect, change one thing and keep the rest equal: same inputs, seeds, settings and conditions.
+- For creative options, keep the subject and purpose and let the expression vary. Do not pretend that taste is a measurement.
+
+Match the realism to the question. How something feels needs a moment you can control. Whether a layout works needs the real content. Whether an algorithm holds needs the real mechanism. Keep experiments apart from real data and shared services.
+
+## 3. Look honestly
+
+Include a case that should go badly. For generated worlds or images, use several seeds and whole views, not the prettiest one. Separate what you saw from what you conclude, and an automatic run from a person enjoying it.
+
+If the result is unclear, name the question that remains. Do not declare the first option the winner.
+
+## 4. Hand it back
+
+Give the real artifacts, the conditions and the limits. Whoever asked makes the decision. Keep the strongest version whole instead of blending parts that do not fit. An experiment is not production code: keep what was learned, then clean up only what you made.
+
+## Open next if
+
+- You cannot build or observe a fair version: [capability](capability.md). Return with a way to do it.
+- The options could damage each other or existing work: [git](../environment/git.md). Return with them isolated.
+- It needs real working code: [implementation](../areas/engineering/implementation.md). Return with the prototype, not a product.
+- You are measuring speed or cost: [benchmark](../techniques/benchmark.md). Return with a fair comparison.
+- You are not sure the comparison is fair: [evaluation validity](../techniques/evaluation-validity.md). Return with the flaw fixed.
+- A later decision will need the result: keep it with its conditions next to the project's other evidence.

@@ -1,16 +1,37 @@
-# Causal explanation of observed failure/deficit
+# Diagnosis: find the cause before changing anything
 
-Return a supported cause and limits; a symptom disappearing alone does not establish cause. Close diagnosis-only work at the requested evidence boundary.
+**You are here because** something is broken, slow or surprising, a fix did not work, or a result disappoints and you do not know why.
+**Bring back** the cause and how you know, or the remaining suspects and what would separate them.
 
-Start from observed symptom versus expected behavior or intended quality. Reproduce or inspect actual failure at the relevant surface; distinguish confirmed, inferred and unknown. Trace responsible boundaries, input/state/conditions, mechanism and consequence; compare competing explanations. Choose a discriminating observation that could reject a plausible cause. Avoid symptom patches, retrospective justification and guessing because explanation sounds plausible. For subjective deficits ground perception and treat causal claims as hypotheses unless comparative evidence supports them.
+## 1. See it happen
 
-Return supported cause or narrowed possibilities, actual evidence, confidence/limits, affected owner and proportionate next intervention. Diagnosis-only stops at findings. Authorized caller chooses repair at causal owner and verifies original surface. If premise invalidated, caller updates work; do not silently change contract or launch a new lifecycle.
+State what was expected and what happened instead. Reproduce it where the user met it: the same page, the same steps, the same data. If you cannot reproduce it, say so. Do not invent a cause.
 
-## At the point of need
+If it happens only sometimes, keep the order, timing and environment, and note how often.
 
-- Competing causes need discriminating probe: [shared/experiment.md](experiment.md). Observe real difference
-- Actual failure cannot be faithfully observed: [shared/capability.md](capability.md). Acquire observation channel
-- Specialist causal knowledge needed: [shared/expertise.md](expertise.md). Find applicable method
-- Failure may be in verifier or claim: [core/evidence.md](../core/evidence.md). Compare independent expectation and real surface
-- Symptom involves conflicting state, races, cancellation, resource lifetime or invalid transitions: [techniques/state-lifetime.md](../techniques/state-lifetime.md). Trace actual writer/owner and adversarial ordering
-- Slow operation may arise from database round trips, query execution or data distribution: [techniques/query-diagnosis.md](../techniques/query-diagnosis.md). Trace actual callers and compare faithful plans/measurements
+## 2. Suspect more than one thing
+
+Write down at least two explanations that would produce this symptom. For each, find something you could observe that would rule it out. Make that observation first.
+
+Trace from the symptom back to the first place where something became wrong, and to whatever made it wrong. "It stopped after I changed X" is a clue, not proof. A recent change is a lead, not a verdict.
+
+The tempting mistake is to patch the first plausible cause. If the symptom then disappears, you know less than before: you cannot tell whether it is fixed or hidden.
+
+If several fixes have failed, they probably share a wrong assumption. Test that assumption directly.
+
+When the problem is that something feels wrong, describe the moment and its effect. Treat the cause as a guess until a comparison supports it.
+
+## 3. Report or repair
+
+If only a diagnosis was asked for, stop here: the cause, the evidence, how sure you are, who owns the broken part, and the fix you would suggest.
+
+If you may repair, fix the part that caused it. Then repeat the original steps and check what sits next to it. Remove your own changes that were based on rejected theories. If the cause breaks an assumption the plan rests on, take that to [work](../core/work.md).
+
+## Open next if
+
+- Two causes both fit: [experiment](experiment.md). Return with the observation that separates them.
+- You cannot see what is going on: [capability](capability.md). Return with a way to look.
+- You lack knowledge of this system or subject: [expertise](expertise.md). Return with how it normally fails.
+- The check itself may be wrong: [evidence](../core/evidence.md). Return with what the requirement really says.
+- It involves stale state, races, cancellation or leaks: [state and lifetime](../techniques/state-lifetime.md). Return with the broken rule and who broke it.
+- Data loads slowly: [query diagnosis](../techniques/query-diagnosis.md). Return with where the time goes.

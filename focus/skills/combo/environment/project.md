@@ -1,10 +1,26 @@
-# Project: orient and maintain routes
+# Project: find your bearings and keep the signposts right
 
-Ground actual root, checkout, writable scope and canonical owners; existing conventions/native spec, GDD, wiki, tracker, tool and artifact owners win. Link, don't copy. Read-only, foreign or unrelated requests cannot bootstrap.
-- Managed entry or unknown/stale route → `.combo/INDEX.md + active-work shelf or existing tracker`: Read stable index/root; active shelf only for locating/recovering work.
+**You are here because** you do not know the project root or where its records live, or a signpost is missing or wrong.
+**Bring back** the real root, what you may write, and links to the files that matter for this work.
 
-Stable knowledge navigation and mutable active-work shelf differ in lifetime. If authorized managed writable project lacks navigation, create minimal .combo/INDEX.md: purpose, established constraints, owner routes and discoverable work. Prefer existing specs/knowledge; create work record and short shelf only for real recovery need. No default intent/glossary/decision/blueprint folder. Existing generated roots: use known .combo/work/INDEX.md or native tracker directly until safe conditional root link supported. Return pointers; entry decides continuation.
+## Find your bearings
 
-- Authorized bootstrap, stable owner/route or active-work lifecycle change → `.combo/INDEX.md + active-work shelf or existing tracker`: Update relevant navigation owner only; never hand-edit generated views or reindex routine work.
+Confirm the actual root, checkout and branch, and whether the project is the user's to change. Read `.combo/INDEX.md` if it exists. Look at the list of active work only when you need to find or resume some.
 
-Update shelf on open/move/retire, not each work edit. If conditional root link supported, reconcile on safe shelf presence/route change, not contents. Never index mutable work. Preserve generator/schema/metadata/IDs/links; no unverified migration. For hashed canonical edits regenerate/check via existing generator before coherent handoff or stale navigation; freshness is not semantic truth. For authorized retirement follow knowledge preservation rules; redirect active routes, keep historic access/IDs/inactive semantics. No new archive mechanism or age removal. Check cold route to next question and settled decision. Expose domain purpose and consequential cross-domain boundaries at nearest useful entry, not link dump.
+The project's own conventions win. If it already has a spec, design document, wiki or tracker, link to that instead of copying it into `.combo/`.
+
+## Create the first index
+
+Do this only in a project the user owns, when you may write and no index exists. Never do it for a read-only request, someone else's repository or an unrelated chat.
+
+Make one small `.combo/INDEX.md`: what the project is for, its fixed constraints, where its spec, knowledge and tests live, and where active work is listed. Add a work record only when there is something to recover. Do not create empty folders for later.
+
+## Keep it true
+
+- Change the index when an owner or a lasting route changes. Change the active-work list when work starts, moves or finishes. Neither needs an update for every edit.
+- Keep changing work out of the index itself; link to the list of active work, such as `.combo/work/INDEX.md`.
+- If the index says it is generated, never edit it by hand. Change its source and run its generator, and keep its IDs, metadata and links. Do not migrate it without checking what reads it.
+- When retiring a record, follow [knowledge](knowledge.md): point active links to the replacement and keep the history reachable.
+- Next to an area, name what it is for and which other areas it affects. A bare list of links does not help anyone choose.
+
+Check it as a stranger would: starting from the index, can you reach the next open question and one settled decision?

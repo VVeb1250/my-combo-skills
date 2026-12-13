@@ -1,19 +1,41 @@
-# Formal and exhaustive verification
+# Formal verification: check every case, not a few
 
-Use when a consequential invariant is poorly covered by ordinary examples: event ordering, concurrent state, retries, parser/data invariants, arithmetic or safety. Name the property in domain language, the harm of violating it and the concrete code/surface that owns it. Choose a meaningful risk, not the easiest property to prove.
+**You are here because** a rule must hold in every order or input, and examples cannot cover them: money, safety, concurrent changes, retries, parsers.
+**Bring back** the rule, whether it holds, the limits of the check, and a concrete sequence if it fails.
 
-Select the cheapest faithful approach: exhaustive finite enumeration or model checking for orderings; code-level verifier/SMT/proof for actual implementation properties; generated real-input tests when proof tooling is unavailable. State bounds, environment, assumptions, fairness and excluded behavior as applicable. A bounded check is not an unbounded theorem; a model is not implementation evidence. No mandated language or dependency.
+## 1. Choose the rule
 
-Trace model states, transitions, atomicity, data and assumptions to actual implementation and contract. A modeled atomic step must be atomic in reality or the discrepancy is explicit. Check initial-state and reachable valid cases; demonstrate that the property detects a deliberately broken variant in isolation (e.g. remove a required guard or reorder a step), without changing production. Avoid vacuous success. Run the real checker and retain command/version, covered revision, property, bounds, result and counterexample. Explain counterexamples as concrete state/event sequences in the project's language, distinguishing a model defect from a product defect. Never weaken a valid property to obtain green.
+Say it in the language of the project, with the harm if it breaks: "No payment is taken twice, even if the network drops and the app retries." Find the code that is responsible. Choose the rule that matters most, not the one that is easiest to prove.
 
-Expose a reusable check at the existing capability/tool owner: exact invocation, coverage files/functions, synchronization baseline, assumptions and applicable limits. On affected code change inspect correspondence again, update the model only for intended changes or demonstrated drift, re-run positive and broken variants as warranted, and advance the sync reference only after validation. For explicit authorized audit follow the drift reconciliation loop below for every in-scope property; ordinary work only affected ones. Integrate with actual runtime/behavior evidence where the acceptance claim needs it. Return supported claims and remaining gaps to the actual caller; report product defects rather than changing them in review-only scope.
+## 2. Choose the cheapest honest check
 
-## Drift reconciliation for existing checks
+- Orders of events: try them all in a small model, or use a model checker.
+- The code itself: a verifier, solver or proof.
+- If neither is available: many generated inputs run against the real code.
 
-Recover each property, covered symbols/files, last confirmed synchronization revision, command, bounds and assumptions. Run the existing check before editing; a passing old model is only a baseline. Inspect changes since sync, including renamed/split owners and new paths mutating the guarded state. Classify no semantic effect, model/harness drift, authorized change of promise, or possible regression. Derive updates from the actual code and binding intended contract before rerunning: preserve valid properties, justify any authorized property or bound changes independently, and do not let a failed check dictate a weaker model. Replay counterexamples step by step against real code; impossible steps reveal a modeling defect, reachable violating steps support a product finding. A grounded product failure remains a finding even if model drift was also corrected. Recheck broken and valid variants to rule out vacuity; run actual documented invocation cold and update coverage and sync baseline only for verified correspondence. For blocked checks retain old sync and state missing evidence; report in-sync, updated, product bug or blocked per property. A verification-only audit changes only authorized verification artifacts; product repair is a separate authority/scope.
+State the limits: how many users, steps and retries, and what is assumed. A limited check is not a proof for everything. A model that passes says nothing about code that does something else.
 
-When communicating a formal model or proof, present domain-named states, guarded transitions, shortest available counterexample traces, or proof obligations/dependencies and assumptions as appropriate. Derive diagrams from the checked artifact; preserve failure states, distinct violating conditions and proof gaps when simplifying. A diagram is an explanation, not new proof; disclose omitted steps, coarsening and proof boundaries. No mandatory TLA+/Lean renderer or dependency.
+## 3. Make it match reality
 
-## At the point of need
+Link each step in the model to real code. If the model does something in one step, the real system must do so too, or you must write down the difference.
 
-- Reusable checker needs a validated invocation or discoverable operation: [shared/capability.md](../shared/capability.md). Validate and expose the existing check with coverage, synchronization and limits
+Then break the rule on purpose in a copy, for example by removing a guard. The check must fail. If it still passes, it was checking nothing. Run the real tool and keep the command, version, limits and result.
+
+Tell a failure as a story of real events. Decide whether the model or the product is wrong. Never weaken the rule to make it pass.
+
+## 4. Keeping an existing check true
+
+1. Run it as it is, before editing. A pass shows only that the old model agrees with itself.
+2. See what changed in the code since it was last matched, including new places that change the same state.
+3. Decide for each change: no effect, the model is out of date, the promise was changed with approval, or the product may be wrong.
+4. Update the model from the code and the agreed rule, not from what makes it pass.
+5. Replay each failure against the real code. An impossible step means that the model is wrong. A possible one means that you found a product bug, and it stays a finding even if the model was also outdated.
+6. Check again that the broken version fails. Only then record the new matching version.
+
+Report each rule as still matching, updated, product bug or blocked. If only an audit was asked for, do not repair the product.
+
+To explain the result, show the states in project words and the shortest failing sequence. Say what a diagram leaves out; it explains the check and is not a proof by itself.
+
+## Open next if
+
+- The check will be used again: [capability](../shared/capability.md). Return with the command, coverage and limits recorded.

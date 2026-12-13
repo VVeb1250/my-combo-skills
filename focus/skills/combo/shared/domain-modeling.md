@@ -1,9 +1,18 @@
-# Ground meanings and relationships
+# Domain modeling: agree on what the words mean
 
-Resolve actual domain meanings, identities, relationships, states, rules and ownership that affect the current decision. Ground in user intent, authoritative sources, actual data/behavior and expert knowledge; current implementation is reality not approval. Check existing project vocabulary and accepted decisions first. Challenge overloaded or vague terms against actual code/artifacts, concrete normal and boundary scenarios, exceptions and relationships. When user language conflicts with the project model, surface the difference and resolve actual intent/authority; neither code nor wiki automatically wins. Update the canonical vocabulary or domain relationship as soon as grounded, distinguishing observed reality from intended change; use a durable decision rationale only for consequential tradeoffs or surprising hard-to-reverse choices. Explain the connected model at the level the caller needs: identities/roles, relevant state or relationships, and what changes when a condition changes. Use normal and contrasting cases to disambiguate terms; distinguish causal relation, constraint and mere association. Name what the model does not establish. Link each consequential cross-domain relationship at its point of use; preserve vocabulary once at the actual owner. Do not assume every domain needs software entities or a formal schema. Use shared vocabulary and existing canonical model. Return grounded semantics, constraints and ambiguity; preserve useful durable knowledge rather than inventing domain facts.
+**You are here because** one word means two things, the code and the user describe something differently, or a rule depends on a relationship nobody has stated.
+**Bring back** each meaning with an example, how the things relate, and what is still unclear.
 
-## At the point of need
+1. **Start from existing words.** Read the project's glossary, spec and code. Code shows how it works today, not what was meant.
+2. **Test the word with real cases.** Take an ordinary case, one at the edge and one exception. "Is a cancelled booking still a booking? Does it still take up the slot?" A definition that cannot answer these is not finished.
+3. **Say how things relate.** What identifies each thing, what states it passes through, who may change it, and what else changes with it. Separate "causes", "must" and "usually goes with".
+4. **Show the conflicts.** When the user's words and the project disagree, put both side by side and find out which is intended. Neither the code nor the wiki wins automatically.
+5. **Fix it in one place.** Update the definition where the project keeps it, as soon as it is settled. Mark what is intended and what is true today. Record the reason only when the choice was surprising or hard to reverse.
 
-- Domain semantics require actual expert/stakeholder knowledge: [shared/stakeholder.md](stakeholder.md). Ground answer or gap
-- External domain facts matter: [areas/inquiry/PROCESS.md](../areas/inquiry/PROCESS.md). Return evidence
-- Grounded domain model will inform later work: [environment/knowledge.md](../environment/knowledge.md). Reconcile canonical knowledge
+Explain it in the detail that the caller needs. Not every subject needs entities or a schema. Say what the model does not cover.
+
+## Open next if
+
+- Only someone outside this conversation knows: [stakeholder](stakeholder.md). Return with their answer or the gap.
+- It depends on outside facts: [inquiry](../areas/inquiry/PROCESS.md). Return with the fact and its source.
+- Later work will rely on this meaning: [knowledge](../environment/knowledge.md). Return with the page updated.

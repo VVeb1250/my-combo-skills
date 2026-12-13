@@ -1,14 +1,44 @@
-# Causal recurrence prevention, selective retro, authoring
+# Improvement: change how the work is done
 
-For skill authoring, return a scoped candidate and evidence against the original need. Source edits alone do not establish changed agent behavior.
+**You are here because** the user asked for a retro, a better process or a skill, or the same kind of failure keeps coming back.
+**Bring back** the cause, the smallest change that addresses it, and what was actually tested.
 
-Use for explicit retrospective/authoring or material evidence of process-level weakness, not every product defect or completed task. Ordinary stale or redundant project knowledge is owned by knowledge.md and can be reconciled at use; enter this method only if evidence points to a recurring agent/process failure or explicit improvement request. A completed task alone does not justify a new lesson, rule or retro. Inspect actual authorized trace/artifacts, distinguish activation, discovery, unclear intent, judgment, missing tool, implementation, interruption and misleading evaluation. If instruction was never seen, repair discovery before duplicating prose. If observed behavior already correct, don't add rule. Choose smallest causal intervention: interface cue, method, tool, structural check, retire obsolete pattern or no change. Avoid automatic global policy edits or default extra agents.
+A finished task, a single bug or an outdated note does not need this. Fix those where they are.
 
-For skill authoring read actual owners and intended behavior, construct concise conditional entry/links at point of need, specify expected and forbidden behavior and actual observation. Compare native baseline and candidate where feasible; test negative cases, token/cost and outcome quality. Keep authority and installation separate. Preserve justified reusable findings only; report untested hypothesis and no-change outcome honestly.
+## Find where it broke
 
-## At the point of need
+Look at what really happened, using only sessions and files you are allowed to read. Find the first point where it went wrong:
 
-- Actual process cause unexplained: [shared/diagnosis.md](../shared/diagnosis.md). Ground causal finding
-- Candidate improvement needs comparison: [shared/experiment.md](../shared/experiment.md). Run scoped behavior probe when authorized
-- Validated reusable lesson affects future work: [environment/knowledge.md](knowledge.md). Record grounded conclusion
-- Explicit authorized installation/migration of validated change: [environment/maintenance.md](maintenance.md). Verify host/profile compatibility
+1. The instruction was never seen. Fix how it is found; do not write it again somewhere else.
+2. It was seen, but the moment was not recognized. Rewrite the sign that should trigger it.
+3. The moment was recognized, but another action won. Say what the tempting action is and why it fails.
+4. It was followed, and the result was still bad. The instruction itself is wrong.
+5. A tool was missing, the work was interrupted, or the test was misleading. Fix that instead.
+
+If the behavior was already right, change nothing. "No change" is a valid result.
+
+Prefer the change that needs least remembering: an interface that cannot be misused, then an automatic check, then a sentence in the right place. Remove what the new one replaces. Do not change global instructions or add extra agents on your own initiative.
+
+## Writing for an agent
+
+- **Start from behavior.** What should it do, at what moment, instead of what? Write the tempting wrong action down.
+- **Use signs it can notice.** "Before the first edit" and "you are about to write 'done'" work. "When substantial", "if consequential" and "as appropriate" leave the agent to excuse itself.
+- **Say why.** A reason lets it handle cases you did not list.
+- **Show one wrong and one right example** where the mistake is tempting. Never use the test case as the example.
+- **Put what always matters on the first page.** Let files hold the detail, and link to each with the sign that calls for it and what to come back with.
+- **Say each thing once.** Emphasis everywhere is emphasis nowhere.
+
+Keep the sources and licenses of anything adapted.
+
+## Test it
+
+Write the cases before looking at results: one where it must act, one where it must stay out of the way, and one unlike the examples. Run old and new under the same conditions and compare what they did, in what order and at what cost, not what they say they did. Reading the text yourself can find contradictions, but it cannot show that behavior changed. Say clearly which of the two you have.
+
+Editing the source does not install it. That is a separate step, with permission.
+
+## Open next if
+
+- You cannot tell why it happened: [diagnosis](../shared/diagnosis.md). Return with the cause.
+- You need to compare versions: [experiment](../shared/experiment.md). Return with what each one did.
+- The lesson will help other work: [knowledge](knowledge.md). Return with it recorded.
+- The change is tested and the user wants it live: [maintenance](maintenance.md). Return with the verified install.

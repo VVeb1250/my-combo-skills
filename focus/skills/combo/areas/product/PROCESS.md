@@ -1,17 +1,37 @@
-# Value discovery progression
+# Product: is it worth doing, and for whom?
 
-Focus on the intended human, business or other valuable outcome. Recover what is actually happening now, who is affected, what they are trying to achieve and what obstructs them. Distinguish observed pain from inferred opportunity, proposed solution and assumed demand. Reconstruct at least the decision-relevant part of the current workflow from evidence: trigger, actors, workaround, friction, consequence, and existing alternatives. Do not invent a complete journey when evidence is absent; state which part is inferred. If the premise and scope are settled, do not reopen discovery.
+**You are here because** the question is value: whether to do it, for whom, or which problem to solve first.
+**Bring back** a decision or recommendation, the assumption it rests on, and what would change it.
 
-Identify a critical assumption that could most change the decision: value, adoption, usability, feasibility, viability or consequential ethical risk. Consider alternatives at the solution-principle level when warranted, not feature count. For the chosen assumption state what observation would make you change or reject the proposed solution. Prefer evidence of actual behavior or credible commitment where demand is the question, not merely favorable opinions. Seek the cheapest relevant evidence: actual stakeholder behavior, interviews, data, a faithful bounded probe or grounded cost/constraint analysis. If evidence is unavailable, give a provisional decision and the smallest next study; do not simulate certainty. Synthetic personas may generate hypotheses, never prove demand. Interpret conflicting evidence, revise only the affected premise, and state what remains unknown. Return a grounded next decision or explicit risk. Transfer to experience, creative or engineering only if realization is requested and next question warrants it. Preserve consequential findings and accepted choices at canonical owners; stop at recommendation if that is the requested result.
+If the user has already settled what to build and why, do not reopen it.
 
-## At the point of need
+## 1. See what happens today
 
-- Need actual stakeholder evidence: [shared/stakeholder.md](../../shared/stakeholder.md). Ground observed behavior or explicitly missing data
-- Factual/market/domain question changes assumption: [areas/inquiry/PROCESS.md](../inquiry/PROCESS.md). Return primary evidence and applicability
-- Critical assumption needs empirical probe: [shared/experiment.md](../../shared/experiment.md). Observe a bounded test; interpret here
-- Bounded usability uncertainty affects value: [areas/experience/interaction.md](../experience/interaction.md). Return interaction finding, not whole experience lifecycle
-- Bounded feasibility question affects value: [areas/engineering/design.md](../engineering/design.md). Return feasible mechanism/constraint, not build
-- Human-owned product tradeoff unresolved: [core/intent.md](../../core/intent.md). Resolve decision or blocker
-- Grounded reusable domain finding would matter later: [environment/knowledge.md](../../environment/knowledge.md). Preserve evidence with limits
-- Material premise invalidated or substantive new result is needed in coordinated work: [core/work.md](../../core/work.md). Return product decision and affected frontier
-- A material opportunity hypothesis, critical assumption or value finding affects future decisions: `.combo/work/<work>/WORK.md`. Write to existing work or draft with source, uncertainty and next decision; do not claim approval
+Who has the problem, what triggers it, how do they get by now, and what does it cost them? Use real evidence, and mark the parts you infer. Keep four things apart: pain you observed, an opportunity you suspect, a solution someone proposed, and demand you assume.
+
+## 2. Find the assumption that could sink it
+
+Will people want it, use it, be able to use it? Can it be built, paid for and run? Could it hurt someone? Choose the one that would change the decision most. Say what you would have to see to drop the idea.
+
+Compare ways of solving the problem, not lists of features. Doing nothing is one of them.
+
+## 3. Check it cheaply
+
+What people did, paid for or worked around tells you more than what they say they like. Talk to real people through the user, look at data, try a small honest version, or work out the costs. An invented persona can suggest a question; it can never answer one.
+
+If there is no evidence, give a provisional recommendation and the smallest step that would produce some. Do not sound sure.
+
+## 4. Decide
+
+State what you found, what it changes, and what is still unknown. Trade-offs between goals belong to the user. If they asked for a recommendation, stop there; building is a separate request.
+
+## Open next if
+
+- Someone outside this conversation knows: [stakeholder](../../shared/stakeholder.md). Return with their answer or the gap.
+- It depends on a fact or the market: [inquiry](../inquiry/PROCESS.md). Return with sources and how far they apply.
+- A small trial would settle it: [experiment](../../shared/experiment.md). Return with what people did.
+- People may not be able to use it: [interaction](../experience/interaction.md). Return with that one finding.
+- It may not be possible: [design](../engineering/design.md). Return with what is feasible, not a build.
+- The trade-off is the user's: [intent](../../core/intent.md). Return with their decision.
+- The finding will matter to other work: [knowledge](../../environment/knowledge.md). Return with it recorded, with its limits.
+- It changes work already under way: [work](../../core/work.md). Return with the affected parts revised, and keep the open assumption in its record.

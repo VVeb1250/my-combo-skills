@@ -1,9 +1,32 @@
-# Evaluation validity
+# Evaluation validity: can this test tell them apart?
 
-For comparing agents, models, algorithms or noisy outputs, name the decision, independent acceptance oracle, population/inputs and major confounders. Use a common baseline, comparable versions/settings/budgets, representative positive and negative cases, and repeated runs when variance matters. Isolate mutable state; Git worktrees isolate files but not necessarily runtime services. Alternate run order when environment drift could favor an arm.
+**You are here because** you are comparing models, prompts, algorithms or noisy results and will decide something from it.
+**Bring back** a comparison that could have gone either way, and what it does not show.
 
-Separate judge validity from candidate quality: demonstrate that the check accepts a known valid result and rejects a plausible invalid one. Do not give the subject hidden answers or tune the oracle to the winning implementation. For data-driven models check split integrity, duplicated samples and leakage from features or preprocessing. Compare quality at the relevant distribution and disclose failed/incomplete runs; do not reduce distinct acceptance dimensions to a flattering average.
+## 1. Decide before looking
 
-For consequential agent/prompt comparisons, fix arms, task inputs, independent checks, exclusions and decision rule before collecting results. Make task environments and prompts resemble ordinary work; withhold hidden checks, treatment labels, competing outputs and hints about desired tool/skill usage. Inspect actual traces where authorized for treatment exposure and contamination; distinguish assigned-arm outcomes from adherent-run analysis and retain failures/dropouts. For subjective grading anonymize arm identity, use the same criteria, counterbalance presentation order when it could bias judgments, check whether length substitutes for quality and inspect decisive disagreements. Use deterministic checks first; add blinded judgment, ablations or repeats only when needed to resolve a material uncertainty. Do not access unrelated sessions or claim blinding that the harness cannot provide.
+Write down the decision, the versions, the tasks, how each result will be judged, what would be left out, and what result leads to which choice. Deciding this after seeing results lets you choose the winner you wanted.
 
-Use existing native runners and measurements. Keep revision, inputs, settings and decisive artifacts for reproducibility, and record limits. Treat a small pilot as evidence about its tested conditions, not proof of general superiority.
+## 2. Test the judge
+
+Give the check one result that you know is good and one that looks good but is wrong. It must tell them apart. Do not shape it around the version you prefer.
+
+## 3. Keep it fair
+
+- Same starting point, versions, settings and budget. Alternate the order if conditions may drift.
+- Include ordinary tasks, hard ones, and ones where the right action is to do nothing.
+- Repeat when results vary. Count failed and unfinished runs; do not drop them.
+- Keep runs apart. A Git worktree separates files, not databases or running services.
+- For models trained on data, check for duplicates and leaks between training and test.
+
+## 4. For agents and prompts
+
+Use tasks worded the way people really write. Do not reveal the check, the name of the version, the other outputs or which tool you hope to see. Never put the test task into the prompt as an example.
+
+Look at what each run actually did, in what order, and whether it really received the version being tested. What an agent says about its own process is not evidence. Read only the sessions you are allowed to read. For matters of taste, hide which version is which, change the order, and watch for longer answers winning only because they are longer.
+
+Use automatic checks first, and people where judgment is needed.
+
+## 5. Report
+
+Keep the versions, inputs, settings and the results that decided it. Report separate qualities separately; one average can hide a serious failure. A small test shows what happened in that test. It does not show that something is better in general.

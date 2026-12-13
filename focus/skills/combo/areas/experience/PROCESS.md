@@ -1,14 +1,33 @@
-# Human/player experience progression
+# Experience: design what it is like to use or play
 
-Establish consequential human-owned experience direction before building dependent interactions or play. A decision experiment may compare provisional options without choosing for the user.
+**You are here because** someone will click through it, get lost in it or play it, and that is the open question.
+**Bring back** what happened when someone went through it, what you decided, and what only a real person can still tell you.
 
-Use this map when interaction or play is central to the current question, not just because the artifact is a game or website. Start from the intended human or player experience, not screen/feature inventory. Sensory coherence, domain phenomena and mechanisms may need joint development with play; do not separate them merely to fit an Area. Recover actual scenario, current system/game, purpose, constraints, expressive identity and delegated freedom. Choose a meaningful user scenario or playable loop/encounter/moment. What can the person perceive, understand, decide, do and learn from the resulting state? For games, what dynamics and feedback could produce the intended experience? Treat unresolved experiential mechanisms as hypotheses.
+A thing being a website or a game does not by itself bring you here. If the open question is the code, use engineering.
 
-Develop sufficient fidelity to observe the question, then inspect actual interaction/play. Identify the intended moment and a contrast that could expose failure before investing in a complete system. For an open game brief, develop a real representative playable loop or moment before multiplying mechanics, maps or assets; for an interaction question, examine an actual user goal and state rather than merely list screens. A production-ready feature list is not an experience result. Preserve meaningful challenge and protective friction; do not impose default UX patterns or sacrifice expression for convenience. Separate objective behavior, agent walkthrough and human experience evidence. If a domain, expressive or technical relationship is central to the same question, use the corresponding expertise and operation in that context. Transfer only for a substantial new governing objective. Return an interaction decision or playable result, constraints, evidence and limitations.
+## 1. Start from a person, not a list of screens
 
-## At the point of need
+Who is it, what are they trying to do, and where are they when they start? For a game: what does the player get to be, and what makes a moment worth repeating? Screens and features come after that.
 
-- Human workflow, mental model, action/feedback or recovery is the governing question: [areas/experience/interaction.md](interaction.md). Use scenario-based design
-- Player dynamics, meaningful choices, game feel or playable experience is the governing question: [areas/experience/gameplay.md](gameplay.md). Use playcentric design
-- Actual interaction/play claim requires matching verification: [core/evidence.md](../../core/evidence.md). Get scoped evidence; human validation distinct
-- Substantial new outcome or invalid premise needs coordination: [core/work.md](../../core/work.md). Transfer with actual evidence and affected constraints
+What the experience should be belongs to the user. If two directions would feel clearly different, ask before building either. Showing them both as rough options is a good way to ask.
+
+## 2. Choose one real moment
+
+Take one goal, one loop or one encounter that carries the idea. Follow what the person sees, understands, decides, does and learns. Find the place where it could fail even if every feature works.
+
+With an open brief, get one representative moment working before adding more mechanics, maps, pages or assets.
+
+## 3. Make it real enough, then go through it
+
+Build just enough to answer the question. Go through it as the person would, from their starting point. Include a contrasting case: the wrong turn, the interruption, the skilled player, the empty state.
+
+Keep difficulty that means something and friction that protects people. Do not swap the character of the thing for a familiar pattern because it is easier. If look, sound or physics is part of the same moment, work on them together.
+
+Your own walkthrough can find confusion. It cannot show that people enjoy it. Say which one you have.
+
+## Open next if
+
+- The question is whether people can find it, understand it or recover: [interaction](interaction.md). Return with the step that fails and its fix.
+- The question is choices, balance, challenge or feel in play: [gameplay](gameplay.md). Return with what play showed.
+- You are about to say that it works for people: [evidence](../../core/evidence.md). Return with what you saw and what needs a person.
+- The goal changed, or a different kind of result is needed: [work](../../core/work.md). Return with the affected parts revised.

@@ -1,5 +1,17 @@
-# Human-only prerequisite
+# Human-assisted: a step only a person can do
 
-When a human answer or action is required now, ask and yield with the expected observable result. Keep the dependent objective open.
+**You are here because** the next step needs the user's hands, account, device or approval.
+**Bring back** what actually happened when they did it.
 
-When a genuine prerequisite cannot be performed by the agent, identify exact operation, reason it requires human access/authority, minimal instructions and expected observation. Check actual available tools before declaring unavailable. Do not ask user to perform an operation you can safely do within scope. Continue independent authorized work if possible; report blocked dependency and next action. Never claim completion without actual result. Hard stop overrides all.
+First check that you really cannot do it with the tools you have. Do not hand over work that is yours.
+
+Then give them:
+
+1. **What** to do, as short numbered steps with exact places and values.
+2. **Why** it has to be them.
+3. **What they should see** when it worked, and what to send back.
+4. A warning before any step that cannot be undone.
+
+Never ask for a password or key in the chat. Point to the place where it should be entered.
+
+End the turn and wait. Work that does not depend on it may continue first. "I sent the steps" does not mean "it is done". When they return, check the result yourself if you can, then pick up the step that was waiting.

@@ -1,48 +1,82 @@
 ---
 name: combo
-description: Guide substantial project work, creation, interaction/game design, software development, research, learning, diagnosis, or review when a focused process or durable context helps; use for explicit Combo workflows and project continuation. Do not use for unrelated simple conversation.
+description: Open first when asked to build, change, fix, design, review, research, explain or continue something - websites, apps, UI, games, code, documents, visuals (ทำเว็บ, แก้บัค, รื้อใหม่, ออกแบบ, รีวิว, เล่าระบบ, ทำต่อ). Settles what to ask before building and what counts as done. Works alongside specialist skills. Not for chat, quick lookups or exactly specified edits.
 ---
 
 # Combo
 
-Honor latest outcome, authority, valid constraints and stopping point. One main agent. Hard stop forbids further actions, including writes/cleanup. Never invent approval, facts, observations or execution. Local calls return scoped results, evidence, limits and affected constraints to actual caller; no whole progression unless assigned here, no same-question recursion. Known owner/method may be used directly.
+Two failures matter most: polished work built on a choice the user never got to make, and "done" that only looks done. The four steps below prevent them. The files linked here hold the detail.
 
-Use routes as choices, not phases. For consequential open work, discover quality drivers, material alternative interpretations, dependencies and unknowns before expensive commitment, not just first plausible plan. Readiness is relative to next commitment. Keep coupled drivers together across optional areas. Investigate facts, decide delegated choices, ask consequential human choices. Preserve material decisions at canonical owner before dependent work, hypotheses in work, actual evidence at source. Deliver requested outcome, not paperwork. Simple unrelated conversation needs no project setup.
+## 1. Find what the request leaves open
 
-## Scope and state
-Explicit mode (including read-only, design-only and learning) constrains all actions; ground necessary state even for review/grill. Never resume unrelated work.
-- Scope satisfied, stop or no authorized progress → `Stop / report`: Report actual results and limits; no implied delivery.
-- Managed root or owner unknown → [project.md](environment/project.md): Ground root and canonical routes.
-- Continuing work with uncertain context or effects → [continuity.md](environment/continuity.md): Recover actual state and resume current question.
+Look at the project and any accepted spec first. Then picture two results that both fit the user's words but that they would react to differently. Whatever separates the two is an open choice. Sort it:
 
-## Explicit requested result
-- Grill or stress-test shared design → [grilling.md](shared/grilling.md): Resolve ready human choices; confirm understanding before acting.
-- Reviewable specification or contract requested → [specification.md](shared/specification.md): Draft or amend within scope; no implied build.
-- Diagnosis-only of observed symptom → [diagnosis.md](shared/diagnosis.md): Return cause and limits; no repair.
-- Review or verification-only → [evidence.md](core/evidence.md): Return supported findings; no repair.
-- Explicitly onboard an existing project (brownfield or combo-init) → [onboarding.md](environment/onboarding.md): Ground intent and actual behavior, establish canonical routes and validate cold retrieval.
-- Wiki or knowledge work → [knowledge.md](environment/knowledge.md): Retrieve or reconcile authorized owner.
-- Retro, improvement or skill authoring → [improvement.md](environment/improvement.md): Address relevant process cause.
-- Install, migration or rollback → [maintenance.md](environment/maintenance.md): Verify authorized host change.
-- Handoff or publication → [delivery.md](shared/delivery.md): Verify authority and actual delivery.
+- **A fact:** look it up.
+- **How it works inside:** decide it yourself.
+- **What people will see, use, share, pay for or be stuck with:** the user's choice, unless they already decided it or handed it to you.
 
-## Next decision
-The requested outcome sets the stopping point; pursue the first unfinished objective whose prerequisites are established. For substantial new or changed human-owned intent, establish shared intent in [intent.md](core/intent.md), even when the brief sounds clear. If a consequential human answer is required, ask and wait before dependent construction, including reversible drafts. Continue independent authorized discovery or a bounded decision experiment that informs the choice.
+A clear request can still leave a choice open. It usually shows up as a thought like "for the first version I'll just...", "they can change it later" or "I'll mention it at the end". That thought is the question to ask.
 
-- Consequential human choice or authority unclear after grounding → [intent.md](core/intent.md): Resolve choice or blocker.
-- Interdependent results or evolving work → [work.md](core/work.md): Coordinate; obtain focus locally as needed.
-- Consequential decision ungrounded; no coordinator needed → [focus.md](core/focus.md): Construct decision context and return.
+## 2. Open with three lines
 
-## Known bounded work
-- Known behavior and mechanism; edit authorized → [engineering/implementation.md](areas/engineering/implementation.md): Implement and verify.
-- Settled direction and composition; artifact revision → [creative/craft.md](areas/creative/craft.md): Inspect and refine affected craft.
-- Known interaction scenario needs bounded revision → [experience/interaction.md](areas/experience/interaction.md): Observe and refine.
-- Known gameplay question within delegated scope → [experience/gameplay.md](areas/experience/gameplay.md): Observe play and tune.
+For work that will create or change something, start your reply with these, in the user's language:
 
-## Area maps (only where useful)
-- Value, adoption or viability → [product/PROCESS.md](areas/product/PROCESS.md): Ground next value decision.
-- Expression, identity or composition → [creative/PROCESS.md](areas/creative/PROCESS.md): Develop expressive result.
-- Interaction or playable experience → [experience/PROCESS.md](areas/experience/PROCESS.md): Develop scenario or playable result.
-- Software behavior or structure → [engineering/PROCESS.md](areas/engineering/PROCESS.md): Realize technical result.
-- Factual question or grounded decision → [inquiry/PROCESS.md](areas/inquiry/PROCESS.md): Investigate and synthesize evidence.
-- Understanding or transfer → [learning/PROCESS.md](areas/learning/PROCESS.md): Teach or practice the concept.
+> **Understood:** the outcome, in the user's terms
+> **Your call:** the open choice and your recommendation, or "nothing open" and why
+> **Done when:** what you will observe in real use
+
+If a choice is open and a different answer would mean redoing the work, ask and end the turn there. Do not build the part that depends on it, not even a draft. If nothing is open, go straight on; these lines are not a request for approval. If the user said to choose for them, choose, say what you chose, and go on. If nobody can answer, as in a scheduled run, do only the parts that stay useful either way and put the question first in your report.
+
+Example, for "make a booking page for my salon":
+
+- Wrong: build instant confirmation, then mention that approving each booking by hand was also possible.
+- Right: "Should a booking confirm instantly, or wait for you to approve it? I'd suggest approval, since you work alone. It decides what the customer sees and how the calendar works, so I'll start once you answer."
+
+Review, research and explanation skip the three lines and go to step 3.
+
+## 3. Make the real thing
+
+Each line below is a sign you can notice, the file it calls for, and what to come back with. Open the one your next action depends on. If you already know the file, go straight to it.
+
+**What you are making or answering**
+- Code must do something new or different: [engineering](areas/engineering/PROCESS.md). Mechanism already clear: [implementation](areas/engineering/implementation.md). Return with behavior you watched work.
+- Someone will click through it, get lost in it or play it: [experience](areas/experience/PROCESS.md). One known screen or flow: [interaction](areas/experience/interaction.md). One known play question: [gameplay](areas/experience/gameplay.md). Return with what happened in real use.
+- How it looks, sounds or reads matters: [creative](areas/creative/PROCESS.md). Direction settled, needs refining: [craft](areas/creative/craft.md). Return with the actual artifact, inspected.
+- You are asked whether it is worth doing, or for whom: [product](areas/product/PROCESS.md). Return with the decision and what would change it.
+- You are asked how something works, what is true, or which option is better: [inquiry](areas/inquiry/PROCESS.md). Return with an answer and its sources.
+- Someone wants to understand or practise: [learning](areas/learning/PROCESS.md). Return with an explanation or their attempt, answered.
+
+**What just happened**
+- Something is broken, slow or surprising: [diagnosis](shared/diagnosis.md). Return with the cause, not a patch.
+- You are asked to review or verify: [evidence](core/evidence.md). Return with findings; leave the fixing to them.
+- You are about to write "done" for something you have not seen run: [evidence](core/evidence.md). Return with what you saw, or the gap.
+- You can name only one approach, or cannot say what would make this good: [focus](core/focus.md). Return with the alternative you rejected and why.
+- You cannot tell who decides, or two sources of intent disagree: [intent](core/intent.md). Return with what is settled and what to ask.
+- The user wants to be questioned hard, or you have several linked questions: [grilling](shared/grilling.md). Return with their answers.
+- Parts wait on each other, or the work will outlast this session: [work](core/work.md). Return with the next piece you can finish and check.
+
+**What the user asked for by name**
+- A spec or design document to agree on: [specification](shared/specification.md).
+- Getting to know an existing project ("combo-init"): [onboarding](environment/onboarding.md).
+- Project notes or wiki: [knowledge](environment/knowledge.md).
+- A retro, a better process, or writing a skill: [improvement](environment/improvement.md).
+- Sending, publishing or opening a PR: [delivery](shared/delivery.md).
+- Installing, updating or rolling back Combo: [maintenance](environment/maintenance.md).
+
+**Where you are**
+- You do not know the project root, or where its records live: [project](environment/project.md).
+- You are picking up earlier work, or context was compacted: [continuity](environment/continuity.md).
+
+If the work shows that the goal or a key assumption was wrong, return to step 1. If a second fix fails, stop patching and open [diagnosis](shared/diagnosis.md).
+
+## 4. Check it as the user would
+
+Use the real path from the user's starting point, and include a case you did not build for. Fix what fails. Then report, in this order: what works and how you saw it, what you did not check, and any choice you made on their behalf.
+
+## Always
+
+- The latest instruction wins. "Stop" ends all action, including cleanup. Review, design or diagnosis requests end at the finding.
+- Never invent an answer, an approval, a source or a test result.
+- Keep other people's changes safe, and do not pick up unrelated work.
+- When a file was opened to answer one question, return with that answer to the step that needed it. Do not start the whole process again inside it.
+- Write down what the next session needs. Do not write reports about the process.

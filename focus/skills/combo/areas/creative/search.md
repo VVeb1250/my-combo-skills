@@ -1,10 +1,18 @@
-# Explore distinct organizing principles
+# Search: find ideas that really differ
 
-Explore when the question requires alternatives, not for every revision. Establish what is invariant and what can vary. Make alternatives differ in how they solve the same expressive problem. For each plausible candidate, identify the governing relation and one visible/experiential consequence. If several candidates are variants of one layout, change the search axis: sequence versus simultaneity, object versus environment, chronology versus thematic relationship, different material/process analogy, or a different audience viewpoint. Select axes that arise from the subject. Do not treat these example axes as a recipe. Use relevant contrasting references, domain analogies, recombination, deliberate constraint or a small stimulus when fixation persists. Do not use randomness merely for weirdness. Do not copy references wholesale. Avoid generating a large set of nearly identical candidates.
+**You are here because** every idea you have is a version of the first one.
+**Bring back** a few options that solve the same problem in different ways, with what each one gains and gives up.
 
-Externalize competing ideas at a fidelity sufficient to reveal the meaningful difference: a small real scene, storyboard, page arrangement, interaction or passage can beat a paragraph describing a style. Keep the compared content, purpose and relevant constraints comparable. If a candidate's supposed advantage exists only in its description, make it observable before choosing when the cost is justified. Compare actual results against the same purpose, audience and constraints. Separate suitability, originality, coherence, craft potential and cost; seek contrasting evidence where reasonable. Preserve a strong coherent base; combine only compatible strengths, not a collage. Return promising alternatives and evidence to the direction/composition owner. Stop when another alternative is unlikely to change the choice or the requested exploration is complete.
+1. **Fix what cannot change** and say what may.
+2. **For each idea, name** the one relationship it is built on, and one thing the audience would notice because of it. If two ideas share both, they are one idea.
+3. **Change the question, not the styling.** Everything at once or one step at a time? An object or a place? Ordered by time or by theme? Seen by the maker or by the visitor? These are examples; take yours from the subject.
+4. **If you are stuck,** use a contrasting reference, another field that has the same problem, or a strict limit. Randomness for its own sake gives strangeness, not ideas. Learn from references without copying them.
+5. **Make the difference visible.** A small real scene, page, passage or interaction beats a paragraph that describes a style. If an advantage exists only in your description, it does not exist yet. Use the same content and purpose for each one.
+6. **Compare** how well each fits the purpose, how original it is, whether it holds together, how far it could go, and its cost. Build on the strongest one. Add from another only what truly fits; a mixture of everything is no direction.
 
-## At the point of need
+Stop when another idea would not change the choice. The choice goes back to whoever is settling the direction, and to the user where it is theirs.
 
-- Real candidates are needed to distinguish competing ideas: [shared/experiment.md](../../shared/experiment.md). Produce comparable evidence; selection remains with creative caller
-- A specific unfamiliar medium or reference gap restricts search: [shared/expertise.md](../../shared/expertise.md). Ground practical stimulus and applicability
+## Open next if
+
+- You need them side by side for real: [experiment](../../shared/experiment.md). Return with comparable versions.
+- You do not know this medium well enough to vary it: [expertise](../../shared/expertise.md). Return with examples and why they work.

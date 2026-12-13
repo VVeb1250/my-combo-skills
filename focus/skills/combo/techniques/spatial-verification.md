@@ -1,7 +1,12 @@
 # Spatial verification
 
-For geometry, rigs and motion, pair visual evidence with structured state from the actual tool/runtime. Identify coordinate systems, units, local/world transforms, hierarchy, orientation and bounds. For animated characters inspect rest/pose axes, constraints and sample frames where contact, rotation, deformation or retargeting can fail. Compare measured contact and facing to the intended ground/pose, not just the apparent silhouette. Use native inspection/export or an existing script before writing a custom tool.
+**You are here because** a shape, a contact point, a movement or a generated space may be wrong, and a picture alone cannot settle it.
+**Bring back** measurements and views that agree, or the exact place where they do not.
 
-For generated environments inspect authoritative geometry, connected features, reachability and relevant interactions (e.g. traversal or occlusion), plus actual renders at meaningful scales. Use known failure, contrasting and representative seeded cases. Distinguish invalid representation from a rendering or camera artifact. A valid mesh/graph or attractive image alone cannot establish domain behavior.
+1. **Use two kinds of evidence:** what it looks like, and the numbers from the tool or engine. Each one hides errors that the other shows.
+2. **Get the basics straight:** units, axes, local and world space, parents, orientation and bounds. Many "broken" models are only a wrong axis.
+3. **For characters and motion,** check the rest pose, joint directions and limits. Sample the frames where feet touch, bodies turn or skin stretches. Measure the distance to the ground; do not judge it from the outline.
+4. **For generated places,** check the real geometry, what is connected, what can be reached and what blocks the view. Then look at renders from near and far. Use several seeds, including a known bad one.
+5. **Separate the causes:** wrong data, wrong rendering, or just a misleading camera.
 
-Compare against the user's actual references and constraints, preserve framing/settings for fair comparisons, and separate objective discrepancies from taste. Report unavailable structured/visual evidence rather than inferring a pass.
+A valid mesh does not mean that a person can walk there. A beautiful render does not either. Compare with the user's references under the same framing and settings, and keep measurable errors apart from taste. Use the tool's own inspection before writing a new one. If you could not see or measure something, say so.

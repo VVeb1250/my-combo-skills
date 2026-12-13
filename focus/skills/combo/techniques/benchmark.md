@@ -1,16 +1,38 @@
-# Measurement and benchmark integrity
+# Benchmark: compare speed or cost fairly
 
-Use for measured performance, cost or throughput claims, regressions and consequential choices between alternatives. Define the intended claim, metric/unit, population, workload, end-to-end relevance, decision threshold and expected noise before measuring. Inspect the actual measurement script: what it times, counts, ignores, and whether the operation and output are consumed inside the measured interval.
+**You are here because** someone wants to say "faster" or "cheaper", or a number has to improve.
+**Bring back** faster, slower, no real difference or cannot tell, with the conditions and the spread.
 
-Establish a fair baseline and candidate: realistic workload, same inputs/seed, relevant versions, hardware/resources, isolation and warm/cold/cache conditions; tune each appropriately for its intended production use. Check competing machine/load-generator work. Interleave runs or isolate conditions when drift matters. Compare equivalent accepted outcomes, not just fast returns. Count errors/rejections/timeouts, verify result correctness and side effects, rule out skipped work, no-ops and accidental caches. Invalid comparisons are inconclusive.
+## 1. Before measuring
 
-For material differences, identify the limiter using an independent profiling run (do not conflate profiled timing with report timing); trace cost to source and explain magnitude or absence of improvement. Sanity-check physical/resource limits and the changed portion's share of total time. Measure the end-to-end path when a microbenchmark is used to justify user impact. Repeat enough to separate effect from noise; alternate candidates, report median/range and run count, use stronger statistics where close decisions warrant them. A requested rough estimate can use one honest run if actual work and error/correctness checks hold; it cannot settle a close adoption decision.
+Write down what you want to claim, the unit, the workload, how big a difference would matter, and how much noise you expect. Read the measuring script: what does it time, what does it skip, and is the result actually used?
 
-For an authorized sustained improvement target, establish a representative workload, noise-aware stopping condition and sensitivity-tested measurement harness; pin the baseline, correctness gates and comparison conditions. Derive hypotheses from measured limiters: consider removing unused work, avoiding repetition, reducing or deferring work, safe concurrency, then cheaper execution as applicable. For each causal hypothesis measure a bounded change under comparable conditions, check regression gates, keep only supported improvements (or justified equivalent simplification) and revert refuted owned changes before testing the next. Retain concise decision evidence for accepted/rejected attempts when needed to avoid rework. If the metric stalls, reconsider the mechanism/workload rather than stack unmeasured tweaks; report unmet targets or inconclusive results without relaxing the gate. If measurement must change, establish a new comparable baseline. No mandated iteration count, new logging framework or worker fan-out.
+## 2. Make it fair
 
-Report faster/slower/no measurable difference/inconclusive with units, conditions, variation, limiter, failure counts and scope. Preserve reproducible evidence and limits via claim-scoped evidence; for reusable runners use the existing capability/tool owner. If quality or cost differs, disclose the trade-off; do not choose a winner unsupported by matched evidence. Return the finding to the decision owner.
+Both sides get the same inputs, seeds, versions, hardware and warm or cold start. Tune both the way they would really be run. Alternate them, so that drift hits both, and check that nothing else is loading the machine.
 
-## At the point of need
+Check that both did the same work. The classic false win is the version that failed early, skipped work or answered from a cache. Count errors and timeouts and check the results.
 
-- Comparator, metric or noise validity unclear: [techniques/evaluation-validity.md](evaluation-validity.md). Ground evaluation design before claim
-- Reusable measurement runner needs actual validation or discoverability: [shared/capability.md](../shared/capability.md). Expose verified invocation, workload and limitations at existing owner
+## 3. Explain the number
+
+Find what limits the speed with a separate profiling run. Does the size of the gain make sense? If a step takes 5% of the time, speeding it up cannot make the whole twice as fast. If you measured a small part, check the whole path too.
+
+Repeat until the difference stands clear of the noise. Report the median, the range and the number of runs. One honest run is enough for a rough estimate, but not for a close decision.
+
+## 4. Improving step by step
+
+When the goal is to reach a number:
+
+1. Fix the workload, the correctness checks and the stopping point. Make sure that the measurement notices a real change.
+2. Find the current limit and form one idea about it. Remove work first, then avoid repeating it, do less of it or do it later, run it in parallel safely, and only then make it cheaper.
+3. Change one thing, then measure and check correctness.
+4. Keep it if it helped. Undo it if it did not, before trying the next one. Note what failed, so nobody tries it again.
+
+If progress stops, question the idea or the workload instead of stacking up small tweaks. If the measurement has to change, take a new baseline. If you miss the target, say so; do not move it.
+
+Report the trade-offs, such as quality, memory or cost. The choice goes back to whoever has to make it.
+
+## Open next if
+
+- You are not sure that the comparison measures the right thing: [evaluation validity](evaluation-validity.md). Return with the flaw fixed.
+- The measuring tool will be used again: [capability](../shared/capability.md). Return with it checked and recorded.

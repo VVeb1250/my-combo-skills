@@ -1,16 +1,43 @@
-# Mental model, scenario, action/feedback/recovery
+# Interaction: can they do what they came to do?
 
-Recover a meaningful user goal, context, starting state, abilities and relevant constraints. Walk the scenario end to end from the user's actual starting point. Before exposing the intended action or inspecting the solution's internal route, predict the next action from only what is visible to the user. At consequential steps check whether the user has a reason to form the right goal, can find the action, can associate it with the intended effect and can recognize progress afterward. A failure story should name the visible cue or missing cue, likely wrong interpretation and consequence, not merely count clicks. Do not use private implementation knowledge as evidence of discoverability. Identify whether difficulty is accidental, protective or deliberately meaningful. Model errors, recovery and state continuity when relevant.
+**You are here because** a screen or flow has to be clear, or someone gets stuck in it.
+**Bring back** the step where it fails, why, and what happened after the change.
 
-Choose an intervention at the cause: information architecture, affordance, feedback, workflow, language, state or interaction model. If the user fails because two actions imply the same result, fix the discriminating cue or interaction model rather than adding explanatory text everywhere. If a task is interrupted, check whether the person can recover where they were. Include an error, alternative path or contrasting starting state when it could expose a consequential hidden dependency. Preserve expressive identity and legitimate constraints; state what users must be able to do rather than prescribe a familiar component prematurely. Use a faithful actual interaction or prototype to test the question; compare the affected path before and after and inspect whether the original confusion is resolved without moving it elsewhere. Inspect different states and relevant accessibility surfaces. Agent walkthrough is provisional evidence, not a human study. Return scenario decision and actual observations/limits.
+## 1. Walk it without your inside knowledge
 
-## At the point of need
+Choose a real goal, a person and a starting point. At each step look only at what is on the screen, and predict what they would do before you look at how it works. Ask:
 
-- Uncertain interaction model requires a prototype or discriminating test: [shared/experiment.md](../../shared/experiment.md). Observe the actual scenario
-- Need repeatable actual path/state/recovery walkthrough: [techniques/runtime-verification.md](../../techniques/runtime-verification.md). Drive actual interface; inspect relevant user-visible channel
-- Bounded visual hierarchy or feedback deficit causes scenario failure: [areas/creative/craft.md](../creative/craft.md). Refine actual artifact while preserving scenario
-- Bounded mechanism or feasibility issue affects interaction: [areas/engineering/design.md](../engineering/design.md). Return design constraint or option
-- Value premise rather than interface may be wrong; bounded question: [areas/product/PROCESS.md](../product/PROCESS.md). Ground assumption; substantial change transfers through work
-- Specific interaction/accessibility domain expertise missing: [shared/expertise.md](../../shared/expertise.md). Acquire applicable guidance
-- Claim requires additional accessibility, behavior or human evidence: [core/evidence.md](../../core/evidence.md). Obtain appropriate proof or state limits
-- Interaction hypothesis, material walkthrough result or unresolved human validation affects later work: `.combo/work/<work>/WORK.md`. Preserve actual scenario/evidence and provisional status in existing work
+- Would they know that they need to do this now?
+- Can they find the control?
+- Can they tell that it does what they want?
+- Can they see that it worked?
+
+You know where the button is. They do not. Knowing the code is not evidence that something is easy to find.
+
+## 2. Tell the failure as a story
+
+Wrong: "The flow takes too many clicks."
+Right: "After saving, the page looks the same as before, so she presses Save again and gets two bookings."
+
+Name what they saw or did not see, what they believed, and what it cost. Ask whether the difficulty is an accident, a protection or part of the point.
+
+Also try an error, an interruption, coming back later, and starting from somewhere else.
+
+## 3. Fix the cause
+
+It may be the order of things, the words, the feedback, the state or the whole idea of how it works. If two actions look alike, make them different instead of explaining them. Say what people must be able to do before choosing a component. Keep the character of the design.
+
+Then walk the same path again. Check that the confusion is gone and has not moved to the next step. Look at the other states, small screens, keyboard and screen reader use where they matter.
+
+Your walkthrough is a good guess, not a user study.
+
+## Open next if
+
+- You cannot tell which version is clearer: [experiment](../../shared/experiment.md). Return with both walked through.
+- You need to repeat the path on the running app: [runtime verification](../../techniques/runtime-verification.md). Return with what it showed.
+- They miss it because of how it looks: [craft](../creative/craft.md). Return with the screen fixed and the flow intact.
+- The system cannot support the flow: [design](../engineering/design.md). Return with what is possible.
+- Maybe nobody needs this at all: [product](../product/PROCESS.md). Return with that assumption checked.
+- You need specialist knowledge, such as accessibility: [expertise](../../shared/expertise.md). Return with the practice that applies.
+- You are about to say "users can do this": [evidence](../../core/evidence.md). Return with proof or the gap.
+- A person still has to judge it, or later work depends on it: keep the scenario and what you saw in `.combo/work/<work>/WORK.md`.

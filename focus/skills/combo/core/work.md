@@ -1,39 +1,43 @@
-# Work: coordinate meaningful results
+# Work: keep several parts moving toward one result
 
-Use for interdependent work, major focus transfer or invalidated premise. Recover requested delta (preserve, discover, create, improve, repair, retire), actual baseline, authority, valid results and frontier. Own scheduling, not local practice.
+**You are here because** parts wait on each other, the work will outlast this session, or something you relied on turned out wrong.
+**Bring back** the next piece you can finish and check, and what still stands in its way.
 
-## Recover and preserve
-The active objective is complete when its result is grounded. Select the first unfinished objective with established prerequisites. A required human answer ends dependent work for this turn; preserve the unresolved condition and resume only when it is answered or delegated.
+## 1. See what is true now
 
-- Frontier missing or stale → `.combo/work/<work>/WORK.md`: Read existing owner and reconcile actual state.
-- Costly interruption, focus transition or recovery → [continuity.md](../environment/continuity.md): Checkpoint and recover same work.
-- Work opens, retires or owner route changes → [project.md](../environment/project.md): Expose canonical route.
-- Substantial new work or material decision, dependency, fog, transfer, blocker or finish → `.combo/work/<work>/WORK.md`: Update same map; no routine action log.
+Compare what was asked with what exists. What already works and must stay? What is missing, broken or no longer needed? Check the real files, since a record can be out of date.
 
-Before costly commitment/loss, make substantial work discoverable. One compact record: destination/scope/authority, ready question and coarse remaining results, quality drivers, accepted pointers, hypotheses/rationale, dependencies, actual state/evidence/limits, next action and return point. Wayfinding extends same map. Patch settled material decisions at owners, keep open questions in work; replace resolved detail with gist/link. Split only for independent readers. No second design/wiki or transcript.
+If a work record exists, read it: `.combo/work/<work>/WORK.md` or the project's own tracker. Use one record per piece of work.
 
-## Choose the next result
-Select by dependencies, user priority, risk of wrong commitment, quality/information gain and cost. Which premise would waste downstream work if wrong? Which quality promise lacks a real result? Keep distant results coarse, ready ones precise. A coherent artifact, scenario, playable moment, grounded decision or behavioral slice beats easiest ticket. Do not divide coupled quality drivers by area/file count.
-- Quality drivers or approach ungrounded; or context interference costly → [focus.md](focus.md): Develop or refresh decision context.
-- Material scope, intent, freedom or authority unresolved → [intent.md](intent.md): Resolve choice or block dependent commitment.
-- Large evolving question space needs a map → [wayfinding.md](../shared/wayfinding.md): Return ready frontier and fog.
+## 2. Pick the next piece
 
-Resolve blocking premises before dependent commitment; reversible delegated probes and independent authorized work may proceed. Act directly or assign a scoped result to a known leaf without an area-map detour; receive it before choosing another. Use an area map when local method choice or progression needs guidance.
+Choose the piece that answers the most dangerous question first: which assumption, if wrong, would waste everything after it? Then consider what it unblocks, the user's priority and the cost.
 
-## Area maps (if local practice adds leverage)
-- Value, adoption or viability → [product/PROCESS.md](../areas/product/PROCESS.md): Ground next value decision.
-- Expression, identity or composition → [creative/PROCESS.md](../areas/creative/PROCESS.md): Develop expressive result.
-- Interaction or playable experience → [experience/PROCESS.md](../areas/experience/PROCESS.md): Develop scenario or playable result.
-- Software behavior or structure → [engineering/PROCESS.md](../areas/engineering/PROCESS.md): Realize technical result.
-- Factual question or grounded decision → [inquiry/PROCESS.md](../areas/inquiry/PROCESS.md): Investigate and synthesize evidence.
-- Understanding or transfer → [learning/PROCESS.md](../areas/learning/PROCESS.md): Teach or practice the concept.
+A good piece is something someone could look at: a screen that works, a moment that plays, a question answered, a behavior that holds. Describe the next piece precisely and leave the distant ones rough. Keep things together when they only make sense together, such as movement, sound and camera in one action.
 
-## Observe and reconcile
-- Material acceptance claim lacks proof → [evidence.md](evidence.md): Get missing claim-matching evidence.
-- Changed proposition may invalidate cross-document claims → [knowledge.md](../environment/knowledge.md): Trace actual consumers and reconcile within scope.
+A question only the user can answer stops everything that depends on it, including drafts. Keep going on parts that stay useful whatever the answer is.
 
-Inspect contribution to whole, using integrated evidence for coupled promises. Carry valid decisions, constraints, artifact refs and limits, not competing prior tasks. Reopen only affected results/evidence when premise changes; never rewrite intent to fit implementation. Stay with question for causal refinement; transfer only for new governing result/dependency. Repeated attempts without new evidence or improvement: diagnose, reframe or stop. Compose unmatched work locally, not new permanent workflow.
+## 3. Do it and look at the whole
 
-## Close
-- Scope satisfied, stop or no authorized progress → `Stop / report`: Report actual outcome, evidence and limits; no implied delivery.
-Respect hard stop and explicit grill/design boundaries. At authorized close distinguish satisfied, deferred, blocked and excluded obligations; retire active route only when durable findings and remaining obligations have recoverable owners or legitimate exclusions. Deferred pointer is not execution authority. Preserve history. Record unrelated knowledge issue only for concrete future value; no auto gardening/retro.
+Act directly, or open the file that fits the piece. Afterwards check how it affects the whole, not just the piece.
+
+When something you relied on turns out wrong, reopen only what depended on it. Keep the rest, with its evidence. Never rewrite what the user wanted to match what got built. If attempts repeat without new information, stop and use [diagnosis](../shared/diagnosis.md).
+
+## 4. Keep it recoverable
+
+Before a risky step, a long break or a change of focus, make sure a fresh session could continue. One compact record holds: the goal and its limits, what is decided (with links), open questions and what waits on them, what has been seen working, and the next action. Update it when one of those changes, not after every step. When something is finished, shorten it to a line and a link.
+
+## Finish
+
+Say what is done, what is postponed, what is blocked and what was ruled out. A postponed item is not permission to do it later without asking. Close the record only when nothing left in it needs an owner. Finished work is not published work.
+
+## Open next if
+
+- You can name only one approach, or cannot say what would make this good: [focus](focus.md). Return with the alternative you rejected and why.
+- The goal or the decider is unclear: [intent](intent.md). Return with what is settled and what to ask.
+- There are more open questions than you can hold at once: [wayfinding](../shared/wayfinding.md). Return with the one to answer next.
+- You are about to call a piece finished: [evidence](evidence.md). Return with what you saw.
+- A change may have made other documents wrong: [knowledge](../environment/knowledge.md). Return with those corrected.
+- You are resuming, or about to lose context: [continuity](../environment/continuity.md). Return with the verified state.
+- The work record is new, moved or finished: [project](../environment/project.md). Return with its link updated.
+- You need the approach for one kind of work: [engineering](../areas/engineering/PROCESS.md), [experience](../areas/experience/PROCESS.md), [creative](../areas/creative/PROCESS.md), [product](../areas/product/PROCESS.md), [inquiry](../areas/inquiry/PROCESS.md), [learning](../areas/learning/PROCESS.md).

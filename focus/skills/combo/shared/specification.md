@@ -1,18 +1,39 @@
-# Reviewable material design and contract
+# Specification: write down what was agreed
 
-Use when intended design needs a human-readable binding agreement or consequential amendment, not every exploration. Recover actual domain, accepted baseline, living draft, decisions, constraints, freedom and open hypotheses. Identify what would satisfy wording while missing purpose.
+**You are here because** the user wants a spec, the design is big enough that people must agree on it in writing, or an agreed spec has to change.
+**Bring back** a document the user can review, and the questions it still leaves open.
 
-Write the smallest connected intended model a future reader can reason from: purpose/experience, relevant actors or phenomena, responsibilities and relationships, required observable behavior, constraints, meaningful contrast/failure scenarios, dependencies and delegated freedom. Keep quality goals distinct from required observable consequences and suggested implementation. Explain load-bearing rationale and legitimate alternatives. Do not freeze an uncertain experiential hypothesis or prescribe mechanisms without need. Link related owners at the point their decision matters. State independent acceptance evidence or testing seams, including qualitative artifact/human judgment when appropriate; don't treat the design's own claims as proof.
+If the request was only for a spec, stop there. A finished spec is not permission to build.
 
-Develop the document as decisions crystallize. Patch canonical design rather than append a transcript. Keep binding requirements, guidance/examples, delegated choices and open assumptions distinguishable; draft changes separately from accepted baseline. Record actual scope/revision/authority; silence, commit and prototype do not constitute approval. Upon authorized supersession, reconcile changed binding propositions, affected scenarios/interfaces/consumers and unresolved impact; preserve unaffected authority. A critical gap blocks dependent build, not authorized exploration. Return reviewable contract/draft and limits; stop if spec-only.
+## 1. Gather
 
-## At the point of need
+Collect what was decided, what is only assumed, what was ruled out and what is free to choose. Read the current spec and the real system. Do not hide a gap under smooth writing.
 
-- Material human-owned intent or authority unresolved: [core/intent.md](../core/intent.md). Resolve bounded choice; if caller is intent, do not recurse on same question
-- Consequential mechanism missing: [areas/engineering/design.md](../areas/engineering/design.md). Return bounded mechanism design
-- Consequential scenario unresolved: [areas/experience/interaction.md](../areas/experience/interaction.md). Return bounded interaction decision
-- Consequential gameplay behavior unresolved: [areas/experience/gameplay.md](../areas/experience/gameplay.md). Return hypothesis or settled decision
-- Expressive direction gap changes contract: [areas/creative/direction.md](../areas/creative/direction.md). Return bounded direction
-- Feasibility or quality uncertain: [shared/experiment.md](experiment.md). Return actual evidence; hypothesis remains provisional
-- Consequential design accepted/authorized: `.combo/specs/ or existing canonical design/spec/GDD/Art Bible`. Write canonical binding scope, freedom and authority before dependent production
-- Authorized changed contract invalidates dependencies: [core/work.md](../core/work.md). Reconcile affected work; do not restart unaffected results
+## 2. Write for the person who has to agree
+
+Start with the picture: what this is for and what it is like to use. Then explain how the parts work together, what must always hold, what happens when things go wrong, and why the important choices were made. Examples and diagrams are welcome.
+
+Mark each point so nobody has to guess which it is: required, suggested, free to choose, or open. Describe the result people get, and name a technology only if it matters. If something can only be judged by trying it, say so instead of fixing a number. Say how someone will know that it was met, including where a person has to judge.
+
+## 3. Attack it
+
+Imagine a stranger building exactly what this says. Could two of them both follow it, and one produce something the user would reject? Find the sentence that allows it, then fix it or ask.
+
+Wrong: "Generate suitable terrain for settlements."
+Right: "A settlement site needs flat connected ground for 12 buildings, water within two minutes' walk and a road that can reach it. Elsewhere the shape is free."
+
+## 4. Keep it current
+
+Change the affected paragraph; do not add a log of the discussion. Keep proposals visibly apart from what is agreed. Only the user's acceptance makes it agreed; note who accepted which version. Silence, a commit or a prototype does not. When an agreed point changes, follow it to everything that relied on it and leave the rest alone.
+
+An open question stops the work that depends on it, not all work. Put the agreed spec in `.combo/specs/` or the project's own place before building on it.
+
+## Open next if
+
+- A decision belongs to the user, and that is not where you came from: [intent](../core/intent.md). Return with the answer or the question.
+- You cannot say how it would work: [design](../areas/engineering/design.md). Return with a mechanism.
+- You cannot say what a person does at some step: [interaction](../areas/experience/interaction.md). Return with that step decided.
+- A game rule or feel is unsettled: [gameplay](../areas/experience/gameplay.md). Return with a decision or something to playtest.
+- The look or voice would change the agreement: [direction](../areas/creative/direction.md). Return with the direction.
+- Nobody knows whether it is possible or good: [experiment](experiment.md). Return with what happened.
+- An agreed change affects work already under way: [work](../core/work.md). Return with the affected parts revised.

@@ -1,20 +1,41 @@
-# Intent: purpose, authority and freedom
+# Intent: find the choices that are not yours
 
-Recover latest request, accepted intent, exclusions, reality and delegated freedom. Contrast scenarios/interpretations that could satisfy wording but miss purpose. Conflict is a question, not authority to overwrite. Read before asking.
-- Existing intent affects decision → `.combo/specs/ or existing canonical design/spec/GDD/Art Bible`: Read accepted scope and revision.
+**You are here because** the outcome could go more than one way, or it is unclear who decides.
+**Bring back** what is settled, what you may decide, and what must be asked.
 
-## Resolve the right kind of question
-Shared intent is the active objective during substantial new or changed human-owned direction. Contrast concrete scenarios before selecting a solution. Accepted intent and delegated choices satisfy the applicable part. When a consequential human-owned answer is needed, ask and yield; independent discovery and explicitly provisional decision experiments may inform the answer.
+## 1. Recover what is already settled
 
-Investigate facts, test hypotheses, decide delegated choices. Ask one consequential human-owned choice directly with alternatives, recommendation and consequences; no repeat of settled decisions.
-- Factual uncertainty changes interpretation → [inquiry/PROCESS.md](../areas/inquiry/PROCESS.md): Ground evidence; no lookup questions to user.
-- Knowledge held by another stakeholder → [stakeholder.md](../shared/stakeholder.md): Obtain actual answer or gap.
-- Domain meaning/boundary changes intent → [domain-modeling.md](../shared/domain-modeling.md): Ground semantics and scenarios.
-- Structured human-owned frontier or explicit grill → [grilling.md](../shared/grilling.md): Obtain decisions or blocked dependencies.
-- Material reviewable binding design needed; not already a local spec call → [specification.md](../shared/specification.md): Prepare contract; no same-question recursion.
+Read the latest request, the accepted spec (`.combo/specs/` or the project's own design document), and what was ruled out. Do this before asking, so you never ask what was already answered.
 
-## Preserve authority
-Separate binding outcomes from inferred drivers, optional approaches and hypotheses. Describe intended observable behavior/perception without locking technology unnecessarily. Delegated creative choice is not human taste approval. Code, note, prototype or silence cannot establish approval. Retain accepted baseline until authorized supersession; incremental agreement is not whole-draft approval.
-- Material intent or freedom settled within authority → `.combo/specs/ or existing canonical design/spec/GDD/Art Bible`: Write canonical design before dependent work.
+Settled means the user said it, accepted it in a spec, or handed it to you ("you choose"). These do not settle anything: silence, the request to build, a prototype they have not commented on, existing code, or a note an AI wrote. Agreeing to one part is not agreeing to the whole.
 
-Keep open choices, prerequisites and useful rejected rationale in work. Unresolved choice blocks only dependent commitment. Return choice, scope and limits; stop at discovery/design-only boundary.
+If two sources disagree, that is a question. It is not permission to overwrite one of them.
+
+## 2. Walk through one real use
+
+Follow a person from start to finish. How do they get to it? What do they see first? Who else sees it? What happens next week, when the content changes, or when something goes wrong? Wherever two sensible stories split, you have found a choice.
+
+## 3. Sort each choice
+
+| It is about | So |
+|---|---|
+| A fact you can check | Look it up. [Inquiry](../areas/inquiry/PROCESS.md) if it takes real research |
+| How it works inside, with the same result for people | Decide it |
+| What people see, use, share, pay for or are stuck with | The user's. Go to step 4 |
+| Something only another person knows | [Stakeholder](../shared/stakeholder.md): return with their answer or the gap |
+| A word that people use in two senses | [Domain modeling](../shared/domain-modeling.md): return with one meaning and an example |
+
+## 4. Ask, or decide and say so
+
+Would a different answer mean redoing the work?
+
+- **Yes:** ask now, with your recommendation and what depends on it, and end the turn. With several linked questions, use [grilling](../shared/grilling.md). Until they answer, do only work that stays useful whichever way they go.
+- **No:** choose, continue, and mention it when you report.
+
+Making several options so they can compare is fine when words are not enough; use [experiment](../shared/experiment.md). Building the one you prefer is not a comparison.
+
+## 5. Write it down
+
+Put a settled decision in the spec before building on it. If it is large enough to need agreement as a document, use [specification](../shared/specification.md). State the result people should get and leave the technology open unless it matters. Keep open questions and useful rejected ideas in the work record, not in the spec. The old decision stands until someone with authority replaces it.
+
+Handing you a creative choice does not mean they will like the result. Show it to them.

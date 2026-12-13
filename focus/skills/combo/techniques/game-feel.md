@@ -1,7 +1,16 @@
-# Game feel: an actual controllable moment
+# Game feel: one moment of control
 
-Use when the main uncertainty is physicality, action feedback, responsiveness or support for player intention. Preserve experience pillars, intended challenge and actual rules. Start with a playable moment and contrasting inputs: what the player intends, when they act, how state/velocity/animation changes, when audiovisual feedback occurs, and what they can do next. Observe ordinary play at speed before inspecting timing traces. Identify where intention and perceived consequence diverge.
+**You are here because** an action feels weak, late, heavy or unfair, or players cannot do what they mean to.
+**Bring back** the cause, the tuned moment, and what only a human player can confirm.
 
-Separate three possible causes. **Tuning:** acceleration, braking, responsiveness, collision, action/recovery windows, control or physicality. **Amplification:** whether audiovisual feedback communicates impact, threat, consequence and state clearly. **Intention support:** whether the system permits intended actions, handles timing tolerance, input queues, targeting or recovery in a way consistent with challenge. These are alternatives, not a checklist; do not automatically make every action faster, easier or more exaggerated.
+1. **Choose one moment** and play it at full speed with two contrasting inputs, such as a tap and a hold. Before reading any numbers, notice: what did you mean to do, when did you act, what changed, when did you see and hear it, and what could you do next?
+2. **Find where intention and result separate.** There are three kinds of cause:
+   - **Tuning:** acceleration, braking, collision, how long an action takes and how long recovery lasts.
+   - **Feedback:** the action is right, but nobody can tell. Impact, danger or state is not shown clearly.
+   - **Support for intention:** the player meant the right thing, but a few milliseconds or pixels denied it. Consider input buffering, timing tolerance, targeting and recovery.
+3. **Change the smallest thing** that addresses that cause and compare it with a saved version.
+4. **Check the contrasting action too.** A faster dodge may make the attack pointless.
 
-Compare the smallest meaningful adjustment to baseline with relevant contrasting actions. Inspect actual state/input and perceptual response; if the intended decision is absent, revise gameplay rules/encounter instead of hiding the problem with effects. If visuals/audio are not faithful enough to evaluate the intended moment, ask for bounded craft; if mechanism is not real, use actual implementation. Distinguish measurable timing/behavior and model critique from human experience. Preserve useful parameters, prototype references and limits for caller; human enjoyment is not established without relevant human evidence.
+Faster, easier and louder are not automatically better. Weight, commitment and difficulty can be the point. If the choice itself is missing, return to the rules of the game; effects will only cover it up. If the visuals or the mechanism are too rough to judge, say what has to be better first.
+
+Keep the settings that worked. Timing can be measured. Enjoyment needs a person.

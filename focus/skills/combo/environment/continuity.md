@@ -1,17 +1,42 @@
-# Checkpoint, recover, interrupt, renew context
+# Continuity: pick up where the work really is
 
-Recover the active objective, its unmet completion condition and the parent return point. An unanswered choice remains open after interruption.
+**You are here because** you are resuming, context was compacted, you were interrupted, or you are about to lose context that would be costly to rebuild.
+**Bring back** the verified state and the next action, or a saved state someone else could continue from.
 
-Work lifecycle is independent of session lifecycle. Use for fresh/uncertain resumption, interruption, costly recovery or intentional context renewal. Respect latest authority; hard stop forbids checkpoint, cleanup and retro. A question is not cancellation; answer without silently abandoning work. Deferral retains the obligation; changed scope supersedes affected work only; pause permits a checkpoint only if authorized; cancel stops affected work; hard stop forbids all further actions. Recover actual root/branch/revision and uncertain effects before retry. Inspect staged, unstaged, untracked and pending operations; distinguish owned changes from others. Inspect uncertain side effects at destination; prefer idempotent target-state operations and block unsafe retry. Sudden context loss may be irrecoverable; no promise of lossless recovery or reliance on hooks. Read selected work, relevant accepted intent, current artifacts/evidence. Check that request really continues the work and that saved claims still apply. If valid, resume the actual ready question or known method directly, reading only its prerequisites, canonical decisions and evidence. For interrupted grilling, recover settled answers, current round and pending human-owned questions; do not silently treat unanswered questions as resolved. If actual premise/authority changed, reconcile affected frontier only.
+## Resuming
 
-Checkpoint meaningful loss: settled material decision, changed frontier/dependency, real discovery/evidence, important candidate, honest WIP before risk or costly interruption. Use the same work owner; preserve current question/method if any, actual state and refs, applicable constraints, load-bearing quality drivers, relevant domain relationships and decision rationale, provisional hypotheses, next action and optional caller return. Recover enough of the reason behind remaining work to avoid reconstructing a generic feature list; read linked context only as needed. For mapped discovery preserve settled-decision pointers, sharp open/blocked questions and dependencies, in-scope fog, exclusions and next ready question. Resume from that map, not a new interview; ask again only if authority changed or a material contradiction requires reconciliation. Link accepted intent/knowledge at owners, no transcript or per-action log. When recovering an effort, inspect the active-work shelf/native tracker if the owner is unknown; read the selected map and only relevant sections/primary evidence. A stale index, speculative note or completed checkbox does not prove current state or authority. Before a coherent handoff check that the next question can be followed from stable navigation or known active-work route without relying on this chat. Preserve best candidate and load-bearing rejected rationale where useful. Choose continue, compact or fresh context by actual reasoning value, recoverability, cost and host support. Do not assume ability to erase history; if unsupported keep concise refreshed focus. Portable handoff gives smallest recoverable bridge and recipient rechecks volatile state.
+A summary tells you where to look. It does not tell you what is true.
 
-## At the point of need
+1. Read the latest request. Is it really continuing this work? Did anything change: the goal, the limits, a "stop"?
+2. Read the work record and the parts of the accepted spec it points to. If you do not know which record, check the active-work list.
+3. Check reality: branch, staged, unstaged and untracked changes, running processes, and anything already sent or published. Separate your changes from other people's.
+4. If an action may or may not have happened, look at its destination before repeating it. Sending twice can be worse than not sending.
+5. Continue with the next open step and read only what it needs. Do not restart or re-ask what was settled.
 
-- Resume or uncertain work state: `.combo/work/<work>/WORK.md`. Read selected active record
-- Accepted scope matters to continuation: `.combo/specs/ or existing canonical design/spec/GDD/Art Bible`. Read actual authority and relevant binding intent
-- Resume or uncertain side effects: `Actual artifacts / tests / evidence / Git`. Inspect actual checkout/artifacts/runtime before retry
-- Meaningful transition/interruption and writing authorized: `.combo/work/<work>/WORK.md`. Write same recoverable work record, not second ledger
-- Owned coherent checkpoint valuable and authorized: [environment/git.md](git.md). Actual revision and recovery
-- Recovered question lacks load-bearing decision context or old context obstructs it: [core/focus.md](../core/focus.md). Refresh only missing decision context and resume known work
-- Scope, dependency or actual frontier changed materially: [core/work.md](../core/work.md). Selective reconciliation
+A question you asked and never got an answer to is still open. Silence, or a summary that skips it, is not an answer.
+
+## Saving
+
+Save when losing it would hurt: a decision was made, something real was discovered, a good candidate exists, or a risky step is next. Use the existing work record, and keep:
+
+- the goal, its limits, and why the remaining work is shaped this way
+- what is decided, with links, and what is still a guess
+- open questions, what waits on each, and what was ruled out
+- the actual state: branch, files, what was seen working, the best version so far
+- the next action, and what it returns to if it is part of something larger
+
+Skip the conversation and the step-by-step log. Check that someone with only the files could find the next step.
+
+## Interruptions
+
+- A question from the user is not a cancellation. Answer it, then continue.
+- "Later" keeps the task open. A changed request replaces only what it touches.
+- "Pause" allows a checkpoint if you may write. "Cancel" ends that work. "Stop" ends everything, with no checkpoint and no cleanup.
+
+Choose between continuing, compacting and a fresh session by what is worth keeping. A handoff to someone else should be the smallest note that lets them start, with a warning to recheck anything that moves.
+
+## Open next if
+
+- A clean set of your changes is worth a commit: [git](git.md). Return with the commit or the reason not to.
+- You have the state but no longer know why it matters: [focus](../core/focus.md). Return with what drives the next step.
+- The goal, scope or dependencies changed: [work](../core/work.md). Return with only the affected parts revised.

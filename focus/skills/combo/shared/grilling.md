@@ -1,18 +1,42 @@
-# Grilling: expose and resolve human-owned decision frontier
+# Grilling: get the decisions only the user can make
 
-Ask the ready consequential questions and yield for answers. Silence or a preferred reversible prototype cannot settle the choice; continue only independent authorized work while the dependency remains open.
+**You are here because** you are about to pick something the user will see, use, share or be stuck with, or they asked to be questioned hard.
+**Bring back** their answers, what those answers settle, and what is still open.
 
-Use explicitly when the user requests grilling, or when consequential human-owned choices need structured discovery. Do not wait for ambiguity to be obvious: start from destination, actual context, accepted intent, constraints and delegated freedom; fan out across the consequential decision space before deepening one branch. Read relevant project records and actual evidence first. Challenge wording with concrete contrasting scenarios, alternatives, consequences and dependencies. Facts are the agent's job; investigate rather than ask for lookup facts. Delegated choices are the agent's job within scope. Human preferences, approvals and consequential nondelegated tradeoffs must come from the actual human. Do not answer your own human-owned questions.
+## Prepare
 
-A frontier is the set of consequential unresolved questions whose prerequisites are settled. Ask a coherent round of independent human-owned questions, with a clear recommendation and why it matters; make the recommended answer easy to accept or reject. If an answer depends on another unanswered choice, wait until that prerequisite is resolved. Batch only when it reduces friction; a single important choice may stand alone. Recompute the frontier after each answer, including newly exposed branches, conflicts and changed dependencies. When the relevant domain language or relationships change, ground them at their canonical owner. Do not let the first plausible user answer silently resolve unrelated questions.
+Read the project's records and the real files first. Facts are your job, and so are choices they handed to you. Asking about either wastes their attention.
 
-For explicit grilling, stress-test the requested scope until no material unexplored branch remains that can be resolved now, summarize settled decisions and retained uncertainty, and obtain the user's confirmation of shared understanding before acting on the plan. If unknowns require a prototype or evidence, identify those explicitly instead of claiming closure. In normal execution use only the necessary human-owned frontier; resume independent authorized work and do not impose a separate approval gate on delegated decisions. Stop on user instruction. Persist actual settled material decisions as they occur at the existing design/spec owner within authority, or keep provisional choices in the current draft/work until confirmed. Patch affected paragraphs and scenarios, not just append a transcript or mark a question done. A changed domain meaning belongs at its canonical glossary/knowledge owner. Update dependent open questions in the same work record. Preserve unresolved frontier/dependencies if recovery matters; no chat transcript, no fabricated agreement. Return decision, scope, freedom, dependencies and remaining gap to the actual caller.
+Look across the whole decision before going deep on one branch. Use concrete contrasting situations, not abstract categories: "a customer cancels an hour before" finds more than "what is the cancellation policy?"
 
-## At the point of need
+## Ask
 
-- Existing project terms, decisions or evidence may answer or constrain questions: [environment/knowledge.md](../environment/knowledge.md). Read relevant owner and actual evidence before asking
-- A term or relationship is ambiguous, changed or conflicts with project reality: [shared/domain-modeling.md](domain-modeling.md). Ground meaning and preserve agreed semantics
-- A frontier question depends on facts the agent can investigate: [areas/inquiry/PROCESS.md](../areas/inquiry/PROCESS.md). Obtain evidence; do not ask user to provide lookup facts
-- Human-owned choice requires an actual comparison or prototype to be meaningful: [shared/experiment.md](experiment.md). Produce faithful bounded evidence; return for real human decision
-- Material human-owned decision actually settled within authority: `.combo/specs/ or existing canonical design/spec/GDD/Art Bible`. Write canonical intent/decision owner, not an inferred approval
-- Unresolved frontier or significant answer costly to reconstruct: `.combo/work/<work>/WORK.md`. Update existing work map, dependency/status and canonical pointer
+- Ask only what can be answered now. If one question depends on another, ask the first and wait.
+- Ask up to three independent questions at a time. One important question can stand alone.
+- For each one give: the choice in plain words, your recommendation and why, and what it decides. Make "yes, go with that" a complete answer, and make it easy to say no.
+- End the turn. Do not answer your own question, and do not build the preferred option while you wait. Work that stays useful either way may continue.
+
+Wrong: "I went with email login for now, let me know if you'd prefer something else."
+Right: "Do customers need an account, or just a link? I'd use a link; fewer people drop out. It decides what we store about them."
+
+## After each answer
+
+Work out what it settles, what it rules out and what new question it opens. One answer settles only its own question. If an answer changes the meaning of a project term, update that term where it is defined.
+
+Record real decisions as they happen, in the spec if they are settled and in the work record if they are provisional. Change the affected paragraph; do not paste the conversation.
+
+Stop asking when the remaining choices are yours, or when a different answer would no longer change the work.
+
+## When they asked to be grilled
+
+Keep going until no open branch can be resolved now. Then summarize what is decided and what stays uncertain, and get their confirmation before acting on it. If something can only be settled by trying it, say so instead of claiming it is closed.
+
+In ordinary work, skip that confirmation. Ask what is needed and carry on.
+
+## Open next if
+
+- A project record may already hold the answer: [knowledge](../environment/knowledge.md). Return with what it says.
+- A term means different things to different people: [domain modeling](domain-modeling.md). Return with one meaning and an example.
+- The question turns on a fact: [inquiry](../areas/inquiry/PROCESS.md). Return with the fact and its source.
+- They cannot choose without seeing it: [experiment](experiment.md). Return with real options for them to judge.
+- The open questions would be costly to rebuild later: save them, with what depends on each, in `.combo/work/<work>/WORK.md`.

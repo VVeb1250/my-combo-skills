@@ -1,17 +1,37 @@
-# Player fantasy, dynamics, choices, game feel
+# Gameplay: is it worth playing?
 
-Start with intended player fantasy, experience and actual play, not feature count. Work at the scale of the question: session, core loop, encounter or moment. Identify meaningful decisions, rules, dynamics, incentives, feedback, counterplay, learning and emergent interactions. Translate intended experience into a playable hypothesis: what situation the player encounters, what they can perceive and decide, what rules change as a result, and why the resulting dynamics could support the intended experience. Trace one real cycle from intention through action to state and feedback. Ask whether a trivial or dominant strategy erases the intended choice, whether another strategy has a meaningful cost, and whether failure teaches something actionable. Use only the questions relevant to the game. Technical correctness alone is not fun. For game feel consider input response and tuning, feedback/juicing, and streamlining player intention; choose based on desired weight, clarity and challenge, not generic polish.
+**You are here because** the question is about choices, balance, challenge or how play feels.
+**Bring back** what happened in play, what it means for the rules, and what a human player still has to confirm.
 
-Use the smallest playable probe with enough fidelity to answer the question. Establish a specific contrasting play situation before tuning: e.g. committing to an attack versus deliberately holding position, or responding to a fast versus slow enemy. Tune an identifiable cause and observe the resulting timing, decisions and feedback, not only whether the game runs. Preserve a baseline and compare real play rather than stacking arbitrary changes. If a simulated trace can answer a balance question, use it; if the question is embodied feel, a real controllable moment is essential. Some experience questions need motion/audio/visual feedback, others need simulation or paper rules. Observe actual behavior across relevant contrasting cases and sessions; inspect unintended dynamics such as runaway feedback or shallow choices. If inputs and feedback work but the intended behavior still does not arise, reconsider the rule, incentive or encounter arrangement rather than adding effects. Adapt the hypothesis or tune within delegated ranges; do not change binding experience pillars without authority. Preserve best candidate and evidence. Automated play may reveal behavior or reachability, not enjoyment. Return playable finding, settled decision or hypothesis with limits; human playtest remains pending when absent.
+## 1. Say what the player gets
 
-## At the point of need
+Who do they get to be, and what is the moment they came for? Choose the scale of the question: a whole session, the core loop, one encounter or one second of control. The fixed pillars of the game belong to the user.
 
-- Dynamics, economy, balance or feel hypothesis needs empirical playable probe: [shared/experiment.md](../../shared/experiment.md). Observe real play or simulation; interpret here
-- Bounded mechanism feasibility blocks probe: [areas/engineering/design.md](../engineering/design.md). Return mechanism or constraints
-- Minimal actual playable implementation needed and authorized: [areas/engineering/implementation.md](../engineering/implementation.md). Create faithful probe, not production by default
-- Visual/audio/motion craft required for faithful feel or readability: [areas/creative/craft.md](../creative/craft.md). Refine feedback, then return to gameplay question
-- Specialist game/domain practice missing: [shared/expertise.md](../../shared/expertise.md). Find applicable knowledge, not a generic mechanic list
-- Changing binding pillars or consequential human-owned tradeoff: [core/intent.md](../../core/intent.md). Resolve scope and authority
-- Actual play or behavior claim needs scoped evidence: [core/evidence.md](../../core/evidence.md). Distinguish simulation, playthrough and human enjoyment
-- Playable hypothesis, tuning observation or meaningful candidate affects future play/design decisions: `.combo/work/<work>/WORK.md`. Preserve actual prototype, accepted pillars pointer, conditions and unresolved judgment
-- The playable question specifically concerns responsiveness, physicality, feedback or intention support: [techniques/game-feel.md](../../techniques/game-feel.md). Isolate and tune actual feel-related cause; return to gameplay
+Write it as something that could turn out false: "When ammunition is low, the player has to choose between holding the bridge and saving the squad." Then trace one cycle: what they see, decide and do, what changes, and what they learn.
+
+## 2. Look for the ways it goes flat
+
+- One option is always best, so there is no choice.
+- The other option costs nothing, so the choice has no weight.
+- Losing teaches nothing they can use.
+- Winning makes winning easier until the rest does not matter.
+
+## 3. Play the smallest version that can answer
+
+Balance may need only numbers or a simulation. Feel needs a real moment under your control, with the motion and sound that carry it. Choose two contrasting situations before tuning, such as a patient attacker and a rushing one.
+
+Change one cause at a time against a saved version. Watch what players do, not only whether it runs. If the controls respond and the feedback is clear but the choice still does not appear, change the rule, the reward or the encounter. Effects cannot rescue a decision that is not there.
+
+An automatic run shows what is possible and what can be reached. It does not show that it is fun. Keep the best version and the reason it won.
+
+## Open next if
+
+- You need to try a rule, an economy or a tuning idea: [experiment](../../shared/experiment.md). Return with what play or simulation showed.
+- It feels heavy, late, weak or unfair to control: [game feel](../../techniques/game-feel.md). Return with the cause tuned.
+- You do not know how to build the mechanism: [design](../engineering/design.md). Return with what is possible.
+- You need a playable version: [implementation](../engineering/implementation.md). Return with a prototype, not the product.
+- Poor visuals or sound hide the answer: [craft](../creative/craft.md). Return with feedback that can be read.
+- Experienced designers would know this problem: [expertise](../../shared/expertise.md). Return with the practice, not a list of mechanics.
+- It would change a pillar of the game: [intent](../../core/intent.md). Return with the user's decision.
+- You are about to say "it plays well": [evidence](../../core/evidence.md). Return with simulation, playthrough and human enjoyment kept apart.
+- A tuning result or open question matters later: keep the build, conditions and what you saw in `.combo/work/<work>/WORK.md`.

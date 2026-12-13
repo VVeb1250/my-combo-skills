@@ -1,18 +1,39 @@
-# Brownfield onboarding
+# Onboarding: get to know an existing project
 
-Use for an explicit request to onboard an existing project. A minimal index alone does not establish onboarding. For routine work, use [project navigation](project.md) at the depth needed for the task. If already onboarded, repair affected routes through [knowledge I/O](knowledge.md) and [gardening](../areas/engineering/gardening.md). Respect read-only scope and stop at onboarding.
+**You are here because** the user asked to onboard an existing project.
+**Bring back** a project that a newcomer can navigate, and the questions that are still open.
 
-## Explore and synthesize
+For ordinary work in the project, [project](project.md) is enough. If it was onboarded before, repair the wrong parts with [knowledge](knowledge.md) or [gardening](../areas/engineering/gardening.md) instead of starting over. An index file alone does not mean a project is onboarded. Change no product code, dependencies or deployments, and stop when onboarding is done.
 
-Ground the repo root, worktree, scope and existing owners. Follow requirements, specs, trackers, representative code and data paths, callers, tests and relevant history. Build a working model of intended outcomes, constraints, actual mechanisms and ownership, load-bearing rationale, active direction and verification routes. Distinguish accepted intent, observed behavior, evidence, proposals and unknowns. Probe beyond summaries where evidence is thin or contradictory. Challenge the model against representative future changes and contrary evidence.
+## 1. Explore
 
-## Resolve consequential gaps
+Confirm the root, what you may write, and which documents already exist. Read the requirements, trackers, representative code and data paths, tests, and the history that explains them. Build a picture of:
 
-Use [focus](../core/focus.md) for uncertainties that could change a representative future decision. Investigate repository-answerable facts and resolve delegated technical choices. Use [experiment](../shared/experiment.md) when observation would settle a consequential hypothesis. If a human-owned choice remains after investigation, use [intent](../core/intent.md) and [grilling](../shared/grilling.md) to present concrete alternatives and incorporate the answer. Use [wayfinding](../shared/wayfinding.md) when dependent questions exceed useful working context. Record deferred or owner-unavailable decisions at the appropriate owner and block only dependent conclusions.
+- what it is for and what must not break
+- how it really works and which part owns what
+- why the surprising parts are the way they are
+- where it is heading, and how people check that it works
 
-## Establish and validate routes
+Keep five things apart: agreed, observed, proven, proposed and unknown. Old code shows what exists, not what anyone wanted.
 
-When authorized to write, use [project navigation](project.md) and [knowledge I/O](knowledge.md) to connect canonical owners, capture grounded relationships and persist confirmed intent at its contract. Keep existing generated index and document ownership intact. Add work and verification pointers only where they support future decisions. Preserve product code, dependencies, deployments and shared state.
+Then test your picture. Choose two or three changes someone is likely to make next. Could you say where they go and what they would break? Look for evidence that you are wrong.
 
-From the entry available to a cold reader, trace representative questions about mechanism ownership, intended constraints versus observed behavior, cross-domain changes and faithful verification back to primary evidence. Check correctness, visibility of uncertainty and reading cost. Repair misleading routes within scope and repeat the affected checks. Report what changed, any untested paths and unresolved decisions. If material gaps prevent safe future work, leave onboarding open.
+## 2. Close the gaps that matter
 
+- The answer is in the repository: find it.
+- You do not know what matters here: [focus](../core/focus.md). Return with what drives the next decisions.
+- Trying it would settle it: [experiment](../shared/experiment.md). Return with what happened.
+- Only the user knows: [intent](../core/intent.md) to sort the choices, then [grilling](../shared/grilling.md) to ask with concrete alternatives. Return with their answers.
+- The questions are too many and tangled: [wayfinding](../shared/wayfinding.md). Return with the next one.
+
+Record a postponed question where it belongs. It blocks only what depends on it.
+
+## 3. Leave signposts
+
+If you may write, use [project](project.md) and [knowledge](knowledge.md) to link the existing documents, record the relationships you confirmed, and put confirmed decisions in the spec. Keep generated files and existing owners as they are. Add only what a later decision would need.
+
+## 4. Test it cold
+
+Start from the index as someone who was not here. Try to answer: which part owns this behavior? Is this a rule or just how it happens to work? What else changes if I touch this? How do I check it properly? Follow each answer to its real source, and fix the signposts that mislead.
+
+Report what you changed, what you could not check, and what is undecided. If a gap would make future work unsafe, say that onboarding is not finished.

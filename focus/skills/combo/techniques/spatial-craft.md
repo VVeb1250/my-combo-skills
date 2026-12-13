@@ -1,7 +1,12 @@
-# Spatial craft: forms and environment
+# Spatial craft: form, space and light
 
-Use when 3D forms, scenes, environments, product shapes or spatial relationships carry expressive quality. Ground actual subject, spatial function, scale, medium and intended view/interaction. Start from a coarse actual blockout: major masses, silhouette, relative scale, negative spaces, circulation, depth and framing. Do not detail surfaces before the important spatial relations are visible. For a specific shot distinguish composition for that camera from a navigable/physical object that must work from other views.
+**You are here because** a 3D form, scene, environment or product has to carry meaning or feeling.
+**Bring back** the actual scene from the views that matter, what changed and why it reads better.
 
-Observe neutral material, silhouette or value/massing views when they clarify form; compare actual camera, focal length, lighting, material and detail at intended scale afterward. Inspect multiple relevant viewpoints, movement paths or scales when the artifact must hold up beyond a single view. For a natural environment examine relationships between large landforms, human access and local details; do not use noise/detail to mask a weak macro form. Ground structural or domain realism using applicable expertise rather than visual plausibility alone.
+1. **Know how it will be met.** One fixed camera, walking through it, or held in the hand? What is its purpose and true scale? A shot only has to work from its camera. A place has to work from everywhere people go.
+2. **Block it out roughly:** the big masses, the outline, relative sizes, empty space, paths and depth. Do not add surface detail until these work. Noise and texture can hide a weak form for a moment, not repair it.
+3. **Look at it plain:** one grey material, the silhouette, light and dark only. Then look through the real camera with the real lens, light and materials.
+4. **For natural places,** start with how the land was shaped, then how people reach it, then the small things. Learn how the real thing forms instead of trusting what seems plausible.
+5. **Change the cause:** a spatial relation, a form, the direction or contrast of light, how materials separate, how dense the detail is. Compare before and after from the same view.
 
-Adjust the responsible spatial relation, form, light direction/contrast, material separation or detail density; compare actual before/after. Respect geometry, function, collision or manufacturability when binding; those require separate appropriate evidence. Return actual artifact/views and scoped craft finding. No mandatory realism or decorative detail.
+Respect function, collision and whether it can be made, and check those separately. Realism is a choice, not a duty.

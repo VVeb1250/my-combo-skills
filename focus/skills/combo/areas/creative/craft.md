@@ -1,19 +1,38 @@
-# Realize and refine medium-specific quality
+# Craft: make it better where people will feel it
 
-Recover intended expression, actual artifact and scope. Perceive at the scale/state/view that reveals the quality problem before reading implementation detail for aesthetic critique. For text inspect argument, structure, cadence and voice; for visual work inspect whole and detail; for motion/playback inspect actual sequence, weight, timing and feedback; for documents render pagination; for UI inspect relevant states/viewports. Keep native editable artifact/source when required.
+**You are here because** the idea and the arrangement are settled, and the actual piece has to be made or improved.
+**Bring back** the real artifact, what changed and why it is better, and what you could not judge.
 
-Start from an actual artifact or create the next intended slice if none exists. In critique, describe a visible/audible/readable fact at a named location or moment, its effect on the intended audience experience, and a plausible cause. A claim like 'needs more polish' is not actionable. Locate the dominant quality deficit: direction, whole relationships, local execution, medium limitation or functional interaction. Describe observed evidence, consequence, plausible cause and proportionate intervention; do not score yourself or blindly apply a design checklist. Choose an intervention that changes the perceived cause; e.g. change relative emphasis and spacing before adding decorative borders, or alter timing and trajectory before adding effects. Inspect the actual result in the same conditions and a relevant contrasting condition. If the predicted improvement did not occur, reconsider the cause rather than layering another embellishment. Use medium-specific practice and tools to change the real artifact. Compare after change with prior candidate and intended experience. Preserve stronger decisions; revert regressions when authorized. When no artifact exists, realize the direction with appropriate tools and inspect a representative actual slice before scaling uncertain treatments. Avoid endless polish and do not redesign a sound concept because execution is rough. If faithful observation is impossible, state the gap.
+If nothing exists yet, make one representative part first and look at it before treating the rest the same way.
 
-## At the point of need
+## 1. Experience it before reading how it is built
 
-- Whole relationships or hierarchy cause the deficit: [areas/creative/composition.md](composition.md). Correct whole before detail; return when useful
-- Actual evidence undermines expressive thesis: [areas/creative/direction.md](direction.md). Reframe only affected direction
-- Specific craft or critique knowledge is missing beyond an available directly linked technique: [shared/expertise.md](../../shared/expertise.md). Find applicable expert practice, not generic design advice
-- Cannot create or perceive actual artifact faithfully: [shared/capability.md](../../shared/capability.md). Acquire native tool or faithful observation
-- Bounded interaction/discoverability issue blocks expressive result: [areas/experience/interaction.md](../experience/interaction.md). Return actual scenario finding
-- Bounded working mechanism is necessary for current artifact/probe and authorized: [areas/engineering/implementation.md](../engineering/implementation.md). Implement and observe real behavior; return to craft
-- Required visual parity, functional or human claim lacks evidence: [core/evidence.md](../../core/evidence.md). Obtain scoped proof or state limit
-- Consequential craft comparison or artifact observation is needed for later acceptance: `Actual artifacts / tests / evidence / Git`. Preserve actual render/playback/revision and scoped limits; no synthetic score
-- Type, grouping, hierarchy or layout treatment is the dominant 2D craft problem: [techniques/visual-layout.md](../../techniques/visual-layout.md). Improve the actual visual relation, compare at relevant scale
-- Motion, editing, feedback timing or sequence is the dominant craft problem: [techniques/temporal-craft.md](../../techniques/temporal-craft.md). Inspect actual playback and refine the responsible temporal relation
-- Form, material, lighting or spatial composition is the dominant craft problem: [techniques/spatial-craft.md](../../techniques/spatial-craft.md). Inspect relevant actual views and refine spatial relations
+See the page, play the motion at full speed, read the text aloud, turn the printed pages. Look at the whole and then close up, in the states and sizes that people will meet.
+
+## 2. Say exactly what is wrong
+
+Wrong: "It needs more polish."
+Right: "The price and the old price are the same size, so the discount is not noticed. Making the old price smaller and lighter would fix it."
+
+Name the place or moment, its effect on the audience and the likely cause. Then find the biggest problem. It may be the direction, the arrangement, the execution, the medium, or how the thing works.
+
+## 3. Change the cause
+
+Fix emphasis and spacing before adding borders. Fix timing and path before adding effects. Make the change in the real artifact and look again under the same conditions, and once under different ones.
+
+If it did not improve, your idea of the cause was wrong. Undo it and look again. Another layer of decoration on top is the tempting mistake.
+
+Keep the strongest version and what already worked. Stop when the next change would not be noticed. Keep the editable source where it is needed. If you cannot see or hear it properly, say so.
+
+## Open next if
+
+- The parts are fine, but the whole does not hold: [composition](composition.md). Return with the arrangement fixed.
+- The piece shows that the idea itself is wrong: [direction](direction.md). Return with the idea adjusted.
+- The problem is type, grouping or layout: [visual layout](../../techniques/visual-layout.md). Return with that relationship fixed.
+- The problem is motion, editing or timing: [temporal craft](../../techniques/temporal-craft.md). Return with it played back.
+- The problem is form, light, material or space: [spatial craft](../../techniques/spatial-craft.md). Return with the views compared.
+- You know that it is weak but not what an expert would do: [expertise](../../shared/expertise.md). Return with a practice to try.
+- You cannot make it or see it properly: [capability](../../shared/capability.md). Return with a way.
+- People cannot find or understand something: [interaction](../experience/interaction.md). Return with that step fixed.
+- It needs something that really works behind it: [implementation](../engineering/implementation.md). Return with it running.
+- You are about to say "it matches the reference": [evidence](../../core/evidence.md). Return with a fair comparison, and keep the renders that later approval relies on.

@@ -1,29 +1,43 @@
-# Runtime verification capability
+# Runtime verification: drive the real thing and watch
 
-Use when a consequential claim needs repeatable driving and observing of the actual product surface and existing checks do not suffice, or when maintaining a project's existing runtime harness. For a reusable harness, the deliverable is a faithful capability, not a generic launcher or an assertion that a test count proves the user experience. For a scoped observation, return actual evidence to the caller; do not create a harness by default. For a single simple check use the native surface directly if cheaper. A DOM or accessibility tree can establish semantics, not visual discoverability. An agent walkthrough is not human experience evidence. Preserve independent expectations and the caller's claim scope.
+**You are here because** a claim can only be settled by using the running product, or the project's way of doing that needs upkeep.
+**Bring back** what you did, what happened and under which conditions. Bring back a reusable routine only if one was needed.
 
-## Discover the real surface
+For one simple check, just use the product. Build a routine only when it will be repeated. Page structure shows that something exists, not that people can see it. Your own walkthrough is not a user's experience.
 
-Interview the repository: user-facing routes/commands/API/library/mobile/desktop surfaces, actual documented launch/build path, environment and auth prerequisites, seed/migrations/readiness, existing control/test harness, observable effects and safe isolation. Prefer native scripts and stable handles (real route, ARIA label, command, selector, public API) to coordinates or private setters. Determine whether instances share data, ports or profiles; isolate if possible, never double-drive a shared instance unsafely. Only ask human for a material access/experience decision the system cannot supply. Establish a usable baseline; if it cannot run, diagnose within scope or report why the capability is unverified. Mark temporary scaffolding and its cleanup; never hide a product dependency with a fake test path.
+## 1. Find the real way in
 
-## Expose a usable control loop
+Read how the project is started and used: pages, commands, API, screens, accounts, sample data, existing test tools. Prefer stable handles, such as addresses, labels and commands, over screen coordinates or internal setters. Check whether copies share data or ports, and never drive a shared one from two places. If it will not start, find out why or say that it could not be checked.
 
-A reusable capability documents only the actual relevant steps and exact invocations; skip unnecessary server phases for short-lived commands. Each section has an observable purpose:
-- **Feature map:** identify user-facing behavior, subfeatures/entry paths, actual source owner, prerequisites/gotchas, how to drive, expected observable result and side effects, coverage/limits. Start with consequential features; expand affected consumers over time. Keep it near the domain/capability owner; link existing feature maps rather than create a duplicate directory. One convenient route does not cover other required routes.
-- **Launch:** use actual build/run command, version, seed/data and isolation. Confirm usable readiness (not just process alive or port open). For a short-lived CLI build once where useful and drive isolated invocations.
-- **Doctor:** cheap read-only check of instance identity/ownership, correct build, readiness and relevant auth or state. Use before first drive, fresh sessions as needed, and after surprising or failed behavior; reset/relaunch a wedged instance rather than hope.
-- **Drive:** exercise the real intended public path with controlled inputs and stable handles. Mocks only at appropriate external boundaries and declare their limits. Verify dry-run/test-mode side effects rather than trusting names; avoid unintended network or production effects.
-- **Observe/evidence:** capture action, actual resulting state, relevant failure/exit signals and side effects (including persistence or data changes where claimed). Distinguish visible result from behavior, proxy from matching surface. Link applicable revision, inputs, conditions and limitations. Preserve evidence outside disposable runtime scratch when needed.
-- **Cleanup:** tear down only owned resources and residue, including failed attempts; use actual instance identifiers not broad process names. Keep required evidence intact and confirm it remains accessible. Respect hard stop; do not execute further cleanup after it. Document executable helper invocations, preconditions and fallback.
+## 2. The loop
 
-Run the generated loop end-to-end on a representative real feature before calling it validated: launch/doctor if relevant, drive, observe independent expected result (and discriminating failure path where consequential), cleanup, check evidence survival. Correct failed iterations and re-drive what changed; do not treat one feature as proof of all features. If tested only in a stand-in environment, state differences and target claims that remain unverified. Use it for the parent task after validation.
+Use the parts you need.
 
-## Maintain a live feature map
+1. **Map.** For each feature: what people do, which code owns it, how to get there, what should happen and what else changes. Start with what matters most. One working route does not cover the others.
+2. **Launch.** Use the real build and start command, with known data. An open port does not mean it is ready to use.
+3. **Doctor.** A quick read-only check: is this the right copy, the right build, ready and logged in? Run it before the first drive and after anything strange. Restart a stuck copy instead of hoping.
+4. **Drive.** Follow the public path with known inputs. Replace only outside services, and say that you did. Check that "test mode" really has no outside effects.
+5. **Observe.** Record the action, the result on screen, errors, and what was saved or sent. Keep evidence outside the temporary folders.
+6. **Clean up.** Stop only what you started, by its own identifier, and check that the evidence is still there. After "stop", do not even clean up.
 
-For scoped change, inspect changed interfaces/consumers and map entries; re-drive affected claims. For an explicitly requested whole-map audit: reconcile index with actual feature files/owners and recently changed real surfaces; derive source-grounded recipes for each feature; merge overlapping recipes into economical compatible states; exercise each mapped feature on its actual surface (or mark precisely unreachable with missing prerequisite and route attempted). Do not substitute source review for live evidence. Serialize driving of genuinely shared state or isolate independent actors; single agent by default. Doctor after unexpected behavior; preserve evidence and clean owned residue after each failed iteration where permitted. Re-drive any harness repair before declaring it verified.
+Run the whole loop on one real feature, including a case that should fail, before relying on it. Fix it and run it again. One feature working does not prove the rest. If you tested a stand-in, say how it differs. Write down the exact commands that worked, what they need and what to do when they fail. Then go back and use it for the claim that brought you here.
 
-Triage discrepancies: doc drift → correct description; harness gap → repair capability; real product regression → report or route to product owner only with repair authority. Audit-only requests do not authorize product or capability edits. Keep source and live coverage honest: clean, changed or blocked/partial, including unreachable prerequisites and untested surfaces. No required PR, whole-map audit every task, fixed cadence or new framework. Return result and limitations to the actual caller.
+## 3. Keeping a map current
 
-## At the point of need
+For an ordinary change, drive only what the change could affect.
 
-- Runtime needs a missing operation or faithful fallback beyond this method: [shared/capability.md](../shared/capability.md). Supply the missing operation or precise limit; do not re-enter same runtime question
+For a full audit that the user asked for, compare the map with the real features, drive every one, and mark what could not be reached and why. Reading the code does not count as driving it. Drive shared copies one at a time.
+
+When the map and the product disagree, decide which is wrong:
+
+- The description is old: correct it.
+- The routine is broken: repair it and drive it again.
+- The product is broken: report it. Fix it only if that was asked.
+
+If only an audit was asked for, report all three and change nothing.
+
+Report each feature as working, changed, or blocked with the reason.
+
+## Open next if
+
+- You are missing a way to control or see something: [capability](../shared/capability.md). Return with that one action, and do not start this over.

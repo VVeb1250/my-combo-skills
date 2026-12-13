@@ -1,21 +1,47 @@
-# Claim-matching evidence, review, local/integrated acceptance
+# Evidence: know that it is true before saying so
 
-For review and assurance, establish the status of each material claim. Distinguish supported, partial, blocked and unverified. Missing required human judgment or evidence leaves that acceptance open; findings may still complete a scoped review.
+**You are here because** you are about to say something works, or you were asked to review or verify.
+**Bring back** what you saw, under what conditions, and what is still unverified.
 
-Start with the precise claim and requested scope, actual subject/revision, binding requirements and applicable prior evidence. Distinguish mechanism correctness, integrated outcome, fidelity, human experience and acceptance. Reuse evidence only when subject, inputs, dependencies, environment and observation remain applicable. Inspect the real artifact rather than a completion report.
+## 1. Write the claim down
 
-Choose the cheapest faithful surface that can falsify the claim. For consequential input-dependent behavior use independent expectations and contrasting cases; a build, favorable seed or proxy score is not proof. Inspect actual UI state/persistence, relevant viewports, renders, playback, playable sessions, domain outcomes or primary evidence as appropriate. Separate observed fact, inference, model judgment and human validation. For required visual parity capture baseline under comparable framing/fonts/state/time; use meaningful tolerances; check interaction independently. Never impose pixel parity on open-ended art. If evidence cannot be obtained, report exact limits, not a pass.
+"It works" is too vague to check. "A customer who books on a phone gets a confirmation, and the slot disappears for others" can be checked. Note which version of the files you are judging and what the user required.
 
-For experiential or open-quality claims, observe integrated work through the recipient's relevant experience: play, interaction, playback, reading or use. Inspect the relationships producing the intended effect, not separate passing components alone. Describe what happens, what undermines quality, and whether the plausible cause is an incorrect quality assumption, missing domain knowledge, inadequate operation, weak relationships or faulty mechanism. Return causal uncertainty to the caller; refocus or compare an intervention only within authorized work. Treat failed checks as evidence. Determine whether actual implementation, underlying decision or verifier is wrong; never suppress valid safeguards or make tests agree with broken behavior. Report concrete reachable case, affected owner, consequence and evidence strength. Return claim-scoped findings to the actual caller. Read-only never authorizes repair. Integrate only claims affected by changes. Record material evidence and applicability where future decisions need it.
+These are different claims, and one does not prove another: the code path is right, the whole thing works together, it matches what was asked, people find it good, the user accepts it.
 
-## At the point of need
+## 2. Try to prove it wrong
 
-- Claim needs actual revision, artifact, result or prior evidence: `Actual artifacts / tests / evidence / Git`. Read primary state and applicable evidence
-- Repeatable real user path/state observation needed: [techniques/runtime-verification.md](../techniques/runtime-verification.md). Use actual runtime; return observations and limits
-- Spatial geometry/contact/motion is consequential: [techniques/spatial-verification.md](../techniques/spatial-verification.md). Inspect actual spatial surfaces and contrast cases
-- Invariant needs proof beyond examples: [techniques/formal-verification.md](../techniques/formal-verification.md). Scoped proof; model assumptions not runtime proof
-- Measured performance/cost comparison matters: [techniques/benchmark.md](../techniques/benchmark.md). Comparable measurement
-- Evaluation metric, leakage or comparison validity uncertain: [techniques/evaluation-validity.md](../techniques/evaluation-validity.md). Establish valid evaluation design
-- Required surface is unavailable or costly to observe faithfully: [shared/capability.md](../shared/capability.md). Acquire actual observation capability
-- Unexplained contradiction needs causal finding: [shared/diagnosis.md](../shared/diagnosis.md). Return cause/limits; authorized owner repairs
-- Consequential new evidence needed later: `Actual artifacts / tests / evidence / Git`. Preserve claim, subject/revision, conditions, actual observation and limits
+Pick the cheapest check that could actually fail if the claim is false.
+
+- Look at the thing itself, not at a report that says it is finished.
+- Use the real thing: the page in a browser, the saved data after a restart, the rendered document, the played-back motion, the game being played. A build, a screenshot or a passing score only proves itself.
+- Include a case the work was not built around: another input, an empty state, a second user, a small screen, an error.
+- Decide what you expect from the requirement, not from the code you are testing.
+- For quality you can only experience, go through it as its audience would. Describe what happened at a specific moment, what weakened it and the likely cause.
+
+Earlier evidence still counts if nothing it depends on has changed.
+
+For a visual match, capture the original first, then compare under the same framing, fonts, state and time, with a sensible tolerance. Check interaction separately. Do not demand a pixel match from open-ended art.
+
+## 3. When a check fails
+
+Work out which is wrong: the result, the decision behind it, or the check. Never loosen a valid check or rewrite a test to agree with broken behavior. If you cannot see why it fails, use [diagnosis](../shared/diagnosis.md).
+
+## 4. Report
+
+Sort every claim into supported, partly supported, blocked or not checked. Separate what you saw from what you infer. If only a person can judge it, say it is waiting for them.
+
+For a review, give each finding a case that really happens, where it is, what it causes and how sure you are. Do not fix anything in a review unless asked.
+
+Wrong: "All features implemented and tested."
+Right: "Booking and cancelling work; I did both in the browser, including two people picking the same slot. I have not tried it on a phone, and the reminder email is untested because it needs your account."
+
+## Open next if
+
+- You need to drive the real app again and again: [runtime verification](../techniques/runtime-verification.md). Return with what it did.
+- Shape, contact or motion matters: [spatial verification](../techniques/spatial-verification.md). Return with measurements and views.
+- A few examples cannot cover every case, such as ordering, money or safety: [formal verification](../techniques/formal-verification.md). Return with the property, its limits and the result.
+- The claim is "faster" or "cheaper": [benchmark](../techniques/benchmark.md). Return with a fair comparison.
+- You are comparing models, prompts or noisy results: [evaluation validity](../techniques/evaluation-validity.md). Return with a test that can tell them apart.
+- You have no way to see the result: [capability](../shared/capability.md). Return with a way to look, or the exact gap.
+- A later decision will rely on this: keep the claim, version, conditions and result beside the project's existing evidence.

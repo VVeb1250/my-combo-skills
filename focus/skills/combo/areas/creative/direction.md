@@ -1,14 +1,34 @@
-# Subject-grounded identity and expressive thesis
+# Direction: why this subject should look like this
 
-Frame why this subject deserves this particular expression. Recover actual content, audience, intent and the distinction between reference inspiration and required fidelity. Derive an expressive thesis from concrete subject cues: what its content, practice, materials, history, voice or audience makes salient. Translate selected cues into a governing relationship, not a collection of motifs: for example, presenting a research portfolio as an evolving investigation can organize evidence, chronology and annotations; a generic grid with laboratory icons does not. Make consequential choices for form, sequence, rhythm, material, type or motion only where the thesis implies them. For an unfamiliar subject, inspect actual examples before inventing its identity. Distinguish a reference's transferable principle from its surface appearance. Avoid adjective piles and generic style recipes. Direction should help choose between real alternatives, not merely label a look.
+**You are here because** nobody can yet say why it should look, sound or read one way and not another.
+**Bring back** one governing idea, what follows from it, and what you may still vary.
 
-If distinctiveness is requested and direction is open, test the proposed idea against a subject substitution: would replacing the content and name leave its core expression essentially unchanged? If so, investigate whether subject-specificity matters and change the governing idea when needed. This is a diagnostic, not a ban on shared conventions. If alternatives remain superficial or the first premise is too easy, explore different organizing principles. Externalize enough of a direction to see whether it serves the subject. Select a coherent thesis using intended meaning, context, feasibility and actual observations; do not claim that novelty itself is quality. Respect locked identity and legitimate conventions. Record material accepted direction and delegated freedom at the existing design owner, or keep hypothesis in active work. Return direction to its caller when that is the assigned result. Continue to composition only if realization is assigned here and no coordinating caller owns the next step.
+## 1. Look at the subject itself
 
-## At the point of need
+Collect the real content, the people it is for, and what is particular to the subject: its materials, habits, history, language, shapes. If you do not know the subject, look at real examples before inventing an identity. For each reference, ask which principle makes it work, and whether the user wants that principle or the exact look.
 
-- Underdetermined direction, first-candidate fixation or shallow alternatives: [areas/creative/search.md](search.md). Explore genuinely different concepts and return rationale
-- Binding reference conflict or consequential human-owned taste choice: [core/intent.md](../../core/intent.md). Resolve within actual authority
-- Direction is coherent and whole composition is the assigned next result here, not owned by caller: [areas/creative/composition.md](composition.md). Externalize the whole; otherwise return direction
-- Material grounded expressive lesson is useful in future: [environment/knowledge.md](../../environment/knowledge.md). Preserve evidence/limits; not a universal style rule
-- Material direction is already authorized or a delegated decision is settled: `.combo/specs/ or existing canonical design/spec/GDD/Art Bible`. Write at canonical design owner before dependent work; human taste approval remains separate
-- Direction still provisional but important to next session or decision: `.combo/work/<work>/WORK.md`. Retain hypothesis, candidate references and next question in existing work
+## 2. Turn it into a relationship
+
+A direction decides how things relate. It is not a collection of motifs.
+
+Wrong: a research portfolio on a standard grid, with laboratory icons.
+Right: a research portfolio laid out as an investigation, where each result sits beside the question and the doubts that led to it.
+
+Let the idea decide form, order, rhythm, material, type and movement, and only where it has something to say. Words like "clean", "modern" and "premium" decide nothing.
+
+## 3. Test it
+
+- Replace the name and content with an unrelated subject. If the design still fits, find what is specific to this one. Shared conventions are not a fault when distinctiveness was not asked for.
+- Use it to choose between two real options. If it cannot, it is a label.
+- Make a small real piece and look at it.
+
+New is not the same as good. Choose what fits the meaning, the place it will be seen and what can really be made. Keep anything that is already fixed.
+
+## Open next if
+
+- Your ideas are all versions of the first one: [search](search.md). Return with ones that really differ.
+- References conflict, or it is a matter of the user's taste: [intent](../../core/intent.md). Return with their decision.
+- The idea holds and laying out the whole is your task: [composition](composition.md). If someone else called you, return the direction to them.
+- The direction is agreed or was yours to decide: write it in `.combo/specs/` or the project's design document before building on it. The user still has to like the result.
+- It is still a hypothesis that the next session needs: keep it with its references and next question in `.combo/work/<work>/WORK.md`.
+- You learned something about this subject that will help again: [knowledge](../../environment/knowledge.md). Return with it recorded, with its limits.

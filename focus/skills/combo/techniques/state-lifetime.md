@@ -1,9 +1,12 @@
 # State and lifetime
 
-Return the supported violated invariant and smallest responsible fix within the calling scope.
+**You are here because** old data appears, two writers conflict, something leaks, or a cancelled action still has effects.
+**Bring back** the rule that was broken, who broke it, and the smallest fix at that owner.
 
-For conflicting state, races, leaks or invalid transitions, identify the authoritative writer, resource owner, lifetime and readers. Trace acquisition -> use -> release across success, error, cancellation and restart. Look for duplicate ownership, derived state synchronized by side effects, check-then-act gaps and callbacks that outlive their owner.
+1. **Find the owner.** Who is allowed to write this state, who holds the resource, how long should it live, and who reads it?
+2. **Follow its life:** created, used, released. Do this for success, error, cancel and restart. Look for two owners, copies kept in sync by side effects, a gap between checking and acting, and callbacks that outlive what they belong to.
+3. **Write the rule as something visible.** "After logout, no request from the old account changes the screen."
+4. **Build the nasty order.** The slow reply arrives last. The button is pressed twice. Cancel comes just after the resource is taken but before it is registered. Another writer gets in between. Force that order with a barrier or fixed schedule where you can, and check the state afterwards, not only the return value.
+5. **Fix the broken rule, not the symptom.** Prefer one owner and the platform's own lifecycle or transactions. A lock around everything, or a longer delay, usually hides the order instead of fixing it.
 
-Write the invariant as an observable outcome. Construct an adversarial ordering (duplicate request, cancellation between acquisition and registration, stale response arriving last, concurrent writer) that would violate it. Pin scheduling or use barriers when possible; verify the resource/state after the operation, not only its return value. For transactions identify the actual isolation/locking semantics, retries and external side effects. Never retry a non-idempotent effect blindly.
-
-Prefer one responsible boundary and native lifecycle/transaction primitives. Choose a fix based on the failed invariant, not a blanket lock or new wrapper. Check version-specific APIs in the installed runtime. Preserve valid caller ordering and error contracts.
+For transactions, check the real isolation level, locks, retries and outside effects. Never blindly retry something that must happen only once. Check the API for the version that is installed. Keep the order and errors that existing callers rely on.

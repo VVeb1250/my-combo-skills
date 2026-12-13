@@ -1,9 +1,15 @@
-# Acquire knowledge held by others
+# Stakeholder: the answer is in someone else's head
 
-Return unanswered prerequisites and their precise dependencies to the caller. Verify material factual claims and keep unanswered decisions open.
+**You are here because** the missing knowledge or decision belongs to someone who is not in this conversation.
+**Bring back** their actual answer and its source, or the open question and exactly what waits on it.
 
-Identify what knowledge or decision is missing, who actually holds it, whether they are authorized to decide, and how it affects the work. First inspect existing evidence; distinguish stakeholder observation, opinion, preference and decision authority. Ask concise relevant questions through available authorized channels; no impersonation or contact without permission. Do not invent interviews, representative users or answers. Report exact source and limitations; leave unanswered facts provisional. Return to caller.
+1. Check whether the answer already exists in documents, data or earlier messages.
+2. Name who would know, and whether they may decide or only describe. Something a customer saw, something they prefer and something they can approve are three different things.
+3. Write a few specific questions they can answer without knowing the project. Ask about what they actually did last time, not what they would like in theory. Say what each answer will change.
+4. Give the questions to the user to pass on. Contact someone yourself only with permission, and never as someone else.
 
-## At the point of need
+Never invent an interview, a typical user or a likely answer. An unanswered question stays open, and the work that depends on it waits.
 
-- A human-only operation is truly required to obtain evidence: [shared/human-assisted.md](human-assisted.md). State precise prerequisite and actual result/blocker
+## Open next if
+
+- Getting the answer needs something only a person can do, such as a login or a visit: [human-assisted](human-assisted.md). Return with what they found.

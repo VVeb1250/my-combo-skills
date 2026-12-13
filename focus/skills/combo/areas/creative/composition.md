@@ -1,15 +1,32 @@
-# Whole-first structure, hierarchy, relationships
+# Composition: make the whole work before the parts
 
-Work from the whole relevant experience, not a component inventory. Recover thesis, actual subject/content, medium and audience. Begin with actual content or shapes. Identify what must register first, what follows, what can recede, and how adjacent elements support or compete. Make a whole arrangement using actual relationships of scale, position, grouping, contrast, rhythm and negative space. For sequential media determine the order and changing attention across beats. Do not invent content just to fill a stock layout. Work in the medium (rough page, storyboard, blockout, draft passage) early; choose the smallest representation that preserves the important relationships. Decide which elements carry meaning and which support them. Work at a scale that shows the whole: page/sequence, scene, environment massing, silhouette, spread, narrative arc or other faithful unit.
+**You are here because** the idea is clear, but it is not yet clear how everything fits together.
+**Bring back** a rough version of the whole, why it is arranged that way, and what is still weak.
 
-Create a real rough composition or representative slice; inspect in relevant framing, viewport, sequence or use conditions. For visual work temporarily reduce distracting detail (thumbnail, value/massing view, silhouette or neutral material when useful) to reveal structure; then inspect actual content/detail at normal scale. Ask what the eye encounters, where the relation breaks, and what the arrangement communicates without an explanatory caption. Do not treat a simplified view as the finished proof. If structure is weak, change one consequential relationship (e.g. scale contrast, grouping, narrative order, dominant mass or alignment) before polishing. Compare actual before/after and retain the stronger coherent whole. If a small change solves the problem, do not reopen every choice. If composition is coherent, move to detail only if realization is assigned here rather than the coordinating caller. Preserve intentional asymmetry, density or contrast when serving purpose; do not average everything into generic principles. If evidence invalidates the thesis itself, revisit direction within delegated freedom. Return the whole candidate, rationale and limitations.
+## 1. Arrange real content
 
-## At the point of need
+Use the actual words, images, shapes or scenes. Do not invent content to fill a layout. Decide what people meet first, what comes next and what can stay quiet. Arrange with size, position, grouping, contrast, rhythm and empty space. For film, slides or a story, arrange attention over time.
 
-- Structural options are superficial or need a different organizing principle: [areas/creative/search.md](search.md). Explore alternatives without abandoning settled constraints
-- Materially different layouts/sequences require actual comparison: [shared/experiment.md](../../shared/experiment.md). Compare faithful whole candidates
-- Actual composition contradicts the expressive premise: [areas/creative/direction.md](direction.md). Reframe affected direction, respecting authority
-- Whole coherent and detailed realization assigned here, not owned by caller: [areas/creative/craft.md](craft.md). Refine actual craft; otherwise return whole candidate
-- Whole candidate or rejected alternative has load-bearing implications or expensive recovery: `.combo/work/<work>/WORK.md`. Preserve artifact pointer, rationale, limitations and next question in current work
-- A 2D composition or layout requires focused visual construction or diagnosis: [techniques/visual-layout.md](../../techniques/visual-layout.md). Use real content and whole arrangement; return candidate/finding
-- A spatial or 3D composition requires focused form, massing or camera work: [techniques/spatial-craft.md](../../techniques/spatial-craft.md). Use actual blockout/views; return spatial candidate
+Work small and whole: the full page, the storyboard, the block-out, the outline of the argument. Pick the quickest form that still shows the relationships.
+
+## 2. Look at it twice
+
+First with the detail taken away: a thumbnail, a silhouette, plain grey shapes, only the headings. Where does the eye go? Where does it get lost? What does the arrangement say without a caption?
+
+Then at normal size with the real content, in the place and size where it will be seen. A thumbnail cannot show whether the text is readable.
+
+## 3. Change one relationship
+
+If the structure is weak, change one thing that matters, such as the dominant size, the grouping, the order or an alignment. Then compare before and after. Do this before any polish. If a small change solves it, stop there.
+
+Keep asymmetry, density and tension that serve a purpose. Averaging everything into "balanced" makes it forgettable.
+
+## Open next if
+
+- Every arrangement feels the same: [search](search.md). Return with a different organizing idea.
+- Two arrangements both look right: [experiment](../../shared/experiment.md). Return with both, complete enough to judge.
+- It works, but it contradicts the idea: [direction](direction.md). Return with the idea adjusted.
+- It is a page, slide, poster or screen: [visual layout](../../techniques/visual-layout.md). Return with the layout improved.
+- It is a scene, object or environment: [spatial craft](../../techniques/spatial-craft.md). Return with the block-out improved.
+- The whole holds, and finishing it is your task: [craft](craft.md). If someone else called you, return the whole to them.
+- This version or a rejected one would be costly to rebuild: keep a link, the reason and the next question in `.combo/work/<work>/WORK.md`.
