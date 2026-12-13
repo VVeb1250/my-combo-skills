@@ -1,5 +1,8 @@
 # Behavioral-depth and AX review | v2.3
 
+**Historical design/audit snapshot.** For the reconciled current candidate, see [DESIGN.md](DESIGN.md); active work is [WORK.md](WORK.md). Counts, roles and next actions in this record describe its own revision.
+
+
 Status: source design and desk walkthrough, not measured native behavior. Candidate base v2.2: 03348f88246615e6bc7681d1c456a43308d880d9. Authored behavior snapshot audited: 1f655be7451fea86fe0f2ca875d59fc5888f8c2b. The current review supersedes earlier counts and draft language, not accepted runtime or installed profile.
 
 ## Design principle

@@ -1,4 +1,4 @@
-# Living project documentation | v2.6
+# Living project documentation | v2.7
 
 Design candidate, not installed behavior or an amendment of the accepted project-ecosystem contract. User correction 2026-12-13: Storm Passage's one-shot prompt is a reference that revealed focus/context problems, not a requirement for Combo to support or optimize one-shot. Do not design an interaction-count objective. Collaboration, actual human decisions, long-running projects and recoverable understanding remain first-class. Current runtime untouched.
 
@@ -23,7 +23,39 @@ Use specific headings that answer questions (e.g. "What controls riverbed owners
 
 Split when there are independent readers, semantic owners, or change lifetimes: e.g. one terrain design with separately consumed hydrology knowledge and an actual verification tool. Keep tightly coupled concepts together so local hops do not destroy the mental model. Do not split by arbitrary line count, phase, one question per file, or every skill area. Use heading/partial read first. No mandatory MD per task or record per chat turn. A useful short answer can live in an existing section. Human-readable prose and diagrams for design understanding are welcome when they help; code/structured data remain canonical for runnable operations.
 
-## 3. Authoring as part of work, not after it
+## 3. Authoring a usable mental model
+
+The unit of documentation is a connected explanation that changes a decision, not an isolated fact or completed task. A reader should be able to infer what changes when one condition changes. Choose only the dimensions relevant to the subject:
+
+- Purpose and boundary: what the subject accomplishes, what it does not own.
+- Relationship: the actual or intended interaction among parts, states, people or phenomena.
+- Consequence: what follows when a condition changes, including a meaningful contrast or boundary case.
+- Reason and freedom: why this constraint or approach matters, what is binding and which equivalent alternatives remain allowed.
+- Grounding: actual source, authority or observation, with conditions and uncertainty.
+
+These are authoring cues, not a required record schema. Express a relationship in a diagram, state trace, scenario, or concise prose depending on what a future reader must understand. Retain the crucial detail even if it costs a few more tokens; remove duplicated explanation, not reasoning. Do not write code-level summaries that become stale on every refactor when the stable responsibility suffices. Do not compress a consequential invariant into a vague label.
+
+Example from this repository: "The stable index and active-work shelf have different lifetimes" is insufficient alone. The existing compiler scans canonical record kinds, hashes records and derives Markdown/JSON views; work is not an indexed kind. A change to the active question should therefore update WORK.md only. A new indexed spec or changed canonical indexed content requires regeneration/check under the current contract. A change to the active-work shelf's existence would affect a proposed stable root pointer if implemented, but routine work edits must not. The generated root is not writable authority. This explanation permits reasoning about an unfamiliar change, not just memorizing a rule.
+
+## 4. Semantic links as discovery cues
+
+A link is a small piece of reasoning, not a citation dump. Put it at the decision or boundary where following it changes understanding. Useful cues include prerequisite, binding constraint, interacting owner, consequence, exception and evidence. Those are meanings in prose, not new metadata enums. A reader often cannot search for a dependency they do not know exists. The domain orientation should expose the important boundary and its link before they make a decision, while the detailed document links the specific related owner at point of use.
+
+Prefer "For a change to indexed record contents, follow the [compiler contract](../../../../../docs/combo-index-v1.md) before deciding when to regenerate" over "Related: compiler". For readers entering from work, expose the accepted design and actual state that constrain the current question. For readers entering from domain, add a reverse cue only if a real decision would otherwise miss the dependency. No automatic all-to-all backlinks, mirrored facts or mandatory link types. Link straight to the relevant heading when stable; keep coupled mental models together. Known owner bypasses the index. Verify actual path and anchor for authored links; machine-readable typed links retain existing compiler semantics.
+
+At a new or unfamiliar project boundary, read a small orientation before narrow retrieval, so relevance is informed by project relationships rather than the agent's initial vocabulary. Expand only links with a credible decision consequence. A missing route does not prove a relationship absent; targeted search and actual source inspection are fallbacks. Avoid making all historical decisions required reading.
+
+## 5. Semantic reconciliation and epistemic hygiene
+
+Change the current understanding, not just append the new answer. For a material change:
+1. Identify the exact old proposition and the new one (including status, authority, applicability).
+2. Identify actual consumers: related scenarios, interfaces, design constraints, capability instructions, evidence assumptions and work dependencies. Follow meaningful links, known boundaries and targeted search; propagate only when the changed premise matters.
+3. Inspect and reconcile affected owners. Preserve valid independent conclusions. If impact is unknown, leave a scoped open question rather than a false consistency claim. Work owns dependent obligations; intent/spec owns binding changes.
+4. Keep historical evidence and rejected rationale when useful, but explicitly mark superseded material. A commit or passing link/hash check is not proof of conceptual consistency.
+
+For material knowledge, distinguish the source's observation from our interpretation. A code comment, previous agent answer, wiki or commit message is not independent evidence that its claimed mechanism or benefit is real. Inspect actual implementation/observable result, and match independent expectations or source claims to the stated scope; use a contrasting case when it can falsify the explanation. If evidence is weak, narrow to what was actually observed, label the inference/candidate, or remove the unsupported guidance within authority. Never turn current code into accepted intent or a successful example into a universal lesson. No blanket revalidation of every wiki sentence after each action.
+
+## 6. Authoring as part of work, not after it
 - Before consequential discovery/grill: locate relevant accepted design, vocabulary, work map and primary evidence; read only the sections that constrain the question. Surface contradictions. No repeat interview of grounded settled answers.
 - When a question becomes sharp or a dependency changes: update the existing work map if it affects continuation. Mark unresolved prerequisite or fog honestly. Do not create speculative tickets.
 - On actual answer/decision: update the existing semantic design section and affected scenarios/constraints if settled within authority. If agreement is only local or provisional, update the working draft rather than accepted baseline; carry a short status and pointer. Do not infer approval of downstream choices. Update work frontier after the decision.
@@ -31,7 +63,7 @@ Split when there are independent readers, semantic owners, or change lifetimes: 
 - During realization: preserve actual results and meaningful evidence; update knowledge for changed mechanism or established lesson, not every edit. If observed reality contradicts intended design, investigate; do not rewrite either to force consistency. A failing premise reopens dependent decisions/evidence, not unaffected work.
 - Before costly commitment or context transition: save load-bearing decisions, next question and actual refs when loss would matter. Verify cold navigation to the next question and relevant authority. At finish, integrate durable claims, keep useful history in Git/evidence, retire the active route when no obligation remains. No retro or write on hard stop.
 
-## 4. Concrete example: design a terrain generator (illustrative, not a change to the user's RTS project)
+## 7. Concrete example: design a terrain generator (illustrative, not a change to the user's RTS project)
 Assume a project has a design question about river geometry and vehicle mobility. The following is a hypothetical authoring trace, not approved gameplay design.
 
 ```text
@@ -82,13 +114,19 @@ Next: compare candidate crossing scenarios against actual terrain.
 
 If actual tests subsequently show an issue, record the observed effect and source at its evidence/knowledge owner. Reopen the affected crossing decision if the premise failed; keep the riverbed decision unless evidence/authority actually changes it. No second design doc, automatic spec acceptance or invented test results.
 
-## 5. Navigation and update cost
+## 8. Navigation and update cost
 Stable domain index and mutable work shelf have different lifetimes. Existing `.combo/INDEX.md` is generated by project_kb.py; current compiler KINDS scans areas/specs/knowledge and legacy kinds, not work. Do not hand-edit generated root or silently add work records to indexed kinds. Current compatible route: read root for domain/contract and known `.combo/work/INDEX.md` or native tracker when seeking continuation. In a non-generated index, link the work shelf directly if it exists. A candidate enhancement to the existing generator is a stable link to the active shelf (if supported/exists), not indexing or hashing every mutable work document. Evaluate compatibility with generated root/check semantics before implementation. No new daemon, database or runtime.
 
 Rebuild/check existing generated views for meaningful canonical indexed-record changes under the established compiler contract; batch coherent edits where navigation is not stale, and do not reindex for ordinary work edits. Work shelf changes when an effort is opened/moved/retired or its pointer changes, not after each decision. Local work edits update only work. If generator/check unavailable, report it and leave canonical changes and limitations clear; do not claim index freshness. Root link, generated views and work map are navigation, not approval. A hash proves freshness relative to files, not truth of their content.
 
-## 6. Current design workspace as a self-use example
+## 9. Current design workspace as a self-use example
 [INDEX.md](INDEX.md) is now the stable design-review entry; [WORK.md](WORK.md) is the mutable current frontier. The historical design records document why changes were made; current candidate MDs and graph are the proposed agent-facing interface. Neither historical record nor draft interface is installed policy. User corrections and design hypotheses are explicitly distinguished in work. This separates the reason for a design decision from the work remaining without inventing a new accepted spec.
 
-## 7. Verification before promotion
+## 10. Verification before promotion
 Desk acceptance: a cold reader can locate relevant accepted design, find the current question without reading all historical records, distinguish unresolved draft from accepted scope, recover a material domain relationship, trace actual evidence and detect contradictions. Test two independent active works and a changed parent decision. Routine bounded repair need not produce new documents. Compare read count/bytes and actual decision correctness/repeated questions, not number of docs or compliance. Test legacy generated-index compatibility and stale detection before modifying compiler, including handwritten roots, legacy record IDs, work shelf absence/presence and no index churn for work-only changes. Full native and compiler tests not run in this design revision.
+
+## 11. Source-level self-use review (v2.7)
+
+Inspected actual generated root, active shelf, candidate INDEX, WORK, DESIGN, ADAPTIVE-FOCUS and DECISION-FRONTIER. Findings: current INDEX mixed the active question, older design rationales and graph references into one long paragraph; DESIGN's title and multiple later sections used "current" for different historical versions; a fresh reader could mistake old focus.md's selective refresh-only role for the current context-construction role. Work was already a separate continuation owner; do not create another. Reorganized INDEX by reader question and made DESIGN the current connected candidate architecture, with historical revisions linked and previous content recoverable in Git. Preserve one-shot correction in the active scope. The actual generated root still does not expose the active shelf, so the compatibility route remains a known direct work path. No compiler change. These are observations of documentation and source, not a native cold-agent experiment.
+
+Design-level contrast questions: (1) Does changing the next ready question require index regeneration? No: work-only changes are not canonical indexed records. (2) Does changing accepted indexed spec content require it? Yes under existing hash/freshness contract. (3) Does a rich brief require full discovery? No, only consequential missing context; one-shot is not a support requirement. (4) Does a domain note that says an algorithm is faster establish benefit? No, require comparable actual evidence. (5) If a parent decision changes, must all documents be reopened? No, trace actual consumers; mark uncertain impact open. Use these to test later cold-reader comprehension; no model behavior or token improvement measured.

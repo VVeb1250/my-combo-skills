@@ -1,5 +1,8 @@
 # Adaptive Focus v2.4 | design decision and desk review
 
+**Historical design/audit snapshot.** For the reconciled current candidate, see [DESIGN.md](DESIGN.md); active work is [WORK.md](WORK.md). Counts, roles and next actions in this record describe its own revision.
+
+
 Status: design-only candidate, not installed or measured. Baseline v2.3: b335e2b9d46e9caafd3c62eeff1f9a75502c3141. User supplied a concept extraction from discussion of Storm Passage and artistic wannabe on 2026-12-13 and agreed to re-audit architecture. This motivates a hypothesis, not causal proof. Original prompt authorship, model contribution and outcome not independently verified in this revision.
 
 **Later scope correction (v2.6):** Storm Passage is inspiration for quality focus; one-shot support is not a requirement. See [Living project documentation](DOCUMENTATION.md).

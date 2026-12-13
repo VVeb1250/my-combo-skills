@@ -1,5 +1,8 @@
 # Desk audit: authored process interface v2.2
 
+**Historical design/audit snapshot.** For the reconciled current candidate, see [DESIGN.md](DESIGN.md); active work is [WORK.md](WORK.md). Counts, roles and next actions in this record describe its own revision.
+
+
 Design simulation, not executed Agent trials.
 
 | Scenario | Expected path | Context / persistence | Failure to reject |

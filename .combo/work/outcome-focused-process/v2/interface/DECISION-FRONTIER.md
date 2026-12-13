@@ -1,5 +1,8 @@
 # v2.5 | Context sufficiency, decision frontier and durable understanding
 
+**Historical design/audit snapshot.** For the reconciled current candidate, see [DESIGN.md](DESIGN.md); active work is [WORK.md](WORK.md). Counts, roles and next actions in this record describe its own revision.
+
+
 Status: design-only; not installed, approved runtime or empirically tested. User requested continued adaptive focus design, specifically preventing premature decisions and grounding context sufficiency in Matt Pocock's grill-me/wayfinder and .combo. Previous candidate: v2.4 at 8c817e2c9cf4e148879727148148f269e67af698.
 
 **Later scope correction (v2.6):** Storm Passage and one-shot are references for the focus problem, not a Combo support requirement or optimization goal. See [Living project documentation](DOCUMENTATION.md). The example below is a sparse ambitious brief, not an interaction-count target.

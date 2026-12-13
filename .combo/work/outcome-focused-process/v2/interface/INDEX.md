@@ -1,12 +1,14 @@
-# Combo v2.6 | Living project documentation
+# Combo v2.7 | current design review
 
-**Resume:** [WORK.md](WORK.md) is the current mutable frontier. Read [Living project documentation](DOCUMENTATION.md) for the current design question. [Decision Frontier and Context Sufficiency](DECISION-FRONTIER.md) is the prior design rationale. [Adaptive Focus design](ADAPTIVE-FOCUS.md) provides the v2.4 conceptual baseline. [Behavioral review and static audit](BEHAVIOR-REVIEW.md) is the v2.3 historical snapshot; [architecture changes](DESIGN.md) preserve the v2.2 history. [Native evaluation plan](EVAL-PLAN.md) defines the next evidence gate. [Desk AX audit](AX-REVIEW.md) traces concrete draft routes and failure cases. [Agent entry](skills/combo/SKILL.md) is the proposed native interface. [Exact authored routes](routes.md), [graph inventory](graph.json) and [Explorer](explorer.html) reflect this candidate. Open [previous graph](../graph/INDEX.md) only for historical comparison, not current behavior.
+Design candidate only; no runtime approval.
 
-## Review by responsibility
-- Core: [core/work.md](skills/combo/core/work.md), [core/focus.md](skills/combo/core/focus.md), [core/intent.md](skills/combo/core/intent.md), [core/evidence.md](skills/combo/core/evidence.md)
-- Areas: [areas/product/PROCESS.md](skills/combo/areas/product/PROCESS.md), [areas/creative/PROCESS.md](skills/combo/areas/creative/PROCESS.md), [areas/experience/PROCESS.md](skills/combo/areas/experience/PROCESS.md), [areas/engineering/PROCESS.md](skills/combo/areas/engineering/PROCESS.md), [areas/inquiry/PROCESS.md](skills/combo/areas/inquiry/PROCESS.md), [areas/learning/PROCESS.md](skills/combo/areas/learning/PROCESS.md)
-- Shared: [shared/experiment.md](skills/combo/shared/experiment.md), [shared/diagnosis.md](skills/combo/shared/diagnosis.md), [shared/specification.md](skills/combo/shared/specification.md), [shared/expertise.md](skills/combo/shared/expertise.md), [shared/capability.md](skills/combo/shared/capability.md), [shared/domain-modeling.md](skills/combo/shared/domain-modeling.md), [shared/wayfinding.md](skills/combo/shared/wayfinding.md), [shared/stakeholder.md](skills/combo/shared/stakeholder.md), [shared/grilling.md](skills/combo/shared/grilling.md), [shared/human-assisted.md](skills/combo/shared/human-assisted.md), [shared/delivery.md](skills/combo/shared/delivery.md)
-- Environment: [environment/project.md](skills/combo/environment/project.md), [environment/knowledge.md](skills/combo/environment/knowledge.md), [environment/continuity.md](skills/combo/environment/continuity.md), [environment/git.md](skills/combo/environment/git.md), [environment/improvement.md](skills/combo/environment/improvement.md), [environment/maintenance.md](skills/combo/environment/maintenance.md)
-- Techniques: [techniques/INDEX.md](skills/combo/techniques/INDEX.md)
+| Reader question | Start here |
+|---|---|
+| What are we working on now, and what is unresolved? | [WORK.md](WORK.md) |
+| How does the current architecture work as a whole? | [DESIGN.md](DESIGN.md) |
+| How should .combo documents grow, link and stay grounded? | [DOCUMENTATION.md](DOCUMENTATION.md) |
+| What does the agent actually read? | [SKILL.md](skills/combo/SKILL.md) and its conditional links |
+| Which concrete MD owns a route or condition? | [routes.md](routes.md), [Explorer](explorer.html), [graph.json](graph.json) |
+| What evidence is still needed before promotion? | [EVAL-PLAN.md](EVAL-PLAN.md) |
 
-Follow [WORK.md](WORK.md) for next action and blockers. Historical records do not authorize installation or merge.
+Read historical rationale only when it changes the current decision: [Adaptive Focus](ADAPTIVE-FOCUS.md), [Decision Frontier](DECISION-FRONTIER.md), [Behavior review](BEHAVIOR-REVIEW.md), [earlier AX review](AX-REVIEW.md). These describe previous snapshots, not alternative current instructions. [DESIGN.md](DESIGN.md) reconciles the current proposal.

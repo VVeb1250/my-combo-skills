@@ -45,3 +45,7 @@ Compare v2.4 and v2.5 under matched conditions. See [DECISION-FRONTIER.md](DECIS
 ## v2.6 documentation evaluation
 
 One-shot is not a requirement or metric; assess collaborative project understanding, premature commitments, useful discovery, and actual outcome. Compare cold-reader questions and recovery under equal source content, including accepted vs draft, conflicting reality, changed parent decision, two active efforts and bounded repair negative control. Measure decision accuracy, repeat questions, read footprint, stale or duplicate claims. Test generated-root compatibility separately before any compiler change. No tests run.
+
+## v2.7 document authoring comparison
+
+Using equal canonical source material, compare prior v2.6 documentation cues with v2.7 connected mental models and semantic discovery links. Give a cold reader a decision that needs an unexpected cross-domain constraint, a changed parent decision with only some affected consumers, and a plausible unsupported AI-written causal claim. Check actual source selection, correct understanding of binding vs proposed, specific affected claims, appropriate scope of correction, evidence calibration, repeated questions, read footprint and cost. Include simple known-path repair and a valid unchanged claim as negative controls; reject blanket audit or bulk context. The self-use source review in [DOCUMENTATION.md](DOCUMENTATION.md) is not an independent agent trial. No tests run.
