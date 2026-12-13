@@ -8,7 +8,7 @@ user-invocable: true
 
 # Diagnose
 
-Follow [diagnosis](../combo/methods/diagnosis.md): reproduce or observe the symptom, discriminate plausible causes, trace the first violated invariant, and report the supported cause and limits. Test a supported architectural contradiction immediately rather than accumulate patches.
+Establish the supported cause and limits through [diagnosis](../combo/methods/diagnosis.md): reproduce or observe the symptom, discriminate plausible causes and trace the first violated invariant. A plausible explanation or a disappearing symptom alone does not establish cause. Test a supported architectural contradiction immediately rather than accumulate patches.
 
 When a historical regression can be isolated, use [Git techniques](../combo/methods/git.md). For hidden resource, concurrency, data or platform risk, use [techniques](../combo/methods/expertise.md); for an unresolved empirical hypothesis use [experiment](../combo/methods/experiment.md). Continue the diagnosis with what you learned.
 
