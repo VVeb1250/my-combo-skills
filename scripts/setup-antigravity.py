@@ -88,6 +88,8 @@ def build_plan(home: Path) -> list[dict]:
     pack._assert_target(global_path, root)
     policy = (ROOT / "rework/POLICY.md").read_text(encoding="utf-8")
     desired[global_path] = render_global(pack._read_file(global_path) or b"", policy)
+    if len(desired[global_path]) > 24000:
+        raise ValueError("GEMINI.md exceeds Antigravity rule limit; reconcile before installing")
 
     changes = []
     for path, after in sorted(desired.items(), key=lambda row: str(row[0])):
