@@ -8,7 +8,7 @@ user-invocable: true
 
 # Assurance
 
-Follow [assurance](../combo/methods/assurance.md): identify the actual target and binding contract, recover applicable evidence, inspect the artifact and affected callers, then acquire only the missing evidence. Judge engineering quality and intended behavior, not test count or completion claims.
+Establish the status of each material acceptance claim through [assurance](../combo/methods/assurance.md): identify the actual target and binding contract, recover applicable evidence, inspect the artifact and affected callers, then acquire only missing evidence. Judge engineering quality and intended behavior, not test count or completion claims.
 
 When ordinary checks cannot distinguish a material risk, use [techniques](../combo/methods/expertise.md). For test-oracle or seam questions use the relevant part of [implementation](../combo/methods/implementation.md); for knowledge drift inspect [wiki](../combo/methods/wiki.md); for revision or ownership questions use [Git](../combo/methods/git.md). Continue the original review with the evidence.
 
