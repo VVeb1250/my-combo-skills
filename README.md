@@ -168,7 +168,7 @@ Agent หลักหนึ่งตัวเป็นค่าเริ่ม�
 
 ### Global behavioral rules (always-on)
 
-Installer ฝังเนื้อหา Policy จริงลง global instructions ของแต่ละ host ไม่ใช่ pointer ที่ให้ Agent เลือกเปิดอ่านเอง กฎ Ground before commitment และ Discover before deciding ต้องกำกับการตัดสินใจก่อนเสนอแนวทางหรือเริ่มงานที่มีผลสำคัญ ส่วน Skill ยังคงเป็น Method ที่โหลดเมื่อจำเป็น
+Installer ฝังเนื้อหา Policy จริงลง global instructions ของแต่ละ host ไม่ใช่ pointer ที่ให้ Agent เลือกเปิดอ่านเอง กฎ Ground before commitment และ Know enough for the next decision กำกับการตัดสินใจก่อนเสนอแนวทางหรือเริ่มงานที่มีผลสำคัญ โดย Policy เก็บเฉพาะกฎและ trigger สำหรับนำทาง Native Skill ให้ process ของงาน; Method ให้รายละเอียด ณ จุดที่ต้องใช้; Project Context ดึงจากเจ้าของตามผลกระทบของการตัดสินใจถัดไป ใช้ Context ที่ยังอยู่และมีหลักฐานรองรับต่อได้ ไม่อ่านทุกไฟล์ซ้ำ และ refresh เฉพาะส่วนที่ขาดหรือหมดความน่าเชื่อถือ การลดขนาด Policy ไม่ใช่หลักฐานว่าต้นทุน Token จริงลดลง ดู [global grounding evaluation](rework/evals/GLOBAL-GROUNDING.md)
 
 | Host | Global instructions (default home) | Rework skills |
 | --- | --- | --- |
