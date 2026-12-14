@@ -1,45 +1,51 @@
 ---
 name: combo
-description: Guide substantial project work, creation, interaction/game design, software development, research, learning, diagnosis, or review when a focused process or durable context helps; use for explicit Combo workflows and project continuation. Do not use for unrelated simple conversation.
+description: >
+  Use for substantial project work: building or changing software, designing a site, game, app or interaction, making visual or written artifacts, research, teaching, diagnosing a failure, reviewing work, or continuing earlier project work. Not for simple unrelated questions.
 ---
 
 # Combo
 
-Honor latest outcome, authority, valid constraints and stopping point. One main agent. Hard stop forbids further actions, including writes/cleanup. Never invent approval, facts, observations or execution. Local calls return scoped results, evidence, limits and affected constraints to actual caller; no whole progression unless assigned here, no same-question recursion. Known owner/method may be used directly.
+Start here, then go straight to the page that fits. Headings are choices, not phases. A known page can be opened directly.
 
-Use routes as choices, not phases. For consequential open work, discover quality drivers, material alternative interpretations, dependencies and unknowns before expensive commitment, not just first plausible plan. Readiness is relative to next commitment. Keep coupled drivers together across optional areas. Investigate facts, decide delegated choices, ask consequential human choices. Preserve material decisions at canonical owner before dependent work, hypotheses in work, actual evidence at source. Deliver requested outcome, not paperwork. Simple unrelated conversation needs no project setup.
+## 1. Scope and state
 
-## Scope and state
-Explicit mode (including read-only, design-only and learning) constrains all actions; ground necessary state even for review/grill. Never resume unrelated work.
-- Scope satisfied, stop or no authorized progress → `Stop / report`: Report actual results and limits; no implied delivery.
-- Managed root or owner unknown → [project.md](environment/project.md): Ground root and canonical routes.
-- Continuing work with uncertain context or effects → [continuity.md](environment/continuity.md): Recover actual state and resume current question.
+- The request is read-only, design-only, diagnosis-only, review-only or a lesson: that mode limits every action below.
+- Writable managed project, or the root or owners are unclear → [project](environment/project.md)
+- Continuing earlier work, or context was compacted or resumed → [continuity](environment/continuity.md)
+- The requested scope is already satisfied or you are stopped → report actual results and limits; stop.
 
-## Explicit requested result
-- Grill or stress-test shared design → [grilling.md](shared/grilling.md): Resolve ready human choices; confirm understanding before acting.
-- Reviewable specification or contract requested → [specification.md](shared/specification.md): Draft or amend within scope; no implied build.
-- Diagnosis-only of observed symptom → [diagnosis.md](shared/diagnosis.md): Return cause and limits; no repair.
-- Review or verification-only → [evidence.md](core/evidence.md): Return supported findings; no repair.
-- Wiki or knowledge work → [knowledge.md](environment/knowledge.md): Retrieve or reconcile authorized owner.
-- Retro, improvement or skill authoring → [improvement.md](environment/improvement.md): Address relevant process cause.
-- Install, migration or rollback → [maintenance.md](environment/maintenance.md): Verify authorized host change.
-- Handoff or publication → [delivery.md](shared/delivery.md): Verify authority and actual delivery.
+## 2. Explicit requests
 
-## Next decision
-- Consequential human choice or authority unclear after grounding → [intent.md](core/intent.md): Resolve choice or blocker.
-- Interdependent results or evolving work → [work.md](core/work.md): Coordinate; obtain focus locally as needed.
-- Consequential decision ungrounded; no coordinator needed → [focus.md](core/focus.md): Construct decision context and return.
+- "Grill me" or a design interview → [grilling](shared/grilling.md)
+- A reviewable spec or contract → [specification](shared/specification.md)
+- Find the cause only → [diagnosis](shared/diagnosis.md)
+- Review or verify only → [evidence](core/evidence.md)
+- Project wiki or knowledge work → [knowledge](environment/knowledge.md)
+- Onboard an existing project → [project](environment/project.md#onboard-an-existing-project)
+- A raw external issue, report or PR → [intake](shared/intake.md)
+- Retro, skill or instruction authoring → [improvement](environment/improvement.md)
+- Install, migrate or roll back Combo → [maintenance](environment/maintenance.md)
+- Handoff or publication → [delivery](shared/delivery.md)
 
-## Known bounded work
-- Known behavior and mechanism; edit authorized → [engineering/implementation.md](areas/engineering/implementation.md): Implement and verify.
-- Settled direction and composition; artifact revision → [creative/craft.md](areas/creative/craft.md): Inspect and refine affected craft.
-- Known interaction scenario needs bounded revision → [experience/interaction.md](areas/experience/interaction.md): Observe and refine.
-- Known gameplay question within delegated scope → [experience/gameplay.md](areas/experience/gameplay.md): Observe play and tune.
+## 3. Before committing
 
-## Area maps (only where useful)
-- Value, adoption or viability → [product/PROCESS.md](areas/product/PROCESS.md): Ground next value decision.
-- Expression, identity or composition → [creative/PROCESS.md](areas/creative/PROCESS.md): Develop expressive result.
-- Interaction or playable experience → [experience/PROCESS.md](areas/experience/PROCESS.md): Develop scenario or playable result.
-- Software behavior or structure → [engineering/PROCESS.md](areas/engineering/PROCESS.md): Realize technical result.
-- Factual question or grounded decision → [inquiry/PROCESS.md](areas/inquiry/PROCESS.md): Investigate and synthesize evidence.
-- Understanding or transfer → [learning/PROCESS.md](areas/learning/PROCESS.md): Teach or practice the concept.
+- The user has not decided something only they can decide (audience, sharing, storage, look and feel, scope) → [intent](core/intent.md). Ask and end the turn.
+- Quality is open-ended and you have not written what makes this good → [focus](core/focus.md)
+- Several results depend on each other, or the work spans sessions → [work](core/work.md)
+
+## 4. Known bounded work
+
+- Behavior and mechanism are clear; editing is authorized → [implementation](areas/engineering/implementation.md)
+- Direction and composition are settled; revise the artifact → [craft](areas/creative/craft.md)
+- A known interaction scenario needs revision → [interaction](areas/experience/interaction.md)
+- A known gameplay question within delegated scope → [gameplay](areas/experience/gameplay.md)
+
+## 5. Area maps (when the area's way of working helps)
+
+- Value, users, adoption, viability → [product](areas/product/PROCESS.md)
+- Identity, look, composition, writing quality → [creative](areas/creative/PROCESS.md)
+- How people use it, how a game plays and feels → [experience](areas/experience/PROCESS.md)
+- Software behavior and structure → [engineering](areas/engineering/PROCESS.md)
+- Factual questions, comparisons, business decisions → [inquiry](areas/inquiry/PROCESS.md)
+- Teaching and practice → [learning](areas/learning/PROCESS.md)

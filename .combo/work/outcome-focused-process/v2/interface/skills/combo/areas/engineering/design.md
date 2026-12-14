@@ -1,18 +1,28 @@
-# Mechanisms, responsibilities, interfaces, invariants
+# Design: mechanisms, responsibilities, interfaces, invariants
 
-Establish intended outcome, affected boundary, actual system and what must remain valid. Model entities, identity, state/lifetimes, ownership, interfaces, ordering, data/access patterns and invariants; trace representative and failure scenarios. Choose needed design depth: concept, system responsibilities, causal mechanism or technical details that materially affect behavior. Descend when plausible implementations would produce different required results; do not specify irrelevant internals.
+**Use when:** two plausible implementations would produce different required results, ownership is unclear, or a change crosses several owners. Not for irrelevant internals.
 
-Explore materially different approaches only when correctness, experience, performance, cost or lifecycle changes decision. Trace input/state/constraints to transformation/decision and actual output/consumer. Compose responsibilities across affected owners and check failure, migration, compatibility, lifecycle and integration. Challenge a plausible shortcut or contradictory scenario. Do not silently reduce accepted experience for coding convenience. Before adding code choose keep/reuse/remove/repair/refactor/rework at the causal owner. Verify inherited patterns against actual constraints; do not compound a falsified mechanism with compensating layers. Prefer deep interfaces that hide knowledge from callers, localize change and expose real behavior; seams must earn their cost, not exist solely to mock internals. For recurrence prevention prefer existing structural/API/type/behavioral checks at the causal seam when practical, preserve legitimate exceptions and actionable failure. Use prose for judgment and rationale, not in place of enforceable invariants. Establish consequential binding contracts before dependent production, not for every reversible experiment. Return the mechanism or gap when called locally. Continue to implementation only when authorized realization is assigned here rather than owned by the caller.
+## Do
 
-## At the point of need
+1. Establish the intended outcome, affected boundary, actual system and what must stay valid.
+2. Model what matters: entities and identity, state and lifetimes, ownership, interfaces, ordering, data and access patterns, invariants. Trace a representative and a failure scenario from input, state and constraints through the decision to the actual output and consumer.
+   - domain meaning determines the mechanism → [domain modeling](../../shared/domain-modeling.md): grounded semantics, not invented fields
+   - technical or domain knowledge gap → [expertise](../../shared/expertise.md)
+   - feasibility or actual mechanism uncertain → [experiment](../../shared/experiment.md): a discriminating probe
+   - a bounded interaction, gameplay or expressive requirement changes the mechanism → [interaction](../experience/interaction.md), [gameplay](../experience/gameplay.md), [direction](../creative/direction.md); each returns a constraint or decision
+   - versioned callers or persistent state need migration → [contract migration](../../techniques/contract-migration.md)
+3. Choose depth: concept, system responsibilities, causal mechanism, or technical detail that affects behavior. Explore materially different approaches only when correctness, experience, performance, cost or lifecycle changes the decision.
+4. Before adding code, choose keep, reuse, remove, repair, refactor or rework at the causal owner. Verify inherited patterns against actual constraints; do not stack compensating layers on a disproven mechanism. Challenge a plausible shortcut with a contradictory scenario. Never quietly reduce accepted experience for coding convenience.
+5. Prefer deep interfaces that hide knowledge from callers, localize change and expose real behavior; a seam must earn its cost, not exist only to mock internals. For recurrence prevention, prefer existing structural, API, type or behavioral checks at the causal seam, keeping legitimate exceptions and actionable failure messages. Use prose for rationale, not in place of an enforceable invariant.
+6. Check failure, migration, compatibility, lifecycle and integration across affected owners.
 
-- Domain meaning/relationships determine mechanism: [shared/domain-modeling.md](../../shared/domain-modeling.md). Ground semantics, not invented fields
-- Technical/domain knowledge gap changes design: [shared/expertise.md](../../shared/expertise.md). Acquire applicable practice
-- Feasibility or actual mechanism uncertain: [shared/experiment.md](../../shared/experiment.md). Discriminating probe
-- Consequential binding design/contract or authorized change needed: [shared/specification.md](../../shared/specification.md). Reviewable contract; unresolved blocks dependent realization
-- Bounded intended interaction question: [areas/experience/interaction.md](../experience/interaction.md). Return scenario decision
-- Bounded gameplay behavior question: [areas/experience/gameplay.md](../experience/gameplay.md). Return playable hypothesis or decision
-- Bounded expressive requirement changes mechanism: [areas/creative/direction.md](../creative/direction.md). Return direction constraint
-- Versioned callers or persistent state require migration design: [techniques/contract-migration.md](../../techniques/contract-migration.md). Establish transition, compatibility, recovery
-- Mechanism ready and authorized build assigned here, not owned by caller: [areas/engineering/implementation.md](implementation.md). Realize actual behavior; otherwise return design
-- Consequential mechanism design remains a draft or has material open gaps: `.combo/work/<work>/WORK.md`. Preserve draft decision and next question in existing work/design owner
+## Example
+
+A procedural map connects every base to the road graph, but trucks get stuck. Tracing generation → road geometry → pathfinding shows the graph is connected while the geometry exceeds slope limits. The invariant to design for is traversable geometry, owned by the road generator, not a pathfinding workaround.
+
+## Done when
+
+You return the mechanism or the gap to the caller.
+- Consequential binding contract or authorized change needed before dependent production → [specification](../../shared/specification.md). Not for every reversible experiment.
+- The design is still a draft or has material open gaps → keep the draft decision and next question in `.combo/work/<work>/WORK.md`.
+- Only if authorized realization is assigned here, not to the caller → continue to [implementation](implementation.md).

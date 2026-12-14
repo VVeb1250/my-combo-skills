@@ -1,6 +1,6 @@
 # Runtime verification capability
 
-Use when a consequential claim needs repeatable driving and observing of the actual product surface and existing checks do not suffice, or when maintaining a project's existing runtime harness. For a reusable harness, the deliverable is a faithful capability, not a generic launcher or an assertion that a test count proves the user experience. For a scoped observation, return actual evidence to the caller; do not create a harness by default. For a single simple check use the native surface directly if cheaper. A DOM or accessibility tree can establish semantics, not visual discoverability. An agent walkthrough is not human experience evidence. Preserve independent expectations and the caller's claim scope.
+**Use when:** a consequential claim needs repeatable driving and observing of the actual product surface and existing checks do not suffice, or when maintaining a project's existing runtime harness. For a reusable harness, the deliverable is a faithful capability, not a generic launcher or an assertion that a test count proves the user experience. For a scoped observation, return actual evidence to the caller; do not create a harness by default. For a single simple check use the native surface directly if cheaper. A DOM or accessibility tree can establish semantics, not visual discoverability. An agent walkthrough is not human experience evidence. Preserve independent expectations and the caller's claim scope.
 
 ## Discover the real surface
 

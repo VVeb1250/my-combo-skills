@@ -1,12 +1,20 @@
-# Acquire decision-relevant expertise or quality opportunity
+# Expertise: knowledge or practice that could change the approach
 
-Use for a consequential knowledge gap or quality opportunity that could change the approach, not every domain keyword. Even if a familiar solution works, consider domain mechanisms, perceptual relationships and expert techniques that could materially improve intended quality. State the decision or phenomenon at stake; stop when more discovery is unlikely to change it. Distinguish underused known capability from missing knowledge and unavailable operation; do not research merely to repeat known facts. An agent may not know it lacks expertise: seek a focused practice source when a demanding unfamiliar medium/domain has no grounded way to make or judge the result, when important choices are supported only by generic adjectives or intuitions, or when attempted improvements do not change actual quality. Do not wait for repeated failure when the missing operation or perceptual cue is already evident. Identify what expert would notice, decide, do or evaluate differently. First reuse relevant grounded project knowledge or installed specialist when applicable. Search sources appropriate to the decision: authoritative facts/standards, version-matched docs, credible expert breakdowns, community failures, actual artifacts or validated skills. Check scope, version, evidence, permissions and applicability. Distinguish expertise in judgment from tools for actual operations.
+**Use when:** a knowledge gap or a quality opportunity could change the approach, not for every domain keyword. You may not know what you lack, so also use it when:
+- the medium or domain is demanding and unfamiliar, and you have no grounded way to make or judge the result;
+- important choices rest only on generic adjectives or intuition;
+- attempted improvements do not change the actual quality.
+Do not wait for repeated failure when a missing operation or perceptual cue is already evident.
 
-Extract what changes the next decision, including tradeoffs against familiar approaches: a domain relationship, perceptual cue, decision heuristic, actual production step, boundary/exception or evaluation method. Verify applicability by using it on the actual problem, not by summarizing the source. Select the smallest applicable practice and use it on the current question. Do not create a skill from a search result or read a whole technique shelf. Return usable guidance, provenance and limits; admit reusable grounded knowledge only when future value warrants. If external skill is superior, use it for bounded work with caller scope, not a second lifecycle.
+## Do
 
-## At the point of need
+1. State the decision or phenomenon at stake, and what an expert would notice, decide, do or evaluate differently.
+2. Separate three cases: a capability you have but are not using, missing knowledge, an unavailable operation. Do not research what you already know.
+3. Reuse first. Existing project knowledge might answer it → [knowledge](../environment/knowledge.md). A problem-specific technique exists but you do not know its path → [technique shelf](../techniques/INDEX.md), choose one leaf only. A known technique path → open it directly.
+4. Then search sources that fit the decision: standards, version-matched docs (check the installed version, lockfile, local types and source first), credible expert breakdowns, community failure reports, real artifacts, validated skills. External evidence or factual uncertainty → [inquiry](../areas/inquiry/PROCESS.md). Never invent an API.
+5. Extract what changes the next decision: a domain relationship, a perceptual cue, a heuristic, a production step, an exception, an evaluation method, and its trade-off against the familiar approach. Even when the familiar solution works, look for the technique that would make it meaningfully better.
+6. Prove applicability by using it on the actual problem, not by summarizing the source.
 
-- Existing project knowledge might answer the decision or opportunity: [environment/knowledge.md](../environment/knowledge.md). Read narrow canonical owner
-- Problem-specific technique exists but exact path unknown: [techniques/INDEX.md](../techniques/INDEX.md). Select relevant leaf only
-- External evidence or factual uncertainty requires inquiry: [areas/inquiry/PROCESS.md](../areas/inquiry/PROCESS.md). Ground sources and applicability
-- Useful improvement requires actual creation/observation rather than more knowledge: [shared/capability.md](capability.md). Find faithful operation
+## Done when
+
+You return usable guidance with provenance and limits to the caller, applied to the current question. The improvement needs an actual operation rather than more knowledge → [capability](capability.md). Do not create a skill from a search result or read a whole shelf. If an installed external skill is better at this, use it for the bounded part within the caller's scope, not as a second lifecycle. Keep reusable grounded knowledge only when its future value is real.

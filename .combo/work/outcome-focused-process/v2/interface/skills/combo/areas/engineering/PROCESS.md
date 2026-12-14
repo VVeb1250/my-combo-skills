@@ -1,14 +1,18 @@
-# Actual software behavior progression
+# Engineering: real software behavior
 
-Focus on real requested behavior and technical ownership. Recover accepted intent/experience, actual system, affected callers, invariants, requirements, valid behavior and evidence. If behavior/mechanism is already clear, implement directly; do not redo design or spec. If unresolved, design at the level where different mechanisms would materially change required behavior. Do not guess experiential or domain intent just because code is available.
+**Use when:** the question is making software actually behave as intended: build, change, fix, restructure or survey code.
 
-Realize meaningful behavioral slices with independent expectations, actual mechanisms and feedback. If this map coordinates design and build, assign a scoped result to each and receive it back; do not schedule the same progression twice. Preserve valid behavior, security, accessibility, compatibility and performance. Use technical gardening where structural intervention earns its cost; not a repository-wide cleanup. Avoid shortcuts that satisfy examples without the intended input/state dependence. Verify actual behavior and relevant integrated effects, including negative/contrast cases when consequential. If intended experience is substantially unresolved, return to work for a deliberate focus on it rather than treating it as a coding detail.
+## Do
 
-## At the point of need
+1. Recover accepted intent or experience, the actual system, affected callers, invariants, requirements, valid behavior and evidence. Do not guess experiential or domain intent just because the code is available.
+2. Go where the question is:
+   - mechanism, responsibilities, interface or structure unresolved → [design](design.md): the real mechanism
+   - contract and mechanism established and construction authorized → [implementation](implementation.md): implement and observe. If behavior is already clear, go straight here; do not redo design or spec.
+   - architecture survey requested, or substantial cross-module friction → [architecture](architecture.md)
+   - authorized maintenance with valid behavior pinned → [gardening](gardening.md)
+3. Design only at the level where different mechanisms would change required behavior. Build in meaningful behavioral slices with independent expectations, real mechanisms and feedback. When this page coordinates design and build, each returns its scoped result here; do not schedule the same progression twice.
+4. Keep valid behavior, security, accessibility, compatibility and performance. No shortcut that satisfies the examples without the intended input or state dependence (a function that returns 100 for input 10 instead of squaring passes the one test and nothing else).
 
-- Mechanism, responsibilities, interface or structural design unresolved: [areas/engineering/design.md](design.md). Establish real mechanism
-- Contract and mechanism sufficiently established; construction authorized: [areas/engineering/implementation.md](implementation.md). Implement and observe
-- Architecture survey requested or substantial cross-module friction: [areas/engineering/architecture.md](architecture.md). Trace actual structural ownership
-- Authorized maintenance with valid behavior pinned: [areas/engineering/gardening.md](gardening.md). Make justified structural change
-- Material acceptance or integrated behavior proof missing: [core/evidence.md](../../core/evidence.md). Get actual evidence
-- New governing quality question or materially invalidated dependency: [core/work.md](../../core/work.md). Reconcile affected work only
+## Done when
+
+Actual behavior and relevant integrated effects are verified, including negative and contrasting cases when consequential. Material acceptance or integrated proof missing → [evidence](../../core/evidence.md). If the intended experience is substantially unresolved, or a dependency is invalidated → [work](../../core/work.md) for a deliberate focus, reconciling affected work only; do not treat it as a coding detail.

@@ -1,5 +1,5 @@
 {
-  "status": "v2.10 compact decision-local navigation candidate; design-only; not installed or behaviorally validated.",
+  "status": "v2.11 renovated wording; v2.10 compact decision-local navigation candidate; design-only; not installed or behaviorally validated.",
   "base": "interface/skills/combo/ (POLICY.md at interface root)",
   "nodes": [
     {
@@ -265,6 +265,14 @@
       "role": "Authorized external handoff",
       "input": "Accepted scope, actual artifact, destination, permissions",
       "output": "Confirmed delivery or reported limitation"
+    },
+    {
+      "id": "IN",
+      "path": "shared/intake.md",
+      "group": "Shared",
+      "role": "Triage a raw external issue, report or PR into a verified disposition",
+      "input": "Raw request, discussion, actual project, tracker conventions",
+      "output": "Disposition, readiness, evidence; no implementation"
     },
     {
       "id": "PR",
@@ -631,6 +639,34 @@
       "type": "exit"
     },
     {
+      "from": "SK",
+      "to": "F",
+      "when": "Consequential decision ungrounded; no coordinator needed",
+      "result": "Construct decision context and return",
+      "type": "hop"
+    },
+    {
+      "from": "SK",
+      "to": "GR",
+      "when": "Grill or stress-test shared design",
+      "result": "Resolve ready human choices; confirm understanding before acting",
+      "type": "direct"
+    },
+    {
+      "from": "SK",
+      "to": "SP",
+      "type": "direct",
+      "when": "Reviewable specification or contract requested",
+      "result": "Draft or amend within scope; no implied build"
+    },
+    {
+      "from": "SK",
+      "to": "IN",
+      "when": "A raw external issue, report or PR",
+      "result": "Verify claim and readiness; no implementation",
+      "type": "direct"
+    },
+    {
       "from": "W",
       "to": "PP",
       "when": "Value, adoption or viability",
@@ -736,6 +772,20 @@
       "type": "exit"
     },
     {
+      "from": "W",
+      "to": "KN",
+      "when": "Changed proposition may invalidate cross-document claims",
+      "result": "Trace actual consumers and reconcile within scope",
+      "type": "hop"
+    },
+    {
+      "from": "W",
+      "to": "SP",
+      "when": "Binding design change needed after a premise fails",
+      "result": "Change waits for authorization through specification",
+      "type": "hop"
+    },
+    {
       "from": "F",
       "to": "KN",
       "when": "Missing or stale project understanding affects decision",
@@ -769,6 +819,62 @@
       "when": "Governing objective/dependency changes without active coordinating caller",
       "result": "Coordinate affected results; otherwise return to caller",
       "type": "transfer"
+    },
+    {
+      "from": "F",
+      "to": "KS",
+      "when": "Knowledge gap or quality opportunity changes approach",
+      "result": "Find applicable principles, alternatives and limits",
+      "type": "hop"
+    },
+    {
+      "from": "F",
+      "to": "CA",
+      "when": "Underused/missing operation could improve creation, observation or fidelity",
+      "result": "Validate proportionate operation",
+      "type": "hop"
+    },
+    {
+      "from": "F",
+      "to": "EX",
+      "when": "Consequential hypothesis or alternative needs observation",
+      "result": "Return discriminating probe evidence",
+      "type": "hop"
+    },
+    {
+      "from": "F",
+      "to": "RS",
+      "when": "Relevant accepted intent not grounded",
+      "result": "Read applicable canonical sections",
+      "type": "read"
+    },
+    {
+      "from": "F",
+      "to": "RW",
+      "when": "Driver, hypothesis or decision context costly to reconstruct",
+      "result": "Retain in existing work with status and owner pointers",
+      "type": "write"
+    },
+    {
+      "from": "F",
+      "to": "KN",
+      "when": "Reusable grounded relationship or validated lesson",
+      "result": "Preserve at knowledge owner",
+      "type": "hop"
+    },
+    {
+      "from": "F",
+      "to": "WF",
+      "when": "Questions/dependencies exceed useful working context",
+      "result": "Map frontier and fog; return next question",
+      "type": "hop"
+    },
+    {
+      "from": "F",
+      "to": "DM",
+      "when": "Ambiguous domain meaning or relationship",
+      "result": "Ground semantics and contrasting cases",
+      "type": "hop"
     },
     {
       "from": "I",
@@ -939,6 +1045,13 @@
       "type": "transfer"
     },
     {
+      "from": "PP",
+      "to": "RW",
+      "type": "write",
+      "when": "A material opportunity hypothesis, critical assumption or value finding affects future decisions",
+      "result": "Write to existing work or draft with source, uncertainty and next decision; do not claim approval"
+    },
+    {
       "from": "CP",
       "to": "CD",
       "when": "Expressive direction unresolved or actual evidence undermines it",
@@ -988,6 +1101,13 @@
       "type": "transfer"
     },
     {
+      "from": "CP",
+      "to": "CA",
+      "type": "hop",
+      "when": "A missing or underused creation or perception operation materially affects intended quality",
+      "result": "Acquire or use a proportionate operation for the next meaningful candidate"
+    },
+    {
       "from": "CD",
       "to": "CS",
       "when": "Underdetermined direction, first-candidate fixation or shallow alternatives",
@@ -1014,6 +1134,20 @@
       "when": "Material grounded expressive lesson is useful in future",
       "result": "Preserve evidence/limits; not a universal style rule",
       "type": "hop"
+    },
+    {
+      "from": "CD",
+      "to": "RS",
+      "type": "write",
+      "when": "Material direction is already authorized or a delegated decision is settled",
+      "result": "Write at canonical design owner before dependent work; human taste approval remains separate"
+    },
+    {
+      "from": "CD",
+      "to": "RW",
+      "type": "write",
+      "when": "Direction still provisional but important to next session or decision",
+      "result": "Retain hypothesis, candidate references and next question in existing work"
     },
     {
       "from": "CS",
@@ -1056,6 +1190,27 @@
       "when": "Whole coherent and detailed realization assigned here, not owned by caller",
       "result": "Refine actual craft; otherwise return whole candidate",
       "type": "forward"
+    },
+    {
+      "from": "CC",
+      "to": "RW",
+      "type": "write",
+      "when": "Whole candidate or rejected alternative has load-bearing implications or expensive recovery",
+      "result": "Preserve artifact pointer, rationale, limitations and next question in current work"
+    },
+    {
+      "from": "CC",
+      "to": "TL",
+      "type": "hop",
+      "when": "A 2D composition or layout requires focused visual construction or diagnosis",
+      "result": "Use real content and whole arrangement; return candidate/finding"
+    },
+    {
+      "from": "CC",
+      "to": "TC",
+      "type": "hop",
+      "when": "A spatial or 3D composition requires focused form, massing or camera work",
+      "result": "Use actual blockout/views; return spatial candidate"
     },
     {
       "from": "CF",
@@ -1105,6 +1260,34 @@
       "when": "Required visual parity, functional or human claim lacks evidence",
       "result": "Obtain scoped proof or state limit",
       "type": "hop"
+    },
+    {
+      "from": "CF",
+      "to": "RA",
+      "type": "write",
+      "when": "Consequential craft comparison or artifact observation is needed for later acceptance",
+      "result": "Preserve actual render/playback/revision and scoped limits; no synthetic score"
+    },
+    {
+      "from": "CF",
+      "to": "TL",
+      "type": "hop",
+      "when": "Type, grouping, hierarchy or layout treatment is the dominant 2D craft problem",
+      "result": "Improve the actual visual relation, compare at relevant scale"
+    },
+    {
+      "from": "CF",
+      "to": "TT",
+      "type": "hop",
+      "when": "Motion, editing, feedback timing or sequence is the dominant craft problem",
+      "result": "Inspect actual playback and refine the responsible temporal relation"
+    },
+    {
+      "from": "CF",
+      "to": "TC",
+      "type": "hop",
+      "when": "Form, material, lighting or spatial composition is the dominant craft problem",
+      "result": "Inspect relevant actual views and refine spatial relations"
     },
     {
       "from": "XP",
@@ -1184,6 +1367,13 @@
       "type": "hop"
     },
     {
+      "from": "XI",
+      "to": "RW",
+      "type": "write",
+      "when": "Interaction hypothesis, material walkthrough result or unresolved human validation affects later work",
+      "result": "Preserve actual scenario/evidence and provisional status in existing work"
+    },
+    {
       "from": "XG",
       "to": "EX",
       "when": "Dynamics, economy, balance or feel hypothesis needs empirical playable probe",
@@ -1231,6 +1421,20 @@
       "when": "Actual play or behavior claim needs scoped evidence",
       "result": "Distinguish simulation, playthrough and human enjoyment",
       "type": "hop"
+    },
+    {
+      "from": "XG",
+      "to": "RW",
+      "type": "write",
+      "when": "Playable hypothesis, tuning observation or meaningful candidate affects future play/design decisions",
+      "result": "Preserve actual prototype, accepted pillars pointer, conditions and unresolved judgment"
+    },
+    {
+      "from": "XG",
+      "to": "TG",
+      "type": "hop",
+      "when": "The playable question specifically concerns responsiveness, physicality, feedback or intention support",
+      "result": "Isolate and tune actual feel-related cause; return to gameplay"
     },
     {
       "from": "EP",
@@ -1338,6 +1542,13 @@
       "type": "forward"
     },
     {
+      "from": "ED",
+      "to": "RW",
+      "type": "write",
+      "when": "Consequential mechanism design remains a draft or has material open gaps",
+      "result": "Preserve draft decision and next question in existing work/design owner"
+    },
+    {
       "from": "EI",
       "to": "ED",
       "when": "Necessary mechanism or ownership remains unresolved",
@@ -1392,6 +1603,13 @@
       "when": "Earlier binding premise/dependency invalidated",
       "result": "Reopen affected work and evidence only",
       "type": "transfer"
+    },
+    {
+      "from": "EI",
+      "to": "RA",
+      "type": "write",
+      "when": "Consequential independent observation or behavior verification needed for later work",
+      "result": "Preserve real scoped evidence, revision and applicable conditions"
     },
     {
       "from": "EG",
@@ -1569,6 +1787,20 @@
       "type": "hop"
     },
     {
+      "from": "DX",
+      "to": "TS",
+      "when": "Symptom involves conflicting state, races, cancellation, resource lifetime or invalid transitions",
+      "result": "Trace actual writer/owner and adversarial ordering",
+      "type": "hop"
+    },
+    {
+      "from": "DX",
+      "to": "TQ",
+      "when": "Slow operation may arise from database round trips, query execution or data distribution",
+      "result": "Trace actual callers and compare faithful plans/measurements",
+      "type": "hop"
+    },
+    {
       "from": "SP",
       "to": "I",
       "when": "Material human-owned intent or authority unresolved",
@@ -1737,11 +1969,81 @@
       "type": "hop"
     },
     {
+      "from": "WF",
+      "to": "CA",
+      "when": "Operation prerequisite",
+      "result": "Acquire faithful authorized capability",
+      "type": "hop"
+    },
+    {
+      "from": "WF",
+      "to": "HA",
+      "when": "Human-only access/action prerequisite",
+      "result": "State precise action and blocker",
+      "type": "hop"
+    },
+    {
+      "from": "WF",
+      "to": "RW",
+      "when": "Existing map or frontier needed",
+      "result": "Read selected work/tracker and relevant owner pointers",
+      "type": "read"
+    },
+    {
+      "from": "WF",
+      "to": "RW",
+      "when": "Material decision, new sharp question, changed fog/dependency or scope",
+      "result": "Update same map and canonical pointers",
+      "type": "write"
+    },
+    {
       "from": "ST",
       "to": "HA",
       "when": "A human-only operation is truly required to obtain evidence",
       "result": "State precise prerequisite and actual result/blocker",
       "type": "hop"
+    },
+    {
+      "from": "GR",
+      "to": "KN",
+      "when": "Existing project terms, decisions or evidence may answer or constrain questions",
+      "result": "Read relevant owner and actual evidence before asking",
+      "type": "hop"
+    },
+    {
+      "from": "GR",
+      "to": "DM",
+      "when": "A term or relationship is ambiguous, changed or conflicts with project reality",
+      "result": "Ground meaning and preserve agreed semantics",
+      "type": "hop"
+    },
+    {
+      "from": "GR",
+      "to": "QP",
+      "when": "A frontier question depends on facts the agent can investigate",
+      "result": "Obtain evidence; do not ask user to provide lookup facts",
+      "type": "hop"
+    },
+    {
+      "from": "GR",
+      "to": "EX",
+      "when": "Human-owned choice requires an actual comparison or prototype to be meaningful",
+      "result": "Produce faithful bounded evidence; return for real human decision",
+      "type": "hop"
+    },
+    {
+      "from": "GR",
+      "to": "RS",
+      "when": "Material human-owned decision actually settled within authority",
+      "result": "Write canonical intent/decision owner, not an inferred approval",
+      "type": "write"
+    },
+    {
+      "from": "GR",
+      "to": "RW",
+      "when": "Unresolved frontier or significant answer costly to reconstruct",
+      "result": "Update existing work map, dependency/status and canonical pointer",
+      "type": "write"
     },
     {
       "from": "DE",
@@ -1758,6 +2060,48 @@
       "type": "read"
     },
     {
+      "from": "IN",
+      "to": "DX",
+      "when": "Reported defect needs reproduction",
+      "result": "Reproduce or narrow cause before debating a fix",
+      "type": "hop"
+    },
+    {
+      "from": "IN",
+      "to": "E",
+      "when": "Proposed artifact or fix needs verification",
+      "result": "Exercise it on the original surface, isolated if untrusted",
+      "type": "hop"
+    },
+    {
+      "from": "IN",
+      "to": "I",
+      "when": "Owner's choice decides disposition",
+      "result": "Resolve choice or block dependent disposition",
+      "type": "hop"
+    },
+    {
+      "from": "IN",
+      "to": "ST",
+      "when": "Knowledge only the reporter or another person holds",
+      "result": "Return questions or actual answers with limits",
+      "type": "hop"
+    },
+    {
+      "from": "IN",
+      "to": "HA",
+      "when": "Human-only step for ready work",
+      "result": "State precise action and blocker",
+      "type": "hop"
+    },
+    {
+      "from": "IN",
+      "to": "W",
+      "when": "Agent-ready work with a brief",
+      "result": "Coordinate as new work; intake itself does not implement",
+      "type": "transfer"
+    },
+    {
       "from": "PR",
       "to": "RI",
       "when": "Managed entry or unknown/stale route",
@@ -1770,6 +2114,48 @@
       "when": "Authorized bootstrap, stable owner/route or active-work lifecycle change",
       "result": "Update relevant navigation owner only; never hand-edit generated views or reindex routine work",
       "type": "write"
+    },
+    {
+      "from": "PR",
+      "to": "QP",
+      "when": "Onboarding fact gap remains after exploration",
+      "result": "Investigate the actual project and sources",
+      "type": "hop"
+    },
+    {
+      "from": "PR",
+      "to": "EX",
+      "when": "Onboarding claim needs a probe",
+      "result": "Discriminating observation",
+      "type": "hop"
+    },
+    {
+      "from": "PR",
+      "to": "I",
+      "when": "User-owned gap survives onboarding investigation",
+      "result": "Resolve or block dependent claims",
+      "type": "hop"
+    },
+    {
+      "from": "PR",
+      "to": "GR",
+      "when": "Several interdependent user-owned onboarding gaps",
+      "result": "Walk the decision tree with the user",
+      "type": "hop"
+    },
+    {
+      "from": "PR",
+      "to": "WF",
+      "when": "Onboarding question space too large to hold",
+      "result": "Map frontier and fog",
+      "type": "hop"
+    },
+    {
+      "from": "PR",
+      "to": "KN",
+      "when": "Retiring or moving records",
+      "result": "Follow knowledge preservation rules",
+      "type": "hop"
     },
     {
       "from": "KN",
@@ -1804,6 +2190,20 @@
       "to": "PR",
       "when": "Durable owner/route not discoverable",
       "result": "Update existing navigation only",
+      "type": "hop"
+    },
+    {
+      "from": "KN",
+      "to": "E",
+      "when": "Consequential documented claim has unclear/conflicting support",
+      "result": "Check primary evidence; return limits",
+      "type": "hop"
+    },
+    {
+      "from": "KN",
+      "to": "I",
+      "when": "Contradiction changes accepted intent or human authority",
+      "result": "Resolve authority or record blocked choice",
       "type": "hop"
     },
     {
@@ -1968,132 +2368,6 @@
       "type": "hop"
     },
     {
-      "from": "TB",
-      "to": "TE",
-      "when": "Comparator, metric or noise validity unclear",
-      "result": "Ground evaluation design before claim",
-      "type": "hop"
-    },
-    {
-      "from": "TR",
-      "to": "CA",
-      "when": "Runtime needs a missing operation or faithful fallback beyond this method",
-      "result": "Supply the missing operation or precise limit; do not re-enter same runtime question",
-      "type": "hop"
-    },
-    {
-      "from": "PP",
-      "to": "RW",
-      "type": "write",
-      "when": "A material opportunity hypothesis, critical assumption or value finding affects future decisions",
-      "result": "Write to existing work or draft with source, uncertainty and next decision; do not claim approval"
-    },
-    {
-      "from": "CD",
-      "to": "RS",
-      "type": "write",
-      "when": "Material direction is already authorized or a delegated decision is settled",
-      "result": "Write at canonical design owner before dependent work; human taste approval remains separate"
-    },
-    {
-      "from": "CD",
-      "to": "RW",
-      "type": "write",
-      "when": "Direction still provisional but important to next session or decision",
-      "result": "Retain hypothesis, candidate references and next question in existing work"
-    },
-    {
-      "from": "CC",
-      "to": "RW",
-      "type": "write",
-      "when": "Whole candidate or rejected alternative has load-bearing implications or expensive recovery",
-      "result": "Preserve artifact pointer, rationale, limitations and next question in current work"
-    },
-    {
-      "from": "CF",
-      "to": "RA",
-      "type": "write",
-      "when": "Consequential craft comparison or artifact observation is needed for later acceptance",
-      "result": "Preserve actual render/playback/revision and scoped limits; no synthetic score"
-    },
-    {
-      "from": "XI",
-      "to": "RW",
-      "type": "write",
-      "when": "Interaction hypothesis, material walkthrough result or unresolved human validation affects later work",
-      "result": "Preserve actual scenario/evidence and provisional status in existing work"
-    },
-    {
-      "from": "XG",
-      "to": "RW",
-      "type": "write",
-      "when": "Playable hypothesis, tuning observation or meaningful candidate affects future play/design decisions",
-      "result": "Preserve actual prototype, accepted pillars pointer, conditions and unresolved judgment"
-    },
-    {
-      "from": "ED",
-      "to": "RW",
-      "type": "write",
-      "when": "Consequential mechanism design remains a draft or has material open gaps",
-      "result": "Preserve draft decision and next question in existing work/design owner"
-    },
-    {
-      "from": "EI",
-      "to": "RA",
-      "type": "write",
-      "when": "Consequential independent observation or behavior verification needed for later work",
-      "result": "Preserve real scoped evidence, revision and applicable conditions"
-    },
-    {
-      "from": "CP",
-      "to": "CA",
-      "type": "hop",
-      "when": "A missing or underused creation or perception operation materially affects intended quality",
-      "result": "Acquire or use a proportionate operation for the next meaningful candidate"
-    },
-    {
-      "from": "CC",
-      "to": "TL",
-      "type": "hop",
-      "when": "A 2D composition or layout requires focused visual construction or diagnosis",
-      "result": "Use real content and whole arrangement; return candidate/finding"
-    },
-    {
-      "from": "CC",
-      "to": "TC",
-      "type": "hop",
-      "when": "A spatial or 3D composition requires focused form, massing or camera work",
-      "result": "Use actual blockout/views; return spatial candidate"
-    },
-    {
-      "from": "CF",
-      "to": "TL",
-      "type": "hop",
-      "when": "Type, grouping, hierarchy or layout treatment is the dominant 2D craft problem",
-      "result": "Improve the actual visual relation, compare at relevant scale"
-    },
-    {
-      "from": "CF",
-      "to": "TT",
-      "type": "hop",
-      "when": "Motion, editing, feedback timing or sequence is the dominant craft problem",
-      "result": "Inspect actual playback and refine the responsible temporal relation"
-    },
-    {
-      "from": "CF",
-      "to": "TC",
-      "type": "hop",
-      "when": "Form, material, lighting or spatial composition is the dominant craft problem",
-      "result": "Inspect relevant actual views and refine spatial relations"
-    },
-    {
-      "from": "XG",
-      "to": "TG",
-      "type": "hop",
-      "when": "The playable question specifically concerns responsiveness, physicality, feedback or intention support",
-      "result": "Isolate and tune actual feel-related cause; return to gameplay"
-    },
-    {
       "from": "TI",
       "to": "TL",
       "type": "hop",
@@ -2122,178 +2396,17 @@
       "result": "Focused game-feel practice"
     },
     {
-      "from": "SK",
-      "to": "F",
-      "when": "Consequential decision ungrounded; no coordinator needed",
-      "result": "Construct decision context and return",
-      "type": "hop"
-    },
-    {
-      "from": "F",
-      "to": "KS",
-      "when": "Knowledge gap or quality opportunity changes approach",
-      "result": "Find applicable principles, alternatives and limits",
-      "type": "hop"
-    },
-    {
-      "from": "F",
-      "to": "CA",
-      "when": "Underused/missing operation could improve creation, observation or fidelity",
-      "result": "Validate proportionate operation",
-      "type": "hop"
-    },
-    {
-      "from": "F",
-      "to": "EX",
-      "when": "Consequential hypothesis or alternative needs observation",
-      "result": "Return discriminating probe evidence",
-      "type": "hop"
-    },
-    {
-      "from": "F",
-      "to": "RS",
-      "when": "Relevant accepted intent not grounded",
-      "result": "Read applicable canonical sections",
-      "type": "read"
-    },
-    {
-      "from": "F",
-      "to": "RW",
-      "when": "Driver, hypothesis or decision context costly to reconstruct",
-      "result": "Retain in existing work with status and owner pointers",
-      "type": "write"
-    },
-    {
-      "from": "F",
-      "to": "KN",
-      "when": "Reusable grounded relationship or validated lesson",
-      "result": "Preserve at knowledge owner",
-      "type": "hop"
-    },
-    {
-      "from": "SK",
-      "to": "GR",
-      "when": "Grill or stress-test shared design",
-      "result": "Resolve ready human choices; confirm understanding before acting",
-      "type": "direct"
-    },
-    {
-      "from": "F",
-      "to": "WF",
-      "when": "Questions/dependencies exceed useful working context",
-      "result": "Map frontier and fog; return next question",
-      "type": "hop"
-    },
-    {
-      "from": "F",
-      "to": "DM",
-      "when": "Ambiguous domain meaning or relationship",
-      "result": "Ground semantics and contrasting cases",
-      "type": "hop"
-    },
-    {
-      "from": "GR",
-      "to": "KN",
-      "when": "Existing project terms, decisions or evidence may answer or constrain questions",
-      "result": "Read relevant owner and actual evidence before asking",
-      "type": "hop"
-    },
-    {
-      "from": "GR",
-      "to": "DM",
-      "when": "A term or relationship is ambiguous, changed or conflicts with project reality",
-      "result": "Ground meaning and preserve agreed semantics",
-      "type": "hop"
-    },
-    {
-      "from": "GR",
-      "to": "QP",
-      "when": "A frontier question depends on facts the agent can investigate",
-      "result": "Obtain evidence; do not ask user to provide lookup facts",
-      "type": "hop"
-    },
-    {
-      "from": "GR",
-      "to": "EX",
-      "when": "Human-owned choice requires an actual comparison or prototype to be meaningful",
-      "result": "Produce faithful bounded evidence; return for real human decision",
-      "type": "hop"
-    },
-    {
-      "from": "GR",
-      "to": "RS",
-      "when": "Material human-owned decision actually settled within authority",
-      "result": "Write canonical intent/decision owner, not an inferred approval",
-      "type": "write"
-    },
-    {
-      "from": "GR",
-      "to": "RW",
-      "when": "Unresolved frontier or significant answer costly to reconstruct",
-      "result": "Update existing work map, dependency/status and canonical pointer",
-      "type": "write"
-    },
-    {
-      "from": "WF",
-      "to": "CA",
-      "when": "Operation prerequisite",
-      "result": "Acquire faithful authorized capability",
-      "type": "hop"
-    },
-    {
-      "from": "WF",
-      "to": "HA",
-      "when": "Human-only access/action prerequisite",
-      "result": "State precise action and blocker",
-      "type": "hop"
-    },
-    {
-      "from": "WF",
-      "to": "RW",
-      "when": "Existing map or frontier needed",
-      "result": "Read selected work/tracker and relevant owner pointers",
-      "type": "read"
-    },
-    {
-      "from": "WF",
-      "to": "RW",
-      "when": "Material decision, new sharp question, changed fog/dependency or scope",
-      "result": "Update same map and canonical pointers",
-      "type": "write"
-    },
-    {
-      "from": "KN",
-      "to": "E",
-      "when": "Consequential documented claim has unclear/conflicting support",
-      "result": "Check primary evidence; return limits",
-      "type": "hop"
-    },
-    {
-      "from": "KN",
-      "to": "I",
-      "when": "Contradiction changes accepted intent or human authority",
-      "result": "Resolve authority or record blocked choice",
-      "type": "hop"
-    },
-    {
-      "from": "W",
-      "to": "KN",
-      "when": "Changed proposition may invalidate cross-document claims",
-      "result": "Trace actual consumers and reconcile within scope",
-      "type": "hop"
-    },
-    {
-      "from": "SK",
-      "to": "SP",
-      "type": "direct",
-      "when": "Reviewable specification or contract requested",
-      "result": "Draft or amend within scope; no implied build"
-    },
-    {
       "from": "TF",
       "to": "CA",
       "when": "Reusable checker needs a validated invocation or discoverable operation",
       "result": "Validate and expose the existing check with coverage, synchronization and limits",
+      "type": "hop"
+    },
+    {
+      "from": "TB",
+      "to": "TE",
+      "when": "Comparator, metric or noise validity unclear",
+      "result": "Ground evaluation design before claim",
       "type": "hop"
     },
     {
@@ -2304,17 +2417,10 @@
       "type": "hop"
     },
     {
-      "from": "DX",
-      "to": "TS",
-      "when": "Symptom involves conflicting state, races, cancellation, resource lifetime or invalid transitions",
-      "result": "Trace actual writer/owner and adversarial ordering",
-      "type": "hop"
-    },
-    {
-      "from": "DX",
-      "to": "TQ",
-      "when": "Slow operation may arise from database round trips, query execution or data distribution",
-      "result": "Trace actual callers and compare faithful plans/measurements",
+      "from": "TR",
+      "to": "CA",
+      "when": "Runtime needs a missing operation or faithful fallback beyond this method",
+      "result": "Supply the missing operation or precise limit; do not re-enter same runtime question",
       "type": "hop"
     }
   ],

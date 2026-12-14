@@ -1,18 +1,29 @@
-# Reviewable material design and contract
+# Specification: a reviewable design contract
 
-Use when intended design needs a human-readable binding agreement or consequential amendment, not every exploration. Recover actual domain, accepted baseline, living draft, decisions, constraints, freedom and open hypotheses. Identify what would satisfy wording while missing purpose.
+**Use when:** an intended design needs a human-readable binding agreement, a spec is being reviewed, or an accepted design changes materially. Not for every exploration; ordinary design does not require a contract.
 
-Write the smallest connected intended model a future reader can reason from: purpose/experience, relevant actors or phenomena, responsibilities and relationships, required observable behavior, constraints, meaningful contrast/failure scenarios, dependencies and delegated freedom. Keep quality goals distinct from required observable consequences and suggested implementation. Explain load-bearing rationale and legitimate alternatives. Do not freeze an uncertain experiential hypothesis or prescribe mechanisms without need. Link related owners at the point their decision matters. State independent acceptance evidence or testing seams, including qualitative artifact/human judgment when appropriate; don't treat the design's own claims as proof.
+## Do
 
-Develop the document as decisions crystallize. Patch canonical design rather than append a transcript. Keep binding requirements, guidance/examples, delegated choices and open assumptions distinguishable; draft changes separately from accepted baseline. Record actual scope/revision/authority; silence, commit and prototype do not constitute approval. Upon authorized supersession, reconcile changed binding propositions, affected scenarios/interfaces/consumers and unresolved impact; preserve unaffected authority. A critical gap blocks dependent build, not authorized exploration. Return reviewable contract/draft and limits; stop if spec-only.
+1. **Recover** the actual domain, accepted baseline, living draft, decisions, constraints, freedom and open hypotheses. Keep proposed changes separate from the accepted baseline.
+2. **Find what could satisfy the wording but miss the purpose.** Build one plausible implementation that passes the text and violates the intent; if it exists, add the requirement, constraint or acceptance example that rules it out.
+3. **Write the smallest connected model a future reader can reason from:** purpose and experience, the relevant actors or phenomena, responsibilities and relationships, required observable behavior, constraints, contrast and failure scenarios, dependencies, delegated freedom. Keep quality goals, required observable consequences and suggested implementation distinct. Explain load-bearing reasons and legitimate alternatives. Do not freeze an uncertain experiential hypothesis or prescribe mechanisms without need. Link related owners where their decision matters.
+4. **State acceptance** that is independent of the design's own claims: invariants, behavioral scenarios with negative cases, artifact comparison or human judgment where appropriate, and what each check cannot establish.
+5. **Close gaps at their owner** instead of with plausible prose:
+   - user-owned intent or authority unresolved → [intent](../core/intent.md) (if intent called you for this same question, return the gap instead);
+   - a consequential mechanism is missing → [design](../areas/engineering/design.md);
+   - a consequential scenario is unresolved → [interaction](../areas/experience/interaction.md);
+   - consequential gameplay behavior is unresolved → [gameplay](../areas/experience/gameplay.md);
+   - an expressive direction gap changes the contract → [direction](../areas/creative/direction.md);
+   - feasibility or quality is uncertain → [experiment](experiment.md); the hypothesis stays provisional.
 
-## At the point of need
+## Done when
 
-- Material human-owned intent or authority unresolved: [core/intent.md](../core/intent.md). Resolve bounded choice; if caller is intent, do not recurse on same question
-- Consequential mechanism missing: [areas/engineering/design.md](../areas/engineering/design.md). Return bounded mechanism design
-- Consequential scenario unresolved: [areas/experience/interaction.md](../areas/experience/interaction.md). Return bounded interaction decision
-- Consequential gameplay behavior unresolved: [areas/experience/gameplay.md](../areas/experience/gameplay.md). Return hypothesis or settled decision
-- Expressive direction gap changes contract: [areas/creative/direction.md](../areas/creative/direction.md). Return bounded direction
-- Feasibility or quality uncertain: [shared/experiment.md](experiment.md). Return actual evidence; hypothesis remains provisional
-- Consequential design accepted/authorized: `.combo/specs/ or existing canonical design/spec/GDD/Art Bible`. Write canonical binding scope, freedom and authority before dependent production
-- Authorized changed contract invalidates dependencies: [core/work.md](../core/work.md). Reconcile affected work; do not restart unaffected results
+The contract or draft is reviewable, with open questions and delegated space visible, and its scope, revision and source of authority recorded. Silence, a commit or a prototype is not approval. Patch the canonical design as decisions settle; do not append a transcript. A consequential design accepted or authorized → write its binding scope, freedom and authority to `.combo/specs/ or existing canonical design/spec/GDD/Art Bible` before dependent production. A critical gap blocks dependent build, not authorized exploration. Stop if spec-only.
+
+## Example
+
+"Connect every base to the road network" passes with a graph that merely touches each base. If vehicles must actually reach it, require traversable route geometry under the vehicle's slope and width limits, and say how that is checked.
+
+## Changing an accepted contract
+
+Keep the old baseline until the change is authorized; reconcile the changed propositions, affected scenarios, interfaces and consumers; keep unaffected authority. An authorized changed contract invalidates dependencies → [work](../core/work.md): reconcile affected work only, no restart.

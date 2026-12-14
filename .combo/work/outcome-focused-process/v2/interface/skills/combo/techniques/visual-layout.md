@@ -1,6 +1,6 @@
 # Visual layout: from content to composition
 
-Use when visual identity or layout quality materially depends on the relationships of 2D content (web, slides, editorial, UI, poster). Do not treat it as a universal style or an obligatory frontend workflow. Preserve approved systems and reference fidelity.
+**Use when:** visual identity or layout quality materially depends on the relationships of 2D content (web, slides, editorial, UI, poster). Do not treat it as a universal style or an obligatory frontend workflow. Preserve approved systems and reference fidelity.
 
 **Build the actual arrangement.** Select the content's primary visual or semantic event; decide how secondary content relates to it. Arrange real words/images/data at meaningful sizes before filling containers. Explore whether a continuous surface, distinct grouping, sequence, spatial frame or another relationship serves the material. Choose typography for meaning, legibility, hierarchy and voice; choose spacing and alignment to establish relationships. Use appropriate images/assets rather than placeholder decoration if those are central to the direction. Avoid treating cards, gradients, type pairings or animation as automatically good or bad.
 

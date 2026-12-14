@@ -1,12 +1,22 @@
-# Causal recurrence prevention, selective retro, authoring
+# Improvement: recurrence prevention, retro, authoring
 
-Use for explicit retrospective/authoring or material evidence of process-level weakness, not every product defect or completed task. Ordinary stale or redundant project knowledge is owned by knowledge.md and can be reconciled at use; enter this method only if evidence points to a recurring agent/process failure or explicit improvement request. A completed task alone does not justify a new lesson, rule or retro. Inspect actual authorized trace/artifacts, distinguish activation, discovery, unclear intent, judgment, missing tool, implementation, interruption and misleading evaluation. If instruction was never seen, repair discovery before duplicating prose. If observed behavior already correct, don't add rule. Choose smallest causal intervention: interface cue, method, tool, structural check, retire obsolete pattern or no change. Avoid automatic global policy edits or default extra agents.
+**Use when:** the user asks for a retro or skill authoring, or there is material evidence of a recurring agent or process failure. Not for every product defect or finished task; stale project knowledge is handled in [knowledge](knowledge.md) at use.
 
-For skill authoring read actual owners and intended behavior, construct concise conditional entry/links at point of need, specify expected and forbidden behavior and actual observation. Compare native baseline and candidate where feasible; test negative cases, token/cost and outcome quality. Keep authority and installation separate. Preserve justified reusable findings only; report untested hypothesis and no-change outcome honestly.
+## Shared rules
 
-## At the point of need
+- Inspect the actual authorized trace and artifacts. Name the failure type: activation, discovery, unclear intent, judgment, missing tool, implementation, interruption, misleading evaluation. Actual process cause unexplained → [diagnosis](../shared/diagnosis.md).
+- If the instruction was never seen, fix discovery before duplicating text. If the observed behavior was already correct, add no rule.
+- Choose the smallest causal intervention: an interface cue, a method change, a tool, a structural check, retiring an obsolete pattern, or no change. No automatic global policy edits, no default extra agents.
 
-- Actual process cause unexplained: [shared/diagnosis.md](../shared/diagnosis.md). Ground causal finding
-- Candidate improvement needs comparison: [shared/experiment.md](../shared/experiment.md). Run scoped behavior probe when authorized
-- Validated reusable lesson affects future work: [environment/knowledge.md](knowledge.md). Record grounded conclusion
-- Explicit authorized installation/migration of validated change: [environment/maintenance.md](maintenance.md). Verify host/profile compatibility
+## Selective retro
+
+Only on request or material evidence: repeated process-level failures, a significant failure despite following the process, or a clearly better way of working. Separate a process weakness from an isolated error or changed intent; keep only durable learning. Validated reusable lesson → [knowledge](knowledge.md). Concluding "no change" is valid.
+
+## Skill authoring
+
+1. Read the actual owners and intended behavior; re-read original sources; keep provenance.
+2. For each behavior define an observable trigger, what the agent perceives and decides, the action, the produced result and the exit, with a positive case and a negative case that must not activate.
+3. Put the trigger at the point of need as "condition → page or record → expected result". One owner per rule; inline steps every branch needs; link branch-only detail.
+4. Write instructions as trigger → action → produced result with a concrete example. Shorten by removing duplicate, obsolete or irrelevant text before compressing wording; never cut the reasoning that changes behavior.
+5. Candidate improvement needs comparison → [experiment](../shared/experiment.md): compare native baseline and candidate where feasible, including negative cases, cost and outcome quality. Desk review catches contradictions but cannot prove activation.
+6. Keep authority and installation separate. Explicit authorized installation of a validated change → [maintenance](maintenance.md). Report untested hypotheses and no-change outcomes honestly.

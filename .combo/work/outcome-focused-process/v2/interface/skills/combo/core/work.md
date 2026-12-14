@@ -1,37 +1,55 @@
-# Work: coordinate meaningful results
+# Work: coordinate results that depend on each other
 
-Use for interdependent work, major focus transfer or invalidated premise. Recover requested delta (preserve, discover, create, improve, repair, retire), actual baseline, authority, valid results and frontier. Own scheduling, not local practice.
+**Use when:** several results depend on each other, the work spans sessions, you are switching to a different governing question, or an earlier decision no longer holds. Not for a single bounded task.
 
-## Recover and preserve
-- Frontier missing or stale → `.combo/work/<work>/WORK.md`: Read existing owner and reconcile actual state.
-- Costly interruption, focus transition or recovery → [continuity.md](../environment/continuity.md): Checkpoint and recover same work.
-- Work opens, retires or owner route changes → [project.md](../environment/project.md): Expose canonical route.
-- Substantial new work or material decision, dependency, fog, transfer, blocker or finish → `.combo/work/<work>/WORK.md`: Update same map; no routine action log.
+Terms: project = durable environment; work = the requested outcome; a result = a coherent artifact, scenario, playable moment, grounded decision or behavioral slice; action = a local operation.
 
-Before costly commitment/loss, make substantial work discoverable. One compact record: destination/scope/authority, ready question and coarse remaining results, quality drivers, accepted pointers, hypotheses/rationale, dependencies, actual state/evidence/limits, next action and return point. Wayfinding extends same map. Patch settled material decisions at owners, keep open questions in work; replace resolved detail with gist/link. Split only for independent readers. No second design/wiki or transcript.
+## Keep one work record
+
+Before costly commitment, or when losing state would hurt, keep one compact `.combo/work/<work>/WORK.md`:
+- destination, scope and authority, with pointers to accepted intent;
+- quality drivers and hypotheses from [focus](focus.md);
+- the ready question, coarse remaining results, dependencies;
+- actual state, evidence and limits;
+- next action and return point.
+
+Patch settled decisions into their owners and replace resolved detail with a link. No design copy, wiki copy or transcript. New or moved work → expose it via [project](../environment/project.md). Interruption → [continuity](../environment/continuity.md).
 
 ## Choose the next result
-Select by dependencies, user priority, risk of wrong commitment, quality/information gain and cost. Which premise would waste downstream work if wrong? Which quality promise lacks a real result? Keep distant results coarse, ready ones precise. A coherent artifact, scenario, playable moment, grounded decision or behavioral slice beats easiest ticket. Do not divide coupled quality drivers by area/file count.
-- Quality drivers or approach ungrounded; or context interference costly → [focus.md](focus.md): Develop or refresh decision context.
-- Material scope, intent, freedom or authority unresolved → [intent.md](intent.md): Resolve choice or block dependent commitment.
-- Large evolving question space needs a map → [wayfinding.md](../shared/wayfinding.md): Return ready frontier and fog.
 
-Resolve blocking premises before dependent commitment; reversible delegated probes and independent authorized work may proceed. Act directly or assign a scoped result to a known leaf without an area-map detour; receive it before choosing another. Use an area map when local method choice or progression needs guidance.
+Pick by dependency, user priority, risk of being wrong, quality and information gain, and cost. Ask: which premise would waste downstream work if wrong? Which quality promise has no real result yet? A coherent artifact or playable moment beats the easiest ticket. Do not split coupled quality drivers by area or file.
 
-## Area maps (if local practice adds leverage)
-- Value, adoption or viability → [product/PROCESS.md](../areas/product/PROCESS.md): Ground next value decision.
-- Expression, identity or composition → [creative/PROCESS.md](../areas/creative/PROCESS.md): Develop expressive result.
-- Interaction or playable experience → [experience/PROCESS.md](../areas/experience/PROCESS.md): Develop scenario or playable result.
-- Software behavior or structure → [engineering/PROCESS.md](../areas/engineering/PROCESS.md): Realize technical result.
-- Factual question or grounded decision → [inquiry/PROCESS.md](../areas/inquiry/PROCESS.md): Investigate and synthesize evidence.
-- Understanding or transfer → [learning/PROCESS.md](../areas/learning/PROCESS.md): Teach or practice the concept.
+- Drivers or approach not grounded, or old context is interfering → [focus](focus.md)
+- Scope, intent, freedom or authority unresolved → [intent](intent.md)
+- Too many open questions to hold → [wayfinding](../shared/wayfinding.md)
+- A known page fits → assign it the result directly and receive it back before choosing another.
 
-## Observe and reconcile
-- Material acceptance claim lacks proof → [evidence.md](evidence.md): Get missing claim-matching evidence.
-- Changed proposition may invalidate cross-document claims → [knowledge.md](../environment/knowledge.md): Trace actual consumers and reconcile within scope.
+## Plan only as far as needed
 
-Inspect contribution to whole, using integrated evidence for coupled promises. Carry valid decisions, constraints, artifact refs and limits, not competing prior tasks. Reopen only affected results/evidence when premise changes; never rewrite intent to fit implementation. Stay with question for causal refinement; transfer only for new governing result/dependency. Repeated attempts without new evidence or improvement: diagnose, reframe or stop. Compose unmatched work locally, not new permanent workflow.
+- Compare target with actual: preserve, reuse, remove, repair, extend or create. Never plan against a guessed baseline.
+- Separate deciding from building. A decision probe can be ready while production is blocked; a question the user owns is not ready until answered or delegated.
+- Cut by observable outcome, not activity. Prefer thin vertical slices. When a wide interface or schema change cannot stay green slice by slice: expand → migrate consumers in batches → contract; if coexistence is impossible, make the integration check an explicit blocking item.
+- Keep far results coarse and the next one precise: its observable result, binding constraints (including cross-domain ones), baseline and owners, how it will be checked.
+- Track pending, ready, active, verified (local evidence), accepted (scope met), blocked, superseded. A verified slice may still need integration or human validation.
 
-## Close
-- Scope satisfied, stop or no authorized progress → `Stop / report`: Report actual outcome, evidence and limits; no implied delivery.
-Respect hard stop and explicit grill/design boundaries. At authorized close distinguish satisfied, deferred, blocked and excluded obligations; retire active route only when durable findings and remaining obligations have recoverable owners or legitimate exclusions. Deferred pointer is not execution authority. Preserve history. Record unrelated knowledge issue only for concrete future value; no auto gardening/retro.
+## Area maps (when an area's practice adds leverage)
+
+[product](../areas/product/PROCESS.md) · [creative](../areas/creative/PROCESS.md) · [experience](../areas/experience/PROCESS.md) · [engineering](../areas/engineering/PROCESS.md) · [inquiry](../areas/inquiry/PROCESS.md) · [learning](../areas/learning/PROCESS.md)
+
+## When something changes
+
+1. Find what changed and why: an implementation defect, an invalid design, changed intent or dependency, a weak verifier, or ordinary new knowledge. A local defect is fixed locally.
+2. Correct the premise at its owner; never rewrite intent to fit what was built. A binding design change waits for authorization ([specification](../shared/specification.md)).
+3. Reopen only the results and evidence that depended on it; keep the rest. No wholesale restart.
+4. Blocked: record the exact blocker, its owner and next action, and continue independent authorized work.
+5. Repeated attempts with no new evidence or improvement: diagnose, reframe or stop.
+
+Check each result's contribution to the whole with integrated evidence ([evidence](evidence.md)). Reconcile cross-document claims via [knowledge](../environment/knowledge.md).
+
+## Recurring or unattended work (only when requested)
+
+Specify the loop first: repeated outcome, trusted trigger or schedule, inputs, authoritative state, allowed reads and writes, completion predicate, user-owned decisions. Prefer existing schedulers. Each run: stable identity, deduplication and overlap behavior, inspect effects before retry, bounded attempts, fail closed on missing authority. A run blocked on a human ends with a resumable obligation. Start narrow; widen only with evidence and authority. Unusual one-off work is composed here, not turned into a permanent workflow.
+
+## Done when
+
+The scope is satisfied, stopped, or has no authorized way forward. Report satisfied, deferred, blocked and excluded obligations; retire the work route only when findings and remaining obligations have owners. A deferred pointer is not permission to execute. No automatic gardening or retro.

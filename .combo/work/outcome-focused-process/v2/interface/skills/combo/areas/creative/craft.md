@@ -1,19 +1,25 @@
-# Realize and refine medium-specific quality
+# Craft: realize and refine the actual artifact
 
-Recover intended expression, actual artifact and scope. Perceive at the scale/state/view that reveals the quality problem before reading implementation detail for aesthetic critique. For text inspect argument, structure, cadence and voice; for visual work inspect whole and detail; for motion/playback inspect actual sequence, weight, timing and feedback; for documents render pagination; for UI inspect relevant states/viewports. Keep native editable artifact/source when required.
+**Use when:** direction and whole are established and the artifact must be made or improved, or a local revision was requested.
 
-Start from an actual artifact or create the next intended slice if none exists. In critique, describe a visible/audible/readable fact at a named location or moment, its effect on the intended audience experience, and a plausible cause. A claim like 'needs more polish' is not actionable. Locate the dominant quality deficit: direction, whole relationships, local execution, medium limitation or functional interaction. Describe observed evidence, consequence, plausible cause and proportionate intervention; do not score yourself or blindly apply a design checklist. Choose an intervention that changes the perceived cause; e.g. change relative emphasis and spacing before adding decorative borders, or alter timing and trajectory before adding effects. Inspect the actual result in the same conditions and a relevant contrasting condition. If the predicted improvement did not occur, reconsider the cause rather than layering another embellishment. Use medium-specific practice and tools to change the real artifact. Compare after change with prior candidate and intended experience. Preserve stronger decisions; revert regressions when authorized. When no artifact exists, realize the direction with appropriate tools and inspect a representative actual slice before scaling uncertain treatments. Avoid endless polish and do not redesign a sound concept because execution is rough. If faithful observation is impossible, state the gap.
+## Do
 
-## At the point of need
+1. Perceive the actual artifact at the scale, state or view that shows the problem before reading its implementation: text for argument, structure, cadence and voice; visuals in whole and detail; motion and playback as an actual sequence with weight, timing and feedback; documents rendered with pagination; UI in relevant states and viewports. Keep the native editable source when required. No artifact yet → make a representative slice and inspect it before scaling uncertain treatments. You cannot create or perceive it faithfully → [capability](../../shared/capability.md); if still impossible, state the gap.
+2. Critique as a fact at a named place or moment, its effect on the audience, and a plausible cause. "Needs more polish" is not actionable. No self-scoring, no blind checklist.
+3. Locate the dominant deficit and go where it lives:
+   - whole relationships or hierarchy → [composition](composition.md) first, then return
+   - evidence undermines the expressive thesis → [direction](direction.md), only the affected part
+   - type, grouping, hierarchy or layout treatment → [visual layout](../../techniques/visual-layout.md)
+   - motion, editing, feedback timing or sequence → [temporal craft](../../techniques/temporal-craft.md)
+   - form, material, lighting or spatial composition → [spatial craft](../../techniques/spatial-craft.md)
+   - a bounded interaction or discoverability issue → [interaction](../experience/interaction.md)
+   - a working mechanism is needed for the artifact or probe, and authorized → [implementation](../engineering/implementation.md), then return
+   - specific craft or critique knowledge missing beyond a linked technique → [expertise](../../shared/expertise.md)
+4. Choose an intervention that changes the perceived cause: adjust relative emphasis and spacing before adding borders; change timing and trajectory before adding effects.
+5. Inspect the result under the same and a contrasting condition. If the predicted improvement did not happen, reconsider the cause instead of layering another embellishment. Keep stronger decisions; revert regressions when authorized. Do not redesign a sound concept because execution is rough; no endless polish.
 
-- Whole relationships or hierarchy cause the deficit: [areas/creative/composition.md](composition.md). Correct whole before detail; return when useful
-- Actual evidence undermines expressive thesis: [areas/creative/direction.md](direction.md). Reframe only affected direction
-- Specific craft or critique knowledge is missing beyond an available directly linked technique: [shared/expertise.md](../../shared/expertise.md). Find applicable expert practice, not generic design advice
-- Cannot create or perceive actual artifact faithfully: [shared/capability.md](../../shared/capability.md). Acquire native tool or faithful observation
-- Bounded interaction/discoverability issue blocks expressive result: [areas/experience/interaction.md](../experience/interaction.md). Return actual scenario finding
-- Bounded working mechanism is necessary for current artifact/probe and authorized: [areas/engineering/implementation.md](../engineering/implementation.md). Implement and observe real behavior; return to craft
-- Required visual parity, functional or human claim lacks evidence: [core/evidence.md](../../core/evidence.md). Obtain scoped proof or state limit
-- Consequential craft comparison or artifact observation is needed for later acceptance: `Actual artifacts / tests / evidence / Git`. Preserve actual render/playback/revision and scoped limits; no synthetic score
-- Type, grouping, hierarchy or layout treatment is the dominant 2D craft problem: [techniques/visual-layout.md](../../techniques/visual-layout.md). Improve the actual visual relation, compare at relevant scale
-- Motion, editing, feedback timing or sequence is the dominant craft problem: [techniques/temporal-craft.md](../../techniques/temporal-craft.md). Inspect actual playback and refine the responsible temporal relation
-- Form, material, lighting or spatial composition is the dominant craft problem: [techniques/spatial-craft.md](../../techniques/spatial-craft.md). Inspect relevant actual views and refine spatial relations
+## Done when
+
+The intended quality is visible in the actual artifact, or you return the remaining deficit and limits.
+- Required visual parity, functional or human claim lacks evidence → [evidence](../../core/evidence.md)
+- A consequential comparison or observation will be needed for acceptance → keep the actual render, playback or revision with its limits in `Actual artifacts / tests / evidence / Git`; no synthetic score.

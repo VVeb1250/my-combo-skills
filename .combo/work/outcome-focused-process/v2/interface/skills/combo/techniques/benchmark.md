@@ -1,6 +1,6 @@
 # Measurement and benchmark integrity
 
-Use for measured performance, cost or throughput claims, regressions and consequential choices between alternatives. Define the intended claim, metric/unit, population, workload, end-to-end relevance, decision threshold and expected noise before measuring. Inspect the actual measurement script: what it times, counts, ignores, and whether the operation and output are consumed inside the measured interval.
+**Use for:** measured performance, cost or throughput claims, regressions and consequential choices between alternatives. Define the intended claim, metric/unit, population, workload, end-to-end relevance, decision threshold and expected noise before measuring. Inspect the actual measurement script: what it times, counts, ignores, and whether the operation and output are consumed inside the measured interval.
 
 Establish a fair baseline and candidate: realistic workload, same inputs/seed, relevant versions, hardware/resources, isolation and warm/cold/cache conditions; tune each appropriately for its intended production use. Check competing machine/load-generator work. Interleave runs or isolate conditions when drift matters. Compare equivalent accepted outcomes, not just fast returns. Count errors/rejections/timeouts, verify result correctness and side effects, rule out skipped work, no-ops and accidental caches. Invalid comparisons are inconclusive.
 

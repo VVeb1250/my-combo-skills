@@ -1,30 +1,46 @@
-# Focus: construct sufficient decision context
+# Focus: know what makes this good before committing
 
-Use for consequential ungrounded quality/interpretation/approach, risk of familiar-but-wrong solution, or changed feedback/context. Skip if next action justified. Own understanding, not scheduling or mandatory blueprint.
+**Use when:** you are about to commit to something expensive (start building, pick an architecture, a visual direction or a game mechanic, write a plan) for work whose quality is open-ended, and you have not written down what makes it good. Also when feedback or context has changed enough that the old reasoning may be wrong, or old context is crowding the current question.
 
-## Discover drivers before narrowing
-Recover intent, actual subject/state, constraints and freedom.
-- Relevant accepted intent not grounded → `.combo/specs/ or existing canonical design/spec/GDD/Art Bible`: Read applicable canonical sections.
-- Baseline or observation not grounded → `Actual artifacts / tests / evidence / Git`: Inspect actual artifact/state.
-- Missing or stale project understanding affects decision → [knowledge.md](../environment/knowledge.md): Read narrow owner and actual sources.
+**Skip when:** the next action is already justified: a clear bounded fix, a rich brief that already states the quality drivers, or a known page for a known question.
 
-Sweep destination broadly before first commitment: what should occur or be perceived, what could fail despite nominal completion, which decisions depend on each other, what domain possibility could change approach? Identify load-bearing phenomena, relationships or mechanisms; translate abstract quality into observable consequences. E.g. storm power couples water, boat response, light and sound; state ownership and callers may govern technical change. Derive drivers from actual work. At unfamiliar boundaries read semantic overview and follow decision-relevant relationships beyond first query. Challenge plausible wrong interpretation or alternative; no all-area checklist.
+## Do
 
-## Resolve material unknowns
-Separate sharp questions from fog, facts from analogies/hypotheses, binding intent from optional approach. Reuse known expertise; seek meaningful upside beyond merely working.
-- Accepted constraints or authority unclear → [intent.md](intent.md): Resolve consequential choice.
-- Ambiguous domain meaning or relationship → [domain-modeling.md](../shared/domain-modeling.md): Ground semantics and contrasting cases.
-- Questions/dependencies exceed useful working context → [wayfinding.md](../shared/wayfinding.md): Map frontier and fog; return next question.
-- Knowledge gap or quality opportunity changes approach → [expertise.md](../shared/expertise.md): Find applicable principles, alternatives and limits.
-- Underused/missing operation could improve creation, observation or fidelity → [capability.md](../shared/capability.md): Validate proportionate operation.
-- Consequential hypothesis or alternative needs observation → [experiment.md](../shared/experiment.md): Return discriminating probe evidence.
+1. **Recover** intent, actual subject and state, constraints and freedom:
+   - relevant accepted intent not grounded → read the applicable sections of `.combo/specs/ or existing canonical design/spec/GDD/Art Bible`;
+   - baseline or observation not grounded → inspect `Actual artifacts / tests / evidence / Git`;
+   - missing or stale project understanding affects the decision → [knowledge](../environment/knowledge.md).
+2. **Sweep before narrowing.** Answer briefly, in writing:
+   - What should the person experience or be able to do?
+   - What could go wrong even if everything "works"?
+   - Which qualities are coupled and must be solved together?
+   - What domain knowledge or technique could change the approach?
+   - What is the plausible wrong interpretation, and the alternative approach?
+3. **Turn quality words into observable consequences.** "Feels powerful" becomes things you can see, hear or measure.
+4. **Resolve only what blocks the next commitment:**
+   - user-owned choice → [intent](intent.md)
+   - unclear domain meaning → [domain modeling](../shared/domain-modeling.md)
+   - knowledge gap, or a technique that could raise quality beyond merely working → [expertise](../shared/expertise.md)
+   - an operation you are not using that could raise fidelity or let you observe the result → [capability](../shared/capability.md)
+   - a hypothesis that needs a real observation → [experiment](../shared/experiment.md)
+   - too many questions and dependencies to hold → [wayfinding](../shared/wayfinding.md)
 
-Readiness: intended result and authority clear enough; material premises defensible; plausible competing interpretations/approaches challenged where relevant; meaningful observation/correction path. Costly ungrounded commitment: investigate, ask or probe first. Reversible delegated choice: decide provisionally and test. Unresolved human authority/high-cost prerequisite blocks only dependent commitment. Confidence, brief length and empty known frontier do not prove readiness. Stop when further decision value is not worth cost; state limits. No forced report, moodboard, blueprint, score or candidate count; research is not binding recipe.
+## Done when
 
-## Retain, return, refocus
-- Driver, hypothesis or decision context costly to reconstruct → `.combo/work/<work>/WORK.md`: Retain in existing work with status and owner pointers.
-- Reusable grounded relationship or validated lesson → [knowledge.md](../environment/knowledge.md): Preserve at knowledge owner.
-- Costly context loss or authorized renewal → [continuity.md](../environment/continuity.md): Checkpoint recoverable state.
-- Governing objective/dependency changes without active coordinating caller → [work.md](work.md): Coordinate affected results; otherwise return to caller.
+The intended result and authority are clear enough, the premises you are betting on are defensible, the plausible alternatives were considered, and you know how you will observe the result. A cheap reversible probe may proceed on a provisional choice; an expensive one needs stronger grounding. Confidence or a long brief is not readiness. Stop when more context would not change the next decision.
 
-Return governing quality, concrete drivers/relationships, useful knowledge/possibilities, residual uncertainty and next justified action. Brief is optional view, not second contract; settled direction at design owner, observations at evidence owner. If outcome disappoints revisit causal driver, relationship, understanding, operation or mechanism; preserve valid work and integrated coherence. If old context interferes refresh question from actual observation; retain binding constraints, not competing tasks. Supported renewal only if useful/recoverable; no claimed attention control or eviction. Work owns scheduling.
+Return the governing quality, concrete drivers and relationships, useful knowledge and possibilities, remaining uncertainty and the next justified action. Then save what would be costly to reconstruct:
+- driver, hypothesis or decision context → `.combo/work/<work>/WORK.md` with status and owner pointers;
+- reusable grounded relationship or validated lesson → [knowledge](../environment/knowledge.md);
+- costly context loss or an authorized context renewal → [continuity](../environment/continuity.md);
+- the governing objective or a dependency changed and no coordinator is active → [work](work.md); otherwise return to the caller. Scheduling belongs to work.
+
+A brief is an optional view, not a second contract: settled direction lives at the design owner, observations at the evidence owner.
+
+## Example
+
+"A boat crossing a storm." Storm power is not the waves alone: water motion, how the boat responds, light and sound must tell the same story. A ship that bobs gently on huge animated waves passes every component check and still fails. Write that coupling down before building any single part.
+
+## When the result disappoints
+
+Look for which of these was wrong: the quality driver, a relationship, missing knowledge, an inadequate operation, or the mechanism. Keep valid work. If old context is getting in the way, restate the current question from actual observations, keep binding constraints, and drop competing tasks; a fresh context is allowed only if it is supported and recoverable ([continuity](../environment/continuity.md)).

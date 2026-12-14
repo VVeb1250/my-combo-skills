@@ -1,18 +1,30 @@
-# Intent: purpose, authority and freedom
+# Intent: settle what the user owns before building on it
 
-Recover latest request, accepted intent, exclusions, reality and delegated freedom. Contrast scenarios/interpretations that could satisfy wording but miss purpose. Conflict is a question, not authority to overwrite. Read before asking.
-- Existing intent affects decision → `.combo/specs/ or existing canonical design/spec/GDD/Art Bible`: Read accepted scope and revision.
+**Use when:** the work is new or changes what something is for, and an accepted spec, design doc, GDD, Art Bible or earlier answer does not already settle it. Do this even when the request sounds clear; the failure is assuming the answer, not feeling confused.
 
-## Resolve the right kind of question
-Investigate facts, test hypotheses, decide delegated choices. Ask one consequential human-owned choice directly with alternatives, recommendation and consequences; no repeat of settled decisions.
-- Factual uncertainty changes interpretation → [inquiry/PROCESS.md](../areas/inquiry/PROCESS.md): Ground evidence; no lookup questions to user.
-- Knowledge held by another stakeholder → [stakeholder.md](../shared/stakeholder.md): Obtain actual answer or gap.
-- Domain meaning/boundary changes intent → [domain-modeling.md](../shared/domain-modeling.md): Ground semantics and scenarios.
-- Structured human-owned frontier or explicit grill → [grilling.md](../shared/grilling.md): Obtain decisions or blocked dependencies.
-- Material reviewable binding design needed; not already a local spec call → [specification.md](../shared/specification.md): Prepare contract; no same-question recursion.
+## Do
 
-## Preserve authority
-Separate binding outcomes from inferred drivers, optional approaches and hypotheses. Describe intended observable behavior/perception without locking technology unnecessarily. Delegated creative choice is not human taste approval. Code, note, prototype or silence cannot establish approval. Retain accepted baseline until authorized supersession; incremental agreement is not whole-draft approval.
-- Material intent or freedom settled within authority → `.combo/specs/ or existing canonical design/spec/GDD/Art Bible`: Write canonical design before dependent work.
+1. Read what is already settled: the spec or design owner (`.combo/specs/` or the project's GDD, Art Bible, design doc), accepted decisions, exclusions, the actual system. Separate what exists today from what is intended.
+2. Write two or three concrete scenarios the wording allows but that lead to different results, including one that satisfies the words and still misses the point.
+3. Sort every open question:
+   - a fact → find it yourself ([inquiry](../areas/inquiry/PROCESS.md)); never ask the user to look something up;
+   - knowledge held by a third party → [stakeholder](../shared/stakeholder.md);
+   - a domain term or relationship that is unclear → [domain modeling](../shared/domain-modeling.md);
+   - a routine technical or delegated creative choice → decide it and say what you chose;
+   - something the user owns (who it is for, how it is shared or stored, scope, look and feel, trade-offs they care about) → ask.
+4. For a few user-owned choices, ask each directly: alternatives, your recommendation, the consequence. For a larger tree of choices, or when the user asks to be grilled → [grilling](../shared/grilling.md). Then end the turn. Independent research and a clearly labelled decision probe may continue; building on a guessed answer may not, even if it is reversible.
 
-Keep open choices, prerequisites and useful rejected rationale in work. Unresolved choice blocks only dependent commitment. Return choice, scope and limits; stop at discovery/design-only boundary.
+## Done when
+
+Every choice the next step depends on is answered or delegated. Write settled intent and delegated freedom to the canonical design owner before dependent work. Keep open choices, prerequisites and useful rejected reasons in `WORK.md`. An unresolved choice blocks only work that depends on it. Stop if discovery or design was the request.
+
+## Example
+
+"Build a nice website to share my study notes with friends." Local files you send around and one shared link with current content are different products. Wrong: build the file version, then mention the link option afterwards. Right: ask which one, recommend one, before any file is written.
+
+## Keep authority straight
+
+- Separate binding outcomes from inferred drivers, optional approaches and hypotheses. Describe intended behavior and perception without locking technology unnecessarily.
+- A delegated creative choice is not the user's taste approval. Code, notes, prototypes and silence cannot establish approval. Agreement on a few points is not approval of the whole draft.
+- A conflict between the request and the record is a question, not permission to overwrite either.
+- A reviewable binding design is needed → [specification](../shared/specification.md) (unless specification called you for this same question).

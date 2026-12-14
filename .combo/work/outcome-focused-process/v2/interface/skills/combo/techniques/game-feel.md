@@ -1,6 +1,6 @@
 # Game feel: an actual controllable moment
 
-Use when the main uncertainty is physicality, action feedback, responsiveness or support for player intention. Preserve experience pillars, intended challenge and actual rules. Start with a playable moment and contrasting inputs: what the player intends, when they act, how state/velocity/animation changes, when audiovisual feedback occurs, and what they can do next. Observe ordinary play at speed before inspecting timing traces. Identify where intention and perceived consequence diverge.
+**Use when:** the main uncertainty is physicality, action feedback, responsiveness or support for player intention. Preserve experience pillars, intended challenge and actual rules. Start with a playable moment and contrasting inputs: what the player intends, when they act, how state/velocity/animation changes, when audiovisual feedback occurs, and what they can do next. Observe ordinary play at speed before inspecting timing traces. Identify where intention and perceived consequence diverge.
 
 Separate three possible causes. **Tuning:** acceleration, braking, responsiveness, collision, action/recovery windows, control or physicality. **Amplification:** whether audiovisual feedback communicates impact, threat, consequence and state clearly. **Intention support:** whether the system permits intended actions, handles timing tolerance, input queues, targeting or recovery in a way consistent with challenge. These are alternatives, not a checklist; do not automatically make every action faster, easier or more exaggerated.
 

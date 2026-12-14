@@ -1,15 +1,19 @@
-# Whole-first structure, hierarchy, relationships
+# Composition: the whole before the parts
 
-Work from the whole relevant experience, not a component inventory. Recover thesis, actual subject/content, medium and audience. Begin with actual content or shapes. Identify what must register first, what follows, what can recede, and how adjacent elements support or compete. Make a whole arrangement using actual relationships of scale, position, grouping, contrast, rhythm and negative space. For sequential media determine the order and changing attention across beats. Do not invent content just to fill a stock layout. Work in the medium (rough page, storyboard, blockout, draft passage) early; choose the smallest representation that preserves the important relationships. Decide which elements carry meaning and which support them. Work at a scale that shows the whole: page/sequence, scene, environment massing, silhouette, spread, narrative arc or other faithful unit.
+**Use when:** direction is settled enough but what registers first, what follows and what recedes is unresolved; or a result has good components and a weak whole.
 
-Create a real rough composition or representative slice; inspect in relevant framing, viewport, sequence or use conditions. For visual work temporarily reduce distracting detail (thumbnail, value/massing view, silhouette or neutral material when useful) to reveal structure; then inspect actual content/detail at normal scale. Ask what the eye encounters, where the relation breaks, and what the arrangement communicates without an explanatory caption. Do not treat a simplified view as the finished proof. If structure is weak, change one consequential relationship (e.g. scale contrast, grouping, narrative order, dominant mass or alignment) before polishing. Compare actual before/after and retain the stronger coherent whole. If a small change solves the problem, do not reopen every choice. If composition is coherent, move to detail only if realization is assigned here rather than the coordinating caller. Preserve intentional asymmetry, density or contrast when serving purpose; do not average everything into generic principles. If evidence invalidates the thesis itself, revisit direction within delegated freedom. Return the whole candidate, rationale and limitations.
+## Do
 
-## At the point of need
+1. Recover thesis, actual content, medium and audience. Start from real content or shapes; never invent content to fill a stock layout.
+2. Decide what must register first, what follows, what recedes, and how neighbours support or compete. For sequential media, decide the order and how attention changes across beats.
+3. Work early in the medium at the smallest scale that shows the whole: rough page, storyboard, blockout, draft passage, environment massing, silhouette, spread, narrative arc. Arrange with scale, position, grouping, contrast, rhythm and negative space.
+   - 2D layout needs focused construction or diagnosis → [visual layout](../../techniques/visual-layout.md): real content, whole arrangement
+   - spatial or 3D composition needs form, massing or camera work → [spatial craft](../../techniques/spatial-craft.md): actual blockout and views
+4. Inspect in the relevant framing, viewport, sequence or use condition. For visuals, temporarily remove distracting detail (thumbnail, value or massing view, silhouette, neutral material) to expose structure, then check real content at normal scale; the simplified view is not the final proof. Ask what the eye meets, where the relation breaks, and what it communicates without a caption.
+5. If structure is weak, change one consequential relationship (scale contrast, grouping, order, dominant mass, alignment) before polishing. Compare actual before and after; keep the stronger whole. If a small change fixes it, do not reopen every choice. Keep intentional asymmetry, density or contrast that serves the purpose.
+6. Structural options feel superficial or need a different organizing principle → [search](search.md), keeping settled constraints. Materially different layouts or sequences need a real comparison → [experiment](../../shared/experiment.md).
+7. The actual composition contradicts the expressive premise → revisit [direction](direction.md) for the affected part, within authority.
 
-- Structural options are superficial or need a different organizing principle: [areas/creative/search.md](search.md). Explore alternatives without abandoning settled constraints
-- Materially different layouts/sequences require actual comparison: [shared/experiment.md](../../shared/experiment.md). Compare faithful whole candidates
-- Actual composition contradicts the expressive premise: [areas/creative/direction.md](direction.md). Reframe affected direction, respecting authority
-- Whole coherent and detailed realization assigned here, not owned by caller: [areas/creative/craft.md](craft.md). Refine actual craft; otherwise return whole candidate
-- Whole candidate or rejected alternative has load-bearing implications or expensive recovery: `.combo/work/<work>/WORK.md`. Preserve artifact pointer, rationale, limitations and next question in current work
-- A 2D composition or layout requires focused visual construction or diagnosis: [techniques/visual-layout.md](../../techniques/visual-layout.md). Use real content and whole arrangement; return candidate/finding
-- A spatial or 3D composition requires focused form, massing or camera work: [techniques/spatial-craft.md](../../techniques/spatial-craft.md). Use actual blockout/views; return spatial candidate
+## Done when
+
+You return the whole candidate, rationale and limits. A load-bearing candidate or rejected alternative that would be costly to recover → keep the artifact pointer, rationale, limits and next question in `.combo/work/<work>/WORK.md`. Only if realization is assigned here, not to a coordinating caller → continue to [craft](craft.md).

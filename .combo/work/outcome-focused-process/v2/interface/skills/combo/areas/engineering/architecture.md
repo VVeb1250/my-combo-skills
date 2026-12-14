@@ -1,9 +1,14 @@
-# Survey ownership/locality/seams across modules
+# Architecture: ownership, locality and seams across modules
 
-Survey actual architecture for a specific change or maintenance question. Inspect ownership, dependencies, real call/data/state flows, boundaries, configuration, lifecycle and recurring change hotspots. Distinguish observed friction from preference. Trace affected consumers, contracts and evidence, including indirect/persisted dependencies when material. Identify a bounded structural intervention only when it improves requested outcome, reduces credible risk or recurring cost. Prefer existing seams and staged migration where required; do not prescribe a fashionable architecture by default. Return findings or a design question; review-only stops at findings.
+**Use when:** an architecture survey is requested, or a specific change or maintenance question runs into cross-module friction. Always for a specific question, never a general tour.
 
-## At the point of need
+## Do
 
-- Evidence supports a scoped intervention and further design assigned here within authority: [areas/engineering/design.md](design.md). Design responsible mechanism; otherwise return findings
-- Independent deployed callers or persistent data create migration risk: [techniques/contract-migration.md](../../techniques/contract-migration.md). Ground transition constraints
-- Structural safety claim needs discriminating proof: [core/evidence.md](../../core/evidence.md). Verify actual dependency risk
+1. Inspect the actual ownership, dependencies, real call, data and state flows, boundaries, configuration, lifecycle and recurring change hotspots.
+2. Separate observed friction (the same three files change together for every feature; a bug fix needed edits in two owners) from preference.
+3. Trace affected consumers, contracts and evidence, including indirect and persisted dependencies when material. Independent deployed callers or persistent data create migration risk → [contract migration](../../techniques/contract-migration.md). A structural safety claim needs discriminating proof → [evidence](../../core/evidence.md).
+4. Propose a bounded structural intervention only when it improves the requested outcome or reduces credible risk or recurring cost. Prefer existing seams and staged migration; no fashionable architecture by default.
+
+## Done when
+
+You return findings or a design question; review-only stops at findings. Evidence supports a scoped intervention and further design is assigned here within authority → [design](design.md).

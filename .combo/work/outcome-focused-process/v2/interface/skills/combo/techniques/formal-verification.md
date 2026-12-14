@@ -1,6 +1,6 @@
 # Formal and exhaustive verification
 
-Use when a consequential invariant is poorly covered by ordinary examples: event ordering, concurrent state, retries, parser/data invariants, arithmetic or safety. Name the property in domain language, the harm of violating it and the concrete code/surface that owns it. Choose a meaningful risk, not the easiest property to prove.
+**Use when:** a consequential invariant is poorly covered by ordinary examples: event ordering, concurrent state, retries, parser/data invariants, arithmetic or safety. Name the property in domain language, the harm of violating it and the concrete code/surface that owns it. Choose a meaningful risk, not the easiest property to prove.
 
 Select the cheapest faithful approach: exhaustive finite enumeration or model checking for orderings; code-level verifier/SMT/proof for actual implementation properties; generated real-input tests when proof tooling is unavailable. State bounds, environment, assumptions, fairness and excluded behavior as applicable. A bounded check is not an unbounded theorem; a model is not implementation evidence. No mandated language or dependency.
 

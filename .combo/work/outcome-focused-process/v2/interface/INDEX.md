@@ -1,4 +1,4 @@
-# Combo v2.10 | current design review
+# Combo v2.11 | current design review
 
 Design candidate only; no runtime approval.
 

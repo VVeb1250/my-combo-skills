@@ -1,18 +1,29 @@
-# Expressive artifact progression
+# Creative: expressive quality is part of the outcome
 
-Use this map when expressive quality is a consequential part of the current question. Treat intended expression as a primary outcome, not decoration after engineering. It may be inseparable from interaction, material behavior or domain phenomena; keep those relationships in the same question. Recover subject, actual content, audience, medium, required format/editability, reference fidelity, freedom and existing artifact. Identify what is missing: direction, whole composition or craft. Prioritize the level that can change the whole. Do not automatically construct familiar sections, polish every component, or load all aesthetic techniques.
+**Use when:** how the result looks, reads, sounds or feels is a consequential part of the question: a site, page, visual, video, written piece, game art. Expression is a primary outcome, not decoration after engineering; it may be inseparable from interaction, material behavior or a domain phenomenon, so keep those in the same question.
 
-When expressive direction materially affects the result and is still open, ground it before investing in expensive detail. Make concrete consequential design choices in the actual medium when useful: what organizes the content, what the viewer encounters, or what characteristic relation makes the subject recognizable. If the answer is still interchangeable with an unrelated brief, develop the direction rather than styling a stock layout. If the request demands conventional utility or fidelity, preserve the appropriate pattern instead. For a settled direction, externalize a faithful whole candidate early enough to judge relationships. Before committing costly detail, ensure the creation and perception tools can actually produce and inspect the relevant medium; use existing proven operations or the linked capability if fidelity is uncertain. Realize and refine the actual artifact using the observation appropriate to its medium; compare to intended expression and preserve the strongest version. Revisit direction only when evidence contradicts it; a poor first execution is not automatically a bad concept. For writing, ground content/argument and voice, not only visual style. If a specialized installed process better owns the actual medium, use it within this question, retaining authority, continuity and evidence; no duplicated lifecycle.
+## Find what is missing
 
-Other constraints remain real: functional behavior, discoverability, accessibility, source fidelity, safety and editability. Do not substitute a screenshot for working code or required editable source. At a meaningful result, inspect the whole with relevant conditions and return result/limits. If interaction/mechanism work serves the same expressive or perceptual question, use it locally and observe the integrated result. When this map coordinates direction, composition and craft, each local method returns its assigned result; do not schedule the same progression twice. Transfer only when the governing question actually changes. Return to the existing work owner if coordinated; otherwise finish at the requested scope. Do not open work.md just because a creative result is complete.
+Recover subject, actual content, audience, medium, required format and editability, reference fidelity, freedom and any existing artifact. Then fix the level that can change the whole first:
 
-## At the point of need
+- expressive direction is open, or actual evidence undermines it → [direction](direction.md): a meaningful thesis
+- direction is enough but whole relationships are unresolved → [composition](composition.md): a coherent whole candidate
+- direction and whole are established, or a local revision was requested → [craft](craft.md): realize, inspect and refine the actual artifact
 
-- Expressive direction unresolved or actual evidence undermines it: [areas/creative/direction.md](direction.md). Establish meaningful thesis
-- Direction sufficient but whole relations unresolved: [areas/creative/composition.md](composition.md). Create coherent whole candidate
-- Direction and whole established or local revision requested: [areas/creative/craft.md](craft.md). Realize, inspect and refine actual artifact
-- Material content/factual uncertainty changes communication: [areas/inquiry/PROCESS.md](../inquiry/PROCESS.md). Ground claims
-- Specific medium practice or domain insight could materially improve the current expressive result: [shared/expertise.md](../../shared/expertise.md). Find applicable guidance or quality opportunity
-- Material artifact fidelity or integrated claim needs additional evidence: [core/evidence.md](../../core/evidence.md). Get scoped proof or report human judgment pending
-- A substantial different governing objective is ready and coordinated work needs a new focus: [core/work.md](../../core/work.md). Return to existing work owner with result and constraints; if no coordination needed finish locally
-- A missing or underused creation or perception operation materially affects intended quality: [shared/capability.md](../../shared/capability.md). Acquire or use a proportionate operation for the next meaningful candidate
+Do not build familiar sections by default, polish every component, or load every aesthetic technique.
+
+## While working
+
+- If direction is open and matters, ground it before expensive detail. If the result would still fit an unrelated brief, develop the direction instead of styling a stock layout. If the request asks for conventional utility or fidelity, keep the appropriate pattern.
+- Make consequential choices in the actual medium: what organizes the content, what the viewer meets, what relation makes the subject recognizable.
+- Before costly detail, make sure you can actually produce and inspect the medium. Missing or underused creation or perception operation → [capability](../../shared/capability.md).
+- Specific medium practice or domain insight could materially improve the result → [expertise](../../shared/expertise.md).
+- Content or factual uncertainty changes the communication → [inquiry](../inquiry/PROCESS.md).
+- Writing: ground argument and voice, not only visual style.
+- A poor first execution is not automatically a bad concept; revisit direction only when evidence contradicts it.
+- Functional behavior, discoverability, accessibility, source fidelity, safety and editability stay real. A screenshot is not working code or required editable source. If interaction or mechanism work serves the same expressive question, do it locally and observe the integrated result.
+- If an installed specialized process better owns the medium, use it inside this question, keeping authority, continuity and evidence.
+
+## Done when
+
+At a meaningful result, inspect the whole under relevant conditions and return the result and limits. Artifact fidelity or an integrated claim needs more proof → [evidence](../../core/evidence.md), or report human judgment as pending. Each local page returns its assigned result here; do not schedule the same progression twice. A substantially different governing objective that coordinated work must pick up → [work](../../core/work.md); otherwise finish at the requested scope. Do not open a work record just because a creative result is complete.

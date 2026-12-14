@@ -1,16 +1,24 @@
-# Mental model, scenario, action/feedback/recovery
+# Interaction: goal, cue, action, feedback, recovery
 
-Recover a meaningful user goal, context, starting state, abilities and relevant constraints. Walk the scenario end to end from the user's actual starting point. Before exposing the intended action or inspecting the solution's internal route, predict the next action from only what is visible to the user. At consequential steps check whether the user has a reason to form the right goal, can find the action, can associate it with the intended effect and can recognize progress afterward. A failure story should name the visible cue or missing cue, likely wrong interpretation and consequence, not merely count clicks. Do not use private implementation knowledge as evidence of discoverability. Identify whether difficulty is accidental, protective or deliberately meaningful. Model errors, recovery and state continuity when relevant.
+**Use when:** whether a person can reach their goal through the interface is the question: confusing flows, discoverability, errors, interrupted tasks, a new workflow.
 
-Choose an intervention at the cause: information architecture, affordance, feedback, workflow, language, state or interaction model. If the user fails because two actions imply the same result, fix the discriminating cue or interaction model rather than adding explanatory text everywhere. If a task is interrupted, check whether the person can recover where they were. Include an error, alternative path or contrasting starting state when it could expose a consequential hidden dependency. Preserve expressive identity and legitimate constraints; state what users must be able to do rather than prescribe a familiar component prematurely. Use a faithful actual interaction or prototype to test the question; compare the affected path before and after and inspect whether the original confusion is resolved without moving it elsewhere. Inspect different states and relevant accessibility surfaces. Agent walkthrough is provisional evidence, not a human study. Return scenario decision and actual observations/limits.
+## Do
 
-## At the point of need
+1. Recover a meaningful user goal, context, starting state, abilities and constraints.
+2. Walk the scenario end to end from the user's real starting point. Before looking at the intended action or the internal route, predict the next action from only what is visible. Private implementation knowledge is not evidence of discoverability.
+3. At each consequential step check: does the user have a reason to form the right goal, can they find the action, will they connect it to the intended effect, will they recognize progress? A failure story names the cue that is present or missing, the likely wrong interpretation and the consequence, not a click count.
+4. Decide whether a difficulty is accidental, protective or deliberately meaningful. Include an error, an alternative path, an interruption or a contrasting starting state when it could expose a hidden dependency; check the person can recover where they were.
+5. Fix at the cause: information architecture, affordance, feedback, workflow, language, state or interaction model. If two actions imply the same result, fix the discriminating cue or model instead of adding explanatory text everywhere. State what users must be able to do rather than reaching for a familiar component. Keep expressive identity and legitimate constraints.
+   - visual hierarchy or feedback is the cause → [craft](../creative/craft.md), keeping the scenario
+   - a mechanism or feasibility issue → [design](../engineering/design.md): a constraint or option
+   - the value premise may be wrong, not the interface → [product](../product/PROCESS.md); a substantial change goes through work
+   - interaction or accessibility expertise missing → [expertise](../../shared/expertise.md)
+6. Test on a faithful interaction or prototype. Uncertain model needs a prototype or discriminating test → [experiment](../../shared/experiment.md). Need a repeatable walkthrough of an actual path, state or recovery → [runtime verification](../../techniques/runtime-verification.md). Compare the affected path before and after; check the confusion is gone, not moved. Inspect relevant states and accessibility surfaces.
 
-- Uncertain interaction model requires a prototype or discriminating test: [shared/experiment.md](../../shared/experiment.md). Observe the actual scenario
-- Need repeatable actual path/state/recovery walkthrough: [techniques/runtime-verification.md](../../techniques/runtime-verification.md). Drive actual interface; inspect relevant user-visible channel
-- Bounded visual hierarchy or feedback deficit causes scenario failure: [areas/creative/craft.md](../creative/craft.md). Refine actual artifact while preserving scenario
-- Bounded mechanism or feasibility issue affects interaction: [areas/engineering/design.md](../engineering/design.md). Return design constraint or option
-- Value premise rather than interface may be wrong; bounded question: [areas/product/PROCESS.md](../product/PROCESS.md). Ground assumption; substantial change transfers through work
-- Specific interaction/accessibility domain expertise missing: [shared/expertise.md](../../shared/expertise.md). Acquire applicable guidance
-- Claim requires additional accessibility, behavior or human evidence: [core/evidence.md](../../core/evidence.md). Obtain appropriate proof or state limits
-- Interaction hypothesis, material walkthrough result or unresolved human validation affects later work: `.combo/work/<work>/WORK.md`. Preserve actual scenario/evidence and provisional status in existing work
+## Example
+
+A map editor has "Save" and "Export" side by side; users press Export expecting their work to be kept and lose edits. The cause is that both cues imply "keep my work". Fix the cue or the model (autosave, rename Export to "Download image"), then rerun the same path.
+
+## Done when
+
+You return the scenario decision with actual observations and limits. An agent walkthrough is provisional evidence, not a human study; accessibility, behavior or human claims needing more → [evidence](../../core/evidence.md). A hypothesis, walkthrough result or pending human validation that affects later work → keep the scenario, evidence and provisional status in `.combo/work/<work>/WORK.md`.

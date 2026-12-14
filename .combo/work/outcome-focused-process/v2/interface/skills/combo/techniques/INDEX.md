@@ -1,6 +1,6 @@
 # Problem-first shelf
 
-Find only the technique that answers the current consequential problem. Do not load every technique; if exact path is known open it directly. Use project evidence and version-specific sources where needed. Return to caller; an index is not a new work process.
+Open only the leaf that answers the current consequential problem, then return to the page that sent you. A known leaf path skips this index. Use project evidence and version-specific sources where needed.
 
 ## At the point of need
 

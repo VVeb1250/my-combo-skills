@@ -1,12 +1,17 @@
-# Human/player experience progression
+# Experience: what a person or player actually goes through
 
-Use this map when interaction or play is central to the current question, not just because the artifact is a game or website. Start from the intended human or player experience, not screen/feature inventory. Sensory coherence, domain phenomena and mechanisms may need joint development with play; do not separate them merely to fit an Area. Recover actual scenario, current system/game, purpose, constraints, expressive identity and delegated freedom. Choose a meaningful user scenario or playable loop/encounter/moment. What can the person perceive, understand, decide, do and learn from the resulting state? For games, what dynamics and feedback could produce the intended experience? Treat unresolved experiential mechanisms as hypotheses.
+**Use when:** interaction or play is central to the current question, not merely because the artifact is a site or a game. Start from the intended human or player experience, not a screen or feature inventory.
 
-Develop sufficient fidelity to observe the question, then inspect actual interaction/play. Identify the intended moment and a contrast that could expose failure before investing in a complete system. For an open game brief, develop a real representative playable loop or moment before multiplying mechanics, maps or assets; for an interaction question, examine an actual user goal and state rather than merely list screens. A production-ready feature list is not an experience result. Preserve meaningful challenge and protective friction; do not impose default UX patterns or sacrifice expression for convenience. Separate objective behavior, agent walkthrough and human experience evidence. If a domain, expressive or technical relationship is central to the same question, use the corresponding expertise and operation in that context. Transfer only for a substantial new governing objective. Return an interaction decision or playable result, constraints, evidence and limitations.
+## Do
 
-## At the point of need
+1. Recover the actual scenario, current system or game, purpose, constraints, expressive identity and delegated freedom. Sensory coherence, domain phenomena and mechanisms may need to develop together with play; do not split them to fit an area.
+2. Choose one meaningful scenario or playable loop, encounter or moment. Ask what the person can perceive, understand, decide, do and learn from the resulting state. Treat unresolved experiential mechanisms as hypotheses.
+3. Go to the governing question:
+   - workflow, mental model, action and feedback, recovery → [interaction](interaction.md): scenario-based design
+   - player dynamics, meaningful choices, game feel, a playable experience → [gameplay](gameplay.md): playcentric design
+4. Name the intended moment and a contrast that could expose failure before building a complete system. For an open game brief, make one representative playable loop before multiplying mechanics, maps or assets. A production-ready feature list is not an experience result.
+5. Keep meaningful challenge and protective friction; do not impose default UX patterns or trade expression for convenience. If a domain, expressive or technical relationship is central, use its expertise and operation inside this question.
 
-- Human workflow, mental model, action/feedback or recovery is the governing question: [areas/experience/interaction.md](interaction.md). Use scenario-based design
-- Player dynamics, meaningful choices, game feel or playable experience is the governing question: [areas/experience/gameplay.md](gameplay.md). Use playcentric design
-- Actual interaction/play claim requires matching verification: [core/evidence.md](../../core/evidence.md). Get scoped evidence; human validation distinct
-- Substantial new outcome or invalid premise needs coordination: [core/work.md](../../core/work.md). Transfer with actual evidence and affected constraints
+## Done when
+
+You return an interaction decision or playable result with constraints, evidence and limits. Keep objective behavior, agent walkthrough and human experience evidence separate; an actual interaction or play claim needs matching proof → [evidence](../../core/evidence.md). A substantial new outcome or an invalid premise needs coordination → [work](../../core/work.md), with the evidence and affected constraints.

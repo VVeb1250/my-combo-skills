@@ -1,14 +1,25 @@
-# Faithful bounded probe or candidate comparison
+# Experiment: a faithful probe or a real candidate comparison
 
-Name caller's decision, competing hypothesis and observation that would change it. Before producing candidates establish the consequential difference you intend to learn about, preserve an applicable baseline and specify a discriminating observation. For creative comparisons allow meaningful expression to vary while preserving subject and intent; for causal claims control the variables that matter. For open-ended concept search do not demand a numerical success metric or pretend an aesthetic judgment is controlled scientific proof. Use a single discriminating probe when enough. Compare materially different actual candidates only when meaningful uncertainty remains. Choose question-driven fidelity: real mechanism, representative whole artifact, actual interaction/play, simulation, or bounded prototype. Preserve baseline and comparable inputs/seeds/settings/conditions, independence of criteria, and isolation of mutable data/ports/side effects. Use authorized disposable outputs; do not promote scaffolding to production by default.
+**Use when:** a decision depends on something only an observation can settle: a mechanism, feasibility, performance, an interaction, or which of several materially different candidates works better.
 
-Observe actual result, including meaningful negative or contrasting cases. Distinguish measured observation from inference, artifact quality from performance, and automated behavior from human taste/enjoyment. For spatial/generative output use relevant multiple seeds and integrated views, not a single favorable example. If comparing candidates keep strongest coherent base; do not blend incompatible designs. Caller owns interpretation/selection. Return actual artifacts or executable paths when required, not merely descriptions of proposed candidates. If the experiment yields an ambiguous result, name the specific remaining question rather than silently making the first candidate the winner. Return result, method, conditions, limits and actual artifact references. Preserve consequential evidence and clean up only owned disposable material after needed evidence is recoverable.
+## Do
+
+1. Name the caller's decision, the competing hypotheses, and the observation that would change the decision. One discriminating probe is often enough; compare several real candidates only when meaningful uncertainty remains.
+2. Preserve a baseline and comparable inputs, seeds, settings and conditions; isolate mutable data, ports and side effects. Risky or competing implementations need isolation → [git](../environment/git.md).
+3. Choose fidelity by the question: the real mechanism, a representative whole artifact, an actual interaction or play session, a simulation, or a bounded prototype. A probe that needs a real mechanism and is authorized → [implementation](../areas/engineering/implementation.md), returning a prototype, not a production progression. You cannot create or observe the probe faithfully → [capability](capability.md).
+4. For creative comparisons let expression vary while keeping subject and intent fixed; do not demand a numeric success metric or pretend an aesthetic judgment is a controlled proof. For causal claims, control the variables that matter.
+5. Observe actual results, including a negative or contrasting case. For spatial or generated output use several fixed seeds and integrated views, never one favorable example. Keep measurement apart from inference, artifact quality apart from performance, automated behavior apart from human taste or enjoyment.
+
+## Candidate comparison
+
+Fix one shared contract and criteria first, independent of any candidate. Make genuinely different candidates from the same grounding in isolated outputs. Compare actual results against the same criteria. Keep the strongest coherent base and graft only compatible improvements; never blend incompatible designs. The caller owns selection. If the result is ambiguous, name the remaining question instead of quietly picking the first candidate. A decision experiment never picks a user-owned answer.
 
 ## At the point of need
 
-- Cannot create or observe faithful probe: [shared/capability.md](capability.md). Acquire actual operation
-- Risky candidate or competing implementations need isolation: [environment/git.md](../environment/git.md). Preserve owned baseline and side-effect isolation
-- Probe requires bounded real mechanism and authorized construction: [areas/engineering/implementation.md](../areas/engineering/implementation.md). Create actual prototype; return, not production progression
-- Comparable measured performance/cost is consequential: [techniques/benchmark.md](../techniques/benchmark.md). Run valid measurement
-- Comparator/criteria or metric validity uncertain: [techniques/evaluation-validity.md](../techniques/evaluation-validity.md). Repair evaluation design
-- Consequential experiment evidence needed later: `Actual artifacts / tests / evidence / Git`. Persist actual observation and references, conditions and limits
+- Measured performance or cost is consequential → [benchmark](../techniques/benchmark.md)
+- Comparator, criteria or metric validity uncertain → [evaluation validity](../techniques/evaluation-validity.md)
+- Evidence needed later → persist the observation, references, conditions and limits in `Actual artifacts / tests / evidence / Git`
+
+## Done when
+
+You return the result, method, conditions, limits and actual artifact references (not descriptions of candidates you did not build). Do not promote scaffolding to production; clean up only owned disposable material after the evidence is safe.

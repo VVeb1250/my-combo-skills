@@ -1,4 +1,4 @@
-# Authored interface routes v2.10
+# Authored interface routes v2.11
 
 Review inventory, not runtime router. Local calls return to actual caller. Read only decision-relevant links. See [INDEX](INDEX.md).
 
@@ -36,6 +36,7 @@ Native bootstrap, direct action, resume and conditional decision context
 - HOP → F (core/focus.md): Consequential decision ungrounded; no coordinator needed. Construct decision context and return.
 - DIRECT → GR (shared/grilling.md): Grill or stress-test shared design. Resolve ready human choices; confirm understanding before acting.
 - DIRECT → SP (shared/specification.md): Reviewable specification or contract requested. Draft or amend within scope; no implied build.
+- DIRECT → IN (shared/intake.md): A raw external issue, report or PR. Verify claim and readiness; no implementation.
 
 ## W | core/work.md
 
@@ -57,6 +58,7 @@ Coordinate meaningful results and dependencies; selectively reconcile frontier
 - WRITE → RW (.combo/work/<work>/WORK.md): Substantial new work or material decision, dependency, fog, transfer, blocker or finish. Update same map; no routine action log.
 - EXIT → END (Stop / report): Scope satisfied, stop or no authorized progress. Report actual outcome, evidence and limits; no implied delivery.
 - HOP → KN (environment/knowledge.md): Changed proposition may invalidate cross-document claims. Trace actual consumers and reconcile within scope.
+- HOP → SP (shared/specification.md): Binding design change needed after a premise fails. Change waits for authorization through specification.
 
 ## F | core/focus.md
 
@@ -391,12 +393,29 @@ Authorized external handoff
 - HOP → E (core/evidence.md): Material delivery claim or artifact fidelity not established. Acquire scoped evidence.
 - READ → RA (Actual artifacts / tests / evidence / Git): Before delivery or retry. Inspect actual artifact, target and side-effect state.
 
+## IN | shared/intake.md
+
+Triage a raw external issue, report or PR into a verified disposition
+
+- HOP → DX (shared/diagnosis.md): Reported defect needs reproduction. Reproduce or narrow cause before debating a fix.
+- HOP → E (core/evidence.md): Proposed artifact or fix needs verification. Exercise it on the original surface, isolated if untrusted.
+- HOP → I (core/intent.md): Owner's choice decides disposition. Resolve choice or block dependent disposition.
+- HOP → ST (shared/stakeholder.md): Knowledge only the reporter or another person holds. Return questions or actual answers with limits.
+- HOP → HA (shared/human-assisted.md): Human-only step for ready work. State precise action and blocker.
+- TRANSFER → W (core/work.md): Agent-ready work with a brief. Coordinate as new work; intake itself does not implement.
+
 ## PR | environment/project.md
 
 Orient/bootstrap and maintain semantic routes
 
 - READ → RI (.combo/INDEX.md + active-work shelf or existing tracker): Managed entry or unknown/stale route. Read stable index/root; active shelf only for locating/recovering work.
 - WRITE → RI (.combo/INDEX.md + active-work shelf or existing tracker): Authorized bootstrap, stable owner/route or active-work lifecycle change. Update relevant navigation owner only; never hand-edit generated views or reindex routine work.
+- HOP → QP (areas/inquiry/PROCESS.md): Onboarding fact gap remains after exploration. Investigate the actual project and sources.
+- HOP → EX (shared/experiment.md): Onboarding claim needs a probe. Discriminating observation.
+- HOP → I (core/intent.md): User-owned gap survives onboarding investigation. Resolve or block dependent claims.
+- HOP → GR (shared/grilling.md): Several interdependent user-owned onboarding gaps. Walk the decision tree with the user.
+- HOP → WF (shared/wayfinding.md): Onboarding question space too large to hold. Map frontier and fog.
+- HOP → KN (environment/knowledge.md): Retiring or moving records. Follow knowledge preservation rules.
 
 ## KN | environment/knowledge.md
 
@@ -576,3 +595,4 @@ No explicit outgoing link; return to caller or stop.
 Isolate input-response, tuning, amplification and intention-support deficits in a playable moment
 
 No explicit outgoing link; return to caller or stop.
+

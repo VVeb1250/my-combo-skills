@@ -1,15 +1,35 @@
-# Checkpoint, recover, interrupt, renew context
+# Continuity: checkpoint, recover, interrupt, renew context
 
-Work lifecycle is independent of session lifecycle. Use for fresh/uncertain resumption, interruption, costly recovery or intentional context renewal. Respect latest authority; hard stop forbids checkpoint, cleanup and retro. A question is not cancellation; answer without silently abandoning work. Deferral retains the obligation; changed scope supersedes affected work only; pause permits a checkpoint only if authorized; cancel stops affected work; hard stop forbids all further actions. Recover actual root/branch/revision and uncertain effects before retry. Inspect staged, unstaged, untracked and pending operations; distinguish owned changes from others. Inspect uncertain side effects at destination; prefer idempotent target-state operations and block unsafe retry. Sudden context loss may be irrecoverable; no promise of lossless recovery or reliance on hooks. Read selected work, relevant accepted intent, current artifacts/evidence. Check that request really continues the work and that saved claims still apply. If valid, resume the actual ready question or known method directly, reading only its prerequisites, canonical decisions and evidence. For interrupted grilling, recover settled answers, current round and pending human-owned questions; do not silently treat unanswered questions as resolved. If actual premise/authority changed, reconcile affected frontier only.
+Work outlives the session. Nothing here may run after a hard stop.
 
-Checkpoint meaningful loss: settled material decision, changed frontier/dependency, real discovery/evidence, important candidate, honest WIP before risk or costly interruption. Use the same work owner; preserve current question/method if any, actual state and refs, applicable constraints, load-bearing quality drivers, relevant domain relationships and decision rationale, provisional hypotheses, next action and optional caller return. Recover enough of the reason behind remaining work to avoid reconstructing a generic feature list; read linked context only as needed. For mapped discovery preserve settled-decision pointers, sharp open/blocked questions and dependencies, in-scope fog, exclusions and next ready question. Resume from that map, not a new interview; ask again only if authority changed or a material contradiction requires reconciliation. Link accepted intent/knowledge at owners, no transcript or per-action log. When recovering an effort, inspect the active-work shelf/native tracker if the owner is unknown; read the selected map and only relevant sections/primary evidence. A stale index, speculative note or completed checkbox does not prove current state or authority. Before a coherent handoff check that the next question can be followed from stable navigation or known active-work route without relying on this chat. Preserve best candidate and load-bearing rejected rationale where useful. Choose continue, compact or fresh context by actual reasoning value, recoverability, cost and host support. Do not assume ability to erase history; if unsupported keep concise refreshed focus. Portable handoff gives smallest recoverable bridge and recipient rechecks volatile state.
+## Checkpoint while working
 
-## At the point of need
+**Use when:** losing state would now be costly: a material decision settled, the frontier or a dependency changed, a real discovery or evidence, an important candidate, honest WIP before a risky step, or a costly interruption ahead.
 
-- Resume or uncertain work state: `.combo/work/<work>/WORK.md`. Read selected active record
-- Accepted scope matters to continuation: `.combo/specs/ or existing canonical design/spec/GDD/Art Bible`. Read actual authority and relevant binding intent
-- Resume or uncertain side effects: `Actual artifacts / tests / evidence / Git`. Inspect actual checkout/artifacts/runtime before retry
-- Meaningful transition/interruption and writing authorized: `.combo/work/<work>/WORK.md`. Write same recoverable work record, not second ledger
-- Owned coherent checkpoint valuable and authorized: [environment/git.md](git.md). Actual revision and recovery
-- Recovered question lacks load-bearing decision context or old context obstructs it: [core/focus.md](../core/focus.md). Refresh only missing decision context and resume known work
-- Scope, dependency or actual frontier changed materially: [core/work.md](../core/work.md). Selective reconciliation
+Meaningful transition or interruption, and writing is authorized → write the same `.combo/work/<work>/WORK.md`, not a second ledger:
+- the current question and method, actual state and references, applicable constraints;
+- load-bearing quality drivers, domain relationships and decision reasons, so the next session does not rebuild a generic feature list;
+- provisional hypotheses, the best candidate and useful rejected reasons;
+- for mapped discovery: settled-decision pointers, sharp and blocked questions, fog, exclusions, next ready question;
+- next action and return point.
+
+Link accepted intent and knowledge at their owners; no transcript or per-action log. Owned coherent checkpoint that is valuable and authorized → [git](git.md). Before a handoff, check the next question can be followed from stable navigation without this chat.
+
+## Recover before resuming
+
+**Use when:** fresh or uncertain resumption, after compaction, or when an operation's outcome is unknown.
+
+1. Latest request and authority first, including any pause, cancel or stop. Check the request really continues this work.
+2. Resume or uncertain work state → read the selected `.combo/work/<work>/WORK.md`. Accepted scope matters → read `.combo/specs/ or existing canonical design/spec/GDD/Art Bible`. A stale index, a speculative note or a ticked box does not prove current state or authority.
+3. Resume or uncertain side effects → inspect `Actual artifacts / tests / evidence / Git`: root, branch, revision, staged, unstaged and untracked changes, pending operations; separate your changes from others'. Inspect the destination before retrying an uncertain side effect; prefer idempotent target-state operations; block an unsafe retry.
+4. If the saved claims still apply, resume the ready question or known method directly, reading only its prerequisites. Interrupted grilling: recover the settled answers, current round and pending questions; an unanswered question stays unanswered.
+5. Recovered question lacks its decision context, or old context is in the way → [focus](../core/focus.md): refresh only what is missing.
+6. Scope, dependency or frontier changed materially → [work](../core/work.md): reconcile only what is affected.
+
+## Choose the transition
+
+Continue while the current reasoning is still valuable. Compact or start fresh only if the host supports it and the state is recoverable; you cannot erase history by instruction, so if unsupported keep a short refreshed focus. A portable handoff is the smallest recoverable bridge, and the recipient rechecks volatile state. Sudden context loss may be unrecoverable; never promise lossless recovery or rely on hooks.
+
+## Interrupts
+
+A question is not a cancellation: answer it and keep the work. Deferral keeps the obligation. Scope change supersedes only affected work. Pause allows a checkpoint only if authorized. Cancel stops the affected work. Hard stop: nothing further.

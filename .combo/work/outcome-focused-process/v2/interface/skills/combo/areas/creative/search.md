@@ -1,10 +1,15 @@
-# Explore distinct organizing principles
+# Search: genuinely different organizing principles
 
-Explore when the question requires alternatives, not for every revision. Establish what is invariant and what can vary. Make alternatives differ in how they solve the same expressive problem. For each plausible candidate, identify the governing relation and one visible/experiential consequence. If several candidates are variants of one layout, change the search axis: sequence versus simultaneity, object versus environment, chronology versus thematic relationship, different material/process analogy, or a different audience viewpoint. Select axes that arise from the subject. Do not treat these example axes as a recipe. Use relevant contrasting references, domain analogies, recombination, deliberate constraint or a small stimulus when fixation persists. Do not use randomness merely for weirdness. Do not copy references wholesale. Avoid generating a large set of nearly identical candidates.
+**Use when:** the question needs alternatives, the candidates are variants of one layout, or you are fixated on the first idea. Not for every revision.
 
-Externalize competing ideas at a fidelity sufficient to reveal the meaningful difference: a small real scene, storyboard, page arrangement, interaction or passage can beat a paragraph describing a style. Keep the compared content, purpose and relevant constraints comparable. If a candidate's supposed advantage exists only in its description, make it observable before choosing when the cost is justified. Compare actual results against the same purpose, audience and constraints. Separate suitability, originality, coherence, craft potential and cost; seek contrasting evidence where reasonable. Preserve a strong coherent base; combine only compatible strengths, not a collage. Return promising alternatives and evidence to the direction/composition owner. Stop when another alternative is unlikely to change the choice or the requested exploration is complete.
+## Do
 
-## At the point of need
+1. Fix what is invariant and what may vary. Alternatives must differ in how they solve the same expressive problem. For each, name its governing relation and one visible or experiential consequence.
+2. If they are variants of one layout, change the search axis: sequence vs simultaneity, object vs environment, chronology vs theme, a different material or process analogy, a different audience viewpoint. Pick axes that come from the subject; these examples are not a recipe.
+3. When fixation persists, use contrasting references, domain analogies, recombination, a deliberate constraint or a small stimulus. No randomness for weirdness, no wholesale copying, no pile of near-identical candidates. An unfamiliar medium or reference gap limits the search → [expertise](../../shared/expertise.md).
+4. Externalize each idea at the fidelity that shows the difference: a small real scene, storyboard, page arrangement, interaction or passage beats a paragraph about style. Keep content, purpose and constraints comparable. If an advantage exists only in the description, make it observable before choosing when the cost is justified. Real candidates needed to tell ideas apart → [experiment](../../shared/experiment.md); selection stays with the creative caller.
+5. Compare actual results on the same purpose, audience and constraints; judge suitability, originality, coherence, craft potential and cost separately. Keep a strong coherent base; combine only compatible strengths, never a collage.
 
-- Real candidates are needed to distinguish competing ideas: [shared/experiment.md](../../shared/experiment.md). Produce comparable evidence; selection remains with creative caller
-- A specific unfamiliar medium or reference gap restricts search: [shared/expertise.md](../../shared/expertise.md). Ground practical stimulus and applicability
+## Done when
+
+Another alternative is unlikely to change the choice, or the requested exploration is complete. Return the promising alternatives and evidence to the direction or composition owner.

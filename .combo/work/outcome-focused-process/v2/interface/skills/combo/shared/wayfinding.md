@@ -1,17 +1,29 @@
-# Wayfinding: map evolving uncertainty
+# Wayfinding: map a large uncertain question space
 
-Use when consequential questions/dependencies exceed useful working context; not ordinary implementation planning. Small clear frontier needs no map.
+**Use when:** the open questions and their dependencies no longer fit in working context. Not ordinary implementation planning; a small clear frontier needs no map.
 
-- Existing map or frontier needed → `.combo/work/<work>/WORK.md`: Read selected work/tracker and relevant owner pointers.
-Ground destination, scope/exclusions, constraints, freedom and settled decisions. Scan broadly before deepening one branch. Same work map: settled decision pointers, sharp open questions with owner/prerequisite/resolution criterion, blocked questions, in-scope fog (not sharp), exclusions. Distinguish questions from tasks; no tickets from fog, new tracker, fixed session rule or parallel agent. Store details once; split only for independent readers/recovery.
+## Chart
 
-## Ready frontier
-Recommend ready question by consequence, dependency, information gain and cost. Decide delegated choices; ground facts.
-- Discriminating empirical question → [experiment.md](experiment.md): Return observed result.
-- Consequential human choice → [intent.md](../core/intent.md): Resolve or block dependency.
-- Material knowledge gap → [expertise.md](expertise.md): Find applicable expertise.
-- Operation prerequisite → [capability.md](capability.md): Acquire faithful authorized capability.
-- Human-only access/action prerequisite → [human-assisted.md](human-assisted.md): State precise action and blocker.
+Existing map or frontier needed → read the selected `.combo/work/<work>/WORK.md` or tracker and its owner pointers.
+1. Ground the destination, scope and exclusions, constraints, freedom and settled decisions. Scan broadly before deepening one branch.
+2. In the same work map keep: settled-decision pointers; sharp open questions with owner, prerequisite and what would resolve them; blocked questions; in-scope **fog** (not yet formulable); exclusions with reasons.
+3. Questions are not tasks: no tickets from fog, no new tracker, no session quotas, no parallel agents. Store each detail once; split only for independent readers or recovery.
 
-- Material decision, new sharp question, changed fog/dependency or scope → `.combo/work/<work>/WORK.md`: Update same map and canonical pointers.
-Patch semantic owner, replace resolved work detail with gist/link; promote new questions from fog, reconcile dependencies, remove stale obligations. Keep distant fog coarse. Return ready frontier and limits to caller; work schedules. Empty frontier is not proof of no fog; focus assesses expensive commitments. Reversible authorized work can proceed despite unrelated uncertainty. Design-only ends with grounded design and residual uncertainty, not implied build.
+## Work the ready frontier
+
+Recommend the next ready question by consequence, dependency, information gain and cost. Decide delegated choices and ground facts yourself.
+- Discriminating empirical question → [experiment](experiment.md): return the observed result
+- Consequential user choice → [intent](../core/intent.md): resolve it or block the dependency
+- Material knowledge gap → [expertise](expertise.md)
+- An operation is a prerequisite → [capability](capability.md)
+- Human-only access or action is a prerequisite → [human-assisted](human-assisted.md): state the precise action and blocker
+
+A material decision, a new sharp question, changed fog or dependencies, or changed scope → update the same `.combo/work/<work>/WORK.md` and canonical pointers: patch the semantic owner, replace resolved detail with a gist and link, promote newly sharp questions out of fog, remove stale obligations. Keep distant fog coarse.
+
+## Done when
+
+You return the ready frontier and its limits to the caller; work schedules. An empty frontier does not prove there is no fog; focus judges expensive commitments. Reversible authorized work can proceed despite unrelated uncertainty. Design-only ends with grounded design and remaining uncertainty, not an implied build.
+
+## Example
+
+A multi-session RTS terrain design: sharp question "when is riverbed geometry final?"; blocked "crossing placement" until that is answered; fog "local bank treatment and assets". No implementation plan until the sharp question is settled.

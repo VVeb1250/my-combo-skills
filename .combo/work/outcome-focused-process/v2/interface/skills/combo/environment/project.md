@@ -1,10 +1,38 @@
-# Project: orient and maintain routes
+# Project: where things live
 
-Ground actual root, checkout, writable scope and canonical owners; existing conventions/native spec, GDD, wiki, tracker, tool and artifact owners win. Link, don't copy. Read-only, foreign or unrelated requests cannot bootstrap.
-- Managed entry or unknown/stale route → `.combo/INDEX.md + active-work shelf or existing tracker`: Read stable index/root; active shelf only for locating/recovering work.
+**Use when:** entering a managed project you may write to, the root or owners are unclear, a route is stale, or work opens, moves or retires. A read-only request, a foreign checkout or an unrelated chat never bootstraps anything.
 
-Stable knowledge navigation and mutable active-work shelf differ in lifetime. If authorized managed writable project lacks navigation, create minimal .combo/INDEX.md: purpose, established constraints, owner routes and discoverable work. Prefer existing specs/knowledge; create work record and short shelf only for real recovery need. No default intent/glossary/decision/blueprint folder. Existing generated roots: use known .combo/work/INDEX.md or native tracker directly until safe conditional root link supported. Return pointers; entry decides continuation.
+## Orient
 
-- Authorized bootstrap, stable owner/route or active-work lifecycle change → `.combo/INDEX.md + active-work shelf or existing tracker`: Update relevant navigation owner only; never hand-edit generated views or reindex routine work.
+Managed entry or an unknown or stale route → read `.combo/INDEX.md + active-work shelf or existing tracker`: the stable index for domains and contracts; the active-work shelf only to locate or recover work. Existing project conventions win: a native spec, GDD, wiki, tracker, tool or artifact owner stays canonical. Link, don't copy. Ground the actual root, checkout and writable scope; if several projects or efforts could be meant, ask before writing.
 
-Update shelf on open/move/retire, not each work edit. If conditional root link supported, reconcile on safe shelf presence/route change, not contents. Never index mutable work. Preserve generator/schema/metadata/IDs/links; no unverified migration. For hashed canonical edits regenerate/check via existing generator before coherent handoff or stale navigation; freshness is not semantic truth. For authorized retirement follow knowledge preservation rules; redirect active routes, keep historic access/IDs/inactive semantics. No new archive mechanism or age removal. Check cold route to next question and settled decision. Expose domain purpose and consequential cross-domain boundaries at nearest useful entry, not link dump.
+## Bootstrap or maintain routes
+
+Authorized bootstrap, a stable owner or route change, or an active-work lifecycle change → update only the relevant navigation owner in `.combo/INDEX.md + active-work shelf or existing tracker`.
+- No navigation yet: create a minimal `.combo/INDEX.md` with purpose, established constraints, owner routes and how to find active work. Create a work record and shelf only for a real recovery need. No default intent, glossary, decision or blueprint folders.
+- Generated index: never hand-edit generated views; regenerate and check through its generator after meaningful canonical edits, not after routine work edits. Index freshness is not truth.
+- The stable index and the active-work shelf have different lifetimes: update the shelf when work opens, moves or retires, never on each work edit; never index mutable work.
+- Preserve generator, schema, metadata, IDs and links; no unverified migration. Retire records by the [knowledge](knowledge.md) preservation rules, keeping historic access.
+- Check that a cold reader can reach the next question and the settled decisions. Expose a domain's purpose and its important cross-domain boundaries at the nearest entry, not as a link dump.
+
+Return the pointers; the caller decides what to do next.
+
+## Owners at a glance
+
+| Owner | Holds | Never |
+|---|---|---|
+| spec or design (`.combo/specs/`, GDD, Art Bible) | accepted intent, constraints, settled decisions, freedom | observed code passed off as approval |
+| knowledge (`.combo/knowledge/` or wiki) | grounded relationships, mechanisms, lessons with limits | binding intent copies, unsupported claims |
+| work (`.combo/work/<work>/WORK.md`) | destination, open questions, frontier, fog, focus, evidence pointers | a second design, chat logs, finished-ticket lists |
+| capabilities (`.combo/capabilities/` or tool docs) | proven invocations, prerequisites, limits | untested operations shown as working |
+| artifacts and evidence | source, renders, prototypes, tests, observations with conditions | acceptance claims without authority |
+
+## Onboard an existing project
+
+Only on request. A minimal index is not onboarding.
+
+1. **Explore** the root and writable scope: requirements, design docs, trackers, entrypoints, representative code, data and state paths, tests, tools, relevant history, cross-domain relationships, risky boundaries. Change nothing in the product.
+2. **Synthesize** a model: purpose and domain, intended outcomes and constraints, actual mechanisms and ownership, load-bearing reasons, direction and work in progress, how to verify. Keep accepted intent, observed behavior, evidence, proposals and unknowns apart; code and earlier AI explanations are not approval. Test it against representative future changes.
+3. **Resolve** facts yourself ([inquiry](../areas/inquiry/PROCESS.md), [experiment](../shared/experiment.md)); user-owned gaps that survive investigation → [intent](../core/intent.md) and [grilling](../shared/grilling.md); a large question space → [wayfinding](../shared/wayfinding.md). An unavailable owner blocks only dependent claims.
+4. **Establish** routes to existing owners, grounded knowledge and confirmed intent; no new folders, duplicate specs, migrations or refactors by default.
+5. **Validate** with cold-reader questions (who owns this mechanism, intended vs actual, a cross-domain change, how to verify, how to resume) traced to primary sources. Report what remains unknown.
