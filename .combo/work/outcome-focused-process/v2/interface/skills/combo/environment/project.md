@@ -1,10 +1,35 @@
-# Project: orient and maintain routes
+# Project: find your bearings and keep signposts true
 
-Ground actual root, checkout, writable scope and canonical owners; existing conventions/native spec, GDD, wiki, tracker, tool and artifact owners win. Link, don't copy. Read-only, foreign or unrelated requests cannot bootstrap.
-- Managed entry or unknown/stale route → `.combo/INDEX.md + active-work shelf or existing tracker`: Read stable index/root; active shelf only for locating/recovering work.
+**Use when:** entering a writable managed project, root or owners are unclear, a route is stale, or work opens, moves, or retires.
+**Skip when:** a read-only request, foreign repo, or unrelated chat — never bootstrap `.combo/` there.
 
-Stable knowledge navigation and mutable active-work shelf differ in lifetime. If authorized managed writable project lacks navigation, create minimal .combo/INDEX.md: purpose, established constraints, owner routes and discoverable work. Prefer existing specs/knowledge; create work record and short shelf only for real recovery need. No default intent/glossary/decision/blueprint folder. Existing generated roots: use known .combo/work/INDEX.md or native tracker directly until safe conditional root link supported. Return pointers; entry decides continuation.
+## Do
 
-- Authorized bootstrap, stable owner/route or active-work lifecycle change → `.combo/INDEX.md + active-work shelf or existing tracker`: Update relevant navigation owner only; never hand-edit generated views or reindex routine work.
+1. **Orient.** Confirm root, checkout, branch, and write scope (if several projects could be meant, ask before writing). Read `.combo/INDEX.md`, plus the active-work shelf or existing tracker only when locating or resuming work. Native conventions win: link existing specs, GDDs, Art Bibles, wikis, trackers, or tool docs instead of copying into `.combo/`.
+2. **Bootstrap or update routes.** Update `.combo/INDEX.md` + active-work shelf or existing tracker only on authorized bootstrap, stable route changes, or work lifecycle changes — never on routine edits:
+   - **First index (writable user project only):** write one minimal `.combo/INDEX.md` (purpose, fixed constraints, owner routes, active-work pointer). Create `.combo/work/` and a shelf (e.g. `.combo/work/INDEX.md`) only when state must survive turns; never pre-create empty folders.
+   - **Separate lifetimes:** keep mutable work on the active-work shelf, not inside `.combo/INDEX.md`.
+   - **Generated indexes (`project_kb.py` or native tool):** never hand-edit; edit sources and regenerate after canonical edits (not work-only edits). Preserve generator, schema, metadata, IDs, and links; check consumers before migrating. Index freshness is not truth.
+   - **Retiring or moving records:** follow [knowledge](knowledge.md) so IDs and history stay reachable and active links point to replacements.
+   - **Choose-ready signposts:** state each area's purpose and cross-domain boundaries, not a bare link list. Check cold: can a newcomer reach the next open question and one settled decision from `.combo/INDEX.md`?
 
-Update shelf on open/move/retire, not each work edit. If conditional root link supported, reconcile on safe shelf presence/route change, not contents. Never index mutable work. Preserve generator/schema/metadata/IDs/links; no unverified migration. For hashed canonical edits regenerate/check via existing generator before coherent handoff or stale navigation; freshness is not semantic truth. For authorized retirement follow knowledge preservation rules; redirect active routes, keep historic access/IDs/inactive semantics. No new archive mechanism or age removal. Check cold route to next question and settled decision. Expose domain purpose and consequential cross-domain boundaries at nearest useful entry, not link dump.
+## Owners at a glance
+
+| Owner | Holds | Never |
+|---|---|---|
+| Spec (`.combo/specs/`, GDD, Art Bible) | Accepted intent, constraints, settled choices, freedom | Code passed off as approval |
+| Knowledge (`.combo/knowledge/`, wiki) | Grounded mechanisms, relationships, limits | Spec copies, ungrounded claims |
+| Work (`.combo/work/<work>/WORK.md`) | Destination, open questions, frontier, fog, evidence pointers | Second design, chat logs |
+| Capabilities (`.combo/capabilities/`, tool docs) | Proven commands, prerequisites, limits | Untested tools |
+| Artifacts & evidence | Code, renders, tests, observations with conditions | Acceptance without authority |
+
+## Full brownfield onboarding
+
+A minimal index is not onboarding. For "combo-init" / "onboard an existing project", open [onboarding](onboarding.md) (fact gaps → [inquiry](../areas/inquiry/PROCESS.md) or [experiment](../shared/experiment.md); user-owned gaps → [intent](../core/intent.md) or [grilling](../shared/grilling.md); tangled spaces → [wayfinding](../shared/wayfinding.md)).
+
+- **Wrong:** copy `docs/spec.md` into `.combo/specs/`, pre-create empty folders, and hand-edit a `project_kb.py` index.
+- **Right:** link `docs/spec.md` from `.combo/INDEX.md` with its boundary noted, and regenerate via the tool.
+
+## Done when
+
+Return verified root, write permission, and pointers to canonical owners; the caller decides next steps.

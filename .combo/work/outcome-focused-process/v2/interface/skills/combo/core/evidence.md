@@ -1,19 +1,44 @@
-# Claim-matching evidence, review, local/integrated acceptance
+# Evidence: check the claim against the real thing
 
-Start with the precise claim and requested scope, actual subject/revision, binding requirements and applicable prior evidence. Distinguish mechanism correctness, integrated outcome, fidelity, human experience and acceptance. Reuse evidence only when subject, inputs, dependencies, environment and observation remain applicable. Inspect the real artifact rather than a completion report.
+**Use when:** reviewing work, verifying a claim, testing a user journey, or about to say "done", "works", "fixed" or "verified".
 
-Choose the cheapest faithful surface that can falsify the claim. For consequential input-dependent behavior use independent expectations and contrasting cases; a build, favorable seed or proxy score is not proof. Inspect actual UI state/persistence, relevant viewports, renders, playback, playable sessions, domain outcomes or primary evidence as appropriate. Separate observed fact, inference, model judgment and human validation. For required visual parity capture baseline under comparable framing/fonts/state/time; use meaningful tolerances; check interaction independently. Never impose pixel parity on open-ended art. If evidence cannot be obtained, report exact limits, not a pass.
+## Do
 
-For experiential or open-quality claims, observe integrated work through the recipient's relevant experience: play, interaction, playback, reading or use. Inspect the relationships producing the intended effect, not separate passing components alone. Describe what happens, what undermines quality, and whether the plausible cause is an incorrect quality assumption, missing domain knowledge, inadequate operation, weak relationships or faulty mechanism. Return causal uncertainty to the caller; refocus or compare an intervention only within authorized work. Treat failed checks as evidence. Determine whether actual implementation, underlying decision or verifier is wrong; never suppress valid safeguards or make tests agree with broken behavior. Report concrete reachable case, affected owner, consequence and evidence strength. Return claim-scoped findings to the actual caller. Read-only never authorizes repair. Integrate only claims affected by changes. Record material evidence and applicability where future decisions need it.
+1. **Name the exact claim.** "It works" is too vague to fail; *"a customer who books on a phone gets confirmation and the slot disappears for others"* can be tested. Pin the scope, actual subject/revision, binding requirements and prior evidence by inspecting `Actual artifacts / tests / evidence / Git`. Earlier evidence still counts only while subject, inputs, dependencies, environment and check method remain unchanged.
+2. **Separate the kinds of claim** (one does not prove another): mechanism correctness, integrated outcome, fidelity to a reference, human experience, user acceptance.
+3. **Try to prove it wrong** using the cheapest faithful surface that would fail if the claim is false:
+   - Logic → independent expectation (from the requirement, not from the code) plus a contrasting case you did not build around (empty state, error, second user, small screen). A build, favorable seed or proxy score proves only itself.
+   - Interaction → real UI state and persistence across restarts at relevant viewports.
+   - Visuals → actual renders; motion → real playback; games → playable sessions; generated systems → integrated output over several fixed seeds; research → primary sources.
+4. **For experiential or open-ended quality**, go through the integrated work as its audience would. Describe what happened at a specific moment, what weakened the intended effect, and the likely cause (wrong quality driver, missing knowledge, inadequate operation, weak coupling or faulty mechanism). Return that causal diagnosis to the caller; refocus or edit only if authorized.
+5. **Keep observed fact, inference, model judgment and human validation apart.** Agent walkthroughs and automated play are not human experience.
 
-## At the point of need
+## When a check fails
 
-- Claim needs actual revision, artifact, result or prior evidence: `Actual artifacts / tests / evidence / Git`. Read primary state and applicable evidence
-- Repeatable real user path/state observation needed: [techniques/runtime-verification.md](../techniques/runtime-verification.md). Use actual runtime; return observations and limits
-- Spatial geometry/contact/motion is consequential: [techniques/spatial-verification.md](../techniques/spatial-verification.md). Inspect actual spatial surfaces and contrast cases
-- Invariant needs proof beyond examples: [techniques/formal-verification.md](../techniques/formal-verification.md). Scoped proof; model assumptions not runtime proof
-- Measured performance/cost comparison matters: [techniques/benchmark.md](../techniques/benchmark.md). Comparable measurement
-- Evaluation metric, leakage or comparison validity uncertain: [techniques/evaluation-validity.md](../techniques/evaluation-validity.md). Establish valid evaluation design
-- Required surface is unavailable or costly to observe faithfully: [shared/capability.md](../shared/capability.md). Acquire actual observation capability
-- Unexplained contradiction needs causal finding: [shared/diagnosis.md](../shared/diagnosis.md). Return cause/limits; authorized owner repairs
-- Consequential new evidence needed later: `Actual artifacts / tests / evidence / Git`. Preserve claim, subject/revision, conditions, actual observation and limits
+Treat failure as evidence. Work out which is wrong: the result, the decision behind it, or the verifier. Never weaken a valid check or edit a test to match broken behavior. Report a reachable failing case, the owner, the consequence and how strong the evidence is. Unexplained contradiction needing a cause → [diagnosis](../shared/diagnosis.md); only the authorized owner repairs.
+
+## Cross-boundary risk
+
+When safety depends on something outside the diff, name the smallest load-bearing claim and trace beyond direct callers: serialized data, lifecycle/ordering, versioned contracts, downstream consumers, config and library behavior. Try to break it with a focused real-code test; a caller list is not proof.
+
+## Visual parity
+
+Use only when a reference appearance must be preserved. Capture the baseline first under matching viewport, framing, fonts, assets, state and time; use exact pixels only when truly required, otherwise a justified tolerance plus reviewed perceptual checks. Inspect meaningful differences and check interaction separately. No baseline means unverified. Never edit the baseline or harness to pass, and never demand pixel parity from open-ended art.
+
+## Done when
+
+Every claim is sorted into `accepted`, `verified (pending integration or human judgment)`, `partial`, `blocked` or `unverified` — with exact checks run and what was not checked. If evidence cannot be obtained, report the exact limit, never a pass. Read-only review never authorizes repair. Re-check only claims affected by later changes.
+
+- **Wrong:** "All features implemented and tested."
+- **Right:** "Booking and cancelling work; I ran both in the browser, including two users picking the same slot. Not checked on a phone, and reminder email is untested because it needs your account."
+
+Preserve consequential new evidence (claim, subject/revision, conditions, observation, limits) in `Actual artifacts / tests / evidence / Git`.
+
+## Open next at the point of need
+
+- Repeatable real user path or state driving → [runtime verification](../techniques/runtime-verification.md): return actual runtime observations and limits.
+- Geometry, contact or motion claim → [spatial verification](../techniques/spatial-verification.md): return measurements, views and contrast cases.
+- Rule must hold across all orders/inputs (money, concurrency, retries, safety) → [formal verification](../techniques/formal-verification.md): return scoped proof, bounds and limits.
+- "Faster" or "cheaper" claim → [benchmark](../techniques/benchmark.md): return comparable measurement, spread and limiter.
+- Metric, leakage or comparison validity uncertain → [evaluation validity](../techniques/evaluation-validity.md): return a valid evaluation design first.
+- Cannot observe the real surface faithfully → [capability](../shared/capability.md): return a working observation path or the exact gap.

@@ -1,16 +1,33 @@
-# Grilling: expose and resolve human-owned decision frontier
+# Grilling: walk the decision tree with the user
 
-Use explicitly when the user requests grilling, or when consequential human-owned choices need structured discovery. Do not wait for ambiguity to be obvious: start from destination, actual context, accepted intent, constraints and delegated freedom; fan out across the consequential decision space before deepening one branch. Read relevant project records and actual evidence first. Challenge wording with concrete contrasting scenarios, alternatives, consequences and dependencies. Facts are the agent's job; investigate rather than ask for lookup facts. Delegated choices are the agent's job within scope. Human preferences, approvals and consequential nondelegated tradeoffs must come from the actual human. Do not answer your own human-owned questions.
+**Use when:** the user asks to be grilled or to stress-test a design, or several linked user-owned choices are open. Do not wait until ambiguity looks obvious — asking and waiting is progress here.
+**Skip when:** one standalone question is all that is open, or every remaining choice is already delegated.
 
-A frontier is the set of consequential unresolved questions whose prerequisites are settled. Ask a coherent round of independent human-owned questions, with a clear recommendation and why it matters; make the recommended answer easy to accept or reject. If an answer depends on another unanswered choice, wait until that prerequisite is resolved. Batch only when it reduces friction; a single important choice may stand alone. Recompute the frontier after each answer, including newly exposed branches, conflicts and changed dependencies. When the relevant domain language or relationships change, ground them at their canonical owner. Do not let the first plausible user answer silently resolve unrelated questions.
+## Do
 
-For explicit grilling, stress-test the requested scope until no material unexplored branch remains that can be resolved now, summarize settled decisions and retained uncertainty, and obtain the user's confirmation of shared understanding before acting on the plan. If unknowns require a prototype or evidence, identify those explicitly instead of claiming closure. In normal execution use only the necessary human-owned frontier; resume independent authorized work and do not impose a separate approval gate on delegated decisions. Stop on user instruction. Persist actual settled material decisions as they occur at the existing design/spec owner within authority, or keep provisional choices in the current draft/work until confirmed. Patch affected paragraphs and scenarios, not just append a transcript or mark a question done. A changed domain meaning belongs at its canonical glossary/knowledge owner. Update dependent open questions in the same work record. Preserve unresolved frontier/dependencies if recovery matters; no chat transcript, no fabricated agreement. Return decision, scope, freedom, dependencies and remaining gap to the actual caller.
+1. **Ground before asking.** Start from the destination, actual files, accepted intent, constraints and delegated freedom. Read existing project terms, decisions and evidence first via [knowledge](../environment/knowledge.md) — never ask about facts you can check or choices already settled.
+2. **Fan out wide before going deep.** Map the whole decision space before drilling into one branch. Challenge the wording with concrete contrasting scenarios (*"a customer cancels an hour before"* reveals more than *"what is the cancellation policy?"*). If a term or relationship is ambiguous or conflicts with project reality → [domain modeling](domain-modeling.md).
+3. **Keep only what belongs to the user.**
+   - Facts you can verify → [inquiry](../areas/inquiry/PROCESS.md) (never ask the user to look something up).
+   - Choices inside delegated scope → decide them yourself.
+   - Choices the user will see, use, share, pay for or live with → never answer those yourself.
+4. **Ask the ready frontier** — open user-owned questions whose prerequisites are settled. Never ask a child question before its parent is answered.
+   - Ask up to three independent numbered questions at a time (one major choice may stand alone).
+   - For each question give: the choice in plain words, why it matters / what it decides, your recommendation and its consequence, and the real alternatives. Make accepting or rejecting a recommendation one word (*"yes, go with that"*).
+   - If a choice only makes sense with real options to compare → [experiment](experiment.md), then bring the artifacts back for the user to pick.
+5. **End the turn and wait.** Never answer your own question or build the preferred option while waiting; only work that stays useful either way may continue.
+6. **Recompute after each answer.** Trace what the answer settles, rules out, conflicts with, or opens next. One answer settles only its own question; do not reopen settled choices without new evidence. If an answer changes a project term, update its glossary or knowledge owner.
 
-## At the point of need
+## Example
 
-- Existing project terms, decisions or evidence may answer or constrain questions: [environment/knowledge.md](../environment/knowledge.md). Read relevant owner and actual evidence before asking
-- A term or relationship is ambiguous, changed or conflicts with project reality: [shared/domain-modeling.md](domain-modeling.md). Ground meaning and preserve agreed semantics
-- A frontier question depends on facts the agent can investigate: [areas/inquiry/PROCESS.md](../areas/inquiry/PROCESS.md). Obtain evidence; do not ask user to provide lookup facts
-- Human-owned choice requires an actual comparison or prototype to be meaningful: [shared/experiment.md](experiment.md). Produce faithful bounded evidence; return for real human decision
-- Material human-owned decision actually settled within authority: `.combo/specs/ or existing canonical design/spec/GDD/Art Bible`. Write canonical intent/decision owner, not an inferred approval
-- Unresolved frontier or significant answer costly to reconstruct: `.combo/work/<work>/WORK.md`. Update existing work map, dependency/status and canonical pointer
+- **Wrong:** "I went with email login for now; let me know if you'd prefer something else."
+- **Right:** "1. Do customers need an account, or just a one-click link? I'd use a link so fewer people drop out — this decides what we store about them. 2. Should old note versions stay readable?" (Hosting waits until sharing is answered.)
+
+## Done when
+
+- **Explicit grilling:** keep walking until no resolvable branch remains, summarize settled decisions and open uncertainty (naming what needs a prototype or evidence instead of claiming closure), and get the user's confirmation before acting.
+- **Ordinary work:** resolve only the needed frontier, skip extra confirmation for delegated choices, and carry on with authorized work. Stop immediately if the user says so.
+
+Return settled decisions, scope, delegated freedom, dependencies and remaining gaps to the caller. Persist as answers arrive:
+- User-owned decisions settled within authority → `.combo/specs/` or existing canonical design/spec/GDD/Art Bible (patch the affected paragraphs and scenarios; never paste a transcript; provisional choices stay in the draft or work record until confirmed).
+- Unresolved frontier or answers costly to reconstruct → `.combo/work/<work>/WORK.md` (with dependencies, status and canonical pointers).

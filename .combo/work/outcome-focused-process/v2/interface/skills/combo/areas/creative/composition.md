@@ -1,15 +1,24 @@
-# Whole-first structure, hierarchy, relationships
+# Composition: make the whole work before the parts
 
-Work from the whole relevant experience, not a component inventory. Recover thesis, actual subject/content, medium and audience. Begin with actual content or shapes. Identify what must register first, what follows, what can recede, and how adjacent elements support or compete. Make a whole arrangement using actual relationships of scale, position, grouping, contrast, rhythm and negative space. For sequential media determine the order and changing attention across beats. Do not invent content just to fill a stock layout. Work in the medium (rough page, storyboard, blockout, draft passage) early; choose the smallest representation that preserves the important relationships. Decide which elements carry meaning and which support them. Work at a scale that shows the whole: page/sequence, scene, environment massing, silhouette, spread, narrative arc or other faithful unit.
+**Use when:** the expressive direction holds, but what registers first, what follows and what recedes is unresolved — or individual parts look good while the whole falls flat.
+**Skip when:** the whole arrangement already holds and only execution details let it down.
 
-Create a real rough composition or representative slice; inspect in relevant framing, viewport, sequence or use conditions. For visual work temporarily reduce distracting detail (thumbnail, value/massing view, silhouette or neutral material when useful) to reveal structure; then inspect actual content/detail at normal scale. Ask what the eye encounters, where the relation breaks, and what the arrangement communicates without an explanatory caption. Do not treat a simplified view as the finished proof. If structure is weak, change one consequential relationship (e.g. scale contrast, grouping, narrative order, dominant mass or alignment) before polishing. Compare actual before/after and retain the stronger coherent whole. If a small change solves the problem, do not reopen every choice. If composition is coherent, move to detail only if realization is assigned here rather than the coordinating caller. Preserve intentional asymmetry, density or contrast when serving purpose; do not average everything into generic principles. If evidence invalidates the thesis itself, revisit direction within delegated freedom. Return the whole candidate, rationale and limitations.
+## Do
 
-## At the point of need
+1. **Start from real content.** Recover the thesis, audience, medium and actual words, images, shapes or scenes. Never invent filler content to pad a stock layout.
+2. **Set the hierarchy of attention.** Decide what the audience meets first, what follows, what recedes, and how neighbors support or compete. For sequential media (film, slides, story), arrange attention across beats.
+3. **Build a rough whole early** at the smallest scale that shows relationships — full page, storyboard, blockout, spread, silhouette, environment massing or argument outline. Arrange with scale, position, grouping, contrast, rhythm and negative space.
+   - 2D layout or hierarchy needs focused construction or diagnosis → [visual layout](../../techniques/visual-layout.md): return the arrangement improved.
+   - 3D or spatial form, massing or camera needs focused work → [spatial craft](../../techniques/spatial-craft.md): return actual blockout and views.
+4. **Inspect twice.** First strip away detail (thumbnail, value/massing view, silhouette, neutral material, headings only) to see where the eye goes, where relations break, and what the layout says without a caption. Then inspect real content at normal viewing scale and framing — the simplified view never replaces final readability.
+5. **Change one relationship before polishing.** If the whole is weak, shift one structural lever (dominant scale, grouping, sequence, primary mass, alignment) and compare before and after. Keep the stronger whole; stop if a small fix settles it. Preserve deliberate asymmetry, density and tension that serve the thesis instead of averaging everything flat.
+6. **Resolve structural blocks locally:**
+   - Every arrangement feels like the same layout → [search](search.md): return a different organizing principle under the same constraints.
+   - Two genuinely different layouts or sequences both look viable → [experiment](../../shared/experiment.md): return both complete enough to compare.
+   - The working composition contradicts the expressive premise → revisit [direction](direction.md) for the affected part, within authority.
 
-- Structural options are superficial or need a different organizing principle: [areas/creative/search.md](search.md). Explore alternatives without abandoning settled constraints
-- Materially different layouts/sequences require actual comparison: [shared/experiment.md](../../shared/experiment.md). Compare faithful whole candidates
-- Actual composition contradicts the expressive premise: [areas/creative/direction.md](direction.md). Reframe affected direction, respecting authority
-- Whole coherent and detailed realization assigned here, not owned by caller: [areas/creative/craft.md](craft.md). Refine actual craft; otherwise return whole candidate
-- Whole candidate or rejected alternative has load-bearing implications or expensive recovery: `.combo/work/<work>/WORK.md`. Preserve artifact pointer, rationale, limitations and next question in current work
-- A 2D composition or layout requires focused visual construction or diagnosis: [techniques/visual-layout.md](../../techniques/visual-layout.md). Use real content and whole arrangement; return candidate/finding
-- A spatial or 3D composition requires focused form, massing or camera work: [techniques/spatial-craft.md](../../techniques/spatial-craft.md). Use actual blockout/views; return spatial candidate
+## Done when
+
+The whole holds together under real viewing conditions. Return the rough whole, why it is arranged that way, and any remaining weak spots to the caller.
+- A load-bearing candidate or rejected alternative would be costly to rebuild → record the artifact pointer, rationale, limits and next question in `.combo/work/<work>/WORK.md`.
+- Only if detailed realization is assigned here and no coordinating caller owns the next step → continue to [craft](craft.md).

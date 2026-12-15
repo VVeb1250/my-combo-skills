@@ -1,14 +1,29 @@
-# Subject-grounded identity and expressive thesis
+# Direction: why this subject should look like this
 
-Frame why this subject deserves this particular expression. Recover actual content, audience, intent and the distinction between reference inspiration and required fidelity. Derive an expressive thesis from concrete subject cues: what its content, practice, materials, history, voice or audience makes salient. Translate selected cues into a governing relationship, not a collection of motifs: for example, presenting a research portfolio as an evolving investigation can organize evidence, chronology and annotations; a generic grid with laboratory icons does not. Make consequential choices for form, sequence, rhythm, material, type or motion only where the thesis implies them. For an unfamiliar subject, inspect actual examples before inventing its identity. Distinguish a reference's transferable principle from its surface appearance. Avoid adjective piles and generic style recipes. Direction should help choose between real alternatives, not merely label a look.
+**Use when:** nobody can say why the piece should look, read or sound one way rather than another, evidence undermines the current premise, or the result could be swapped onto an unrelated subject without anyone noticing.
+**Skip when:** a binding identity or settled direction already governs the piece and still holds.
 
-If distinctiveness is requested and direction is open, test the proposed idea against a subject substitution: would replacing the content and name leave its core expression essentially unchanged? If so, investigate whether subject-specificity matters and change the governing idea when needed. This is a diagnostic, not a ban on shared conventions. If alternatives remain superficial or the first premise is too easy, explore different organizing principles. Externalize enough of a direction to see whether it serves the subject. Select a coherent thesis using intended meaning, context, feasibility and actual observations; do not claim that novelty itself is quality. Respect locked identity and legitimate conventions. Record material accepted direction and delegated freedom at the existing design owner, or keep hypothesis in active work. Return direction to its caller when that is the assigned result. Continue to composition only if realization is assigned here and no coordinating caller owns the next step.
+## Do
 
-## At the point of need
+1. **Start from the subject, not a style.** Collect real content, audience, intent, and what is specific to the subject — its practices, materials, history, language and shapes. For an unfamiliar subject, inspect real examples before inventing an identity. Separate inspiration references (take the transferable principle, not the surface) from references that must be matched.
+2. **Turn cues into one governing relationship.** Decide how parts relate, not which motifs to collect. Let the relationship choose form, order, rhythm, material, type and motion only where it has something to say. Words like "clean", "modern" and "premium" decide nothing.
+3. **Test the direction on real cases:**
+   - **Substitution test:** replace the name and content with an unrelated subject. If the core expression fits unchanged and distinctiveness matters here, rework the governing idea (this is a diagnostic, not a ban on useful conventions).
+   - **Choice test:** use it to decide between two real options. If it cannot choose, it is a label.
+   - **Small slice:** make a small real piece and look at it. Choose by meaning, viewing context, feasibility and observation — novelty alone is not quality. Respect locked identity and legitimate conventions.
+4. **Resolve blocks locally:**
+   - Every candidate is a variant of the first idea, or alternatives feel shallow → [search](search.md): return genuinely different concepts with rationale.
+   - Binding references conflict, or the choice belongs to the user's taste → [intent](../../core/intent.md): return their decision.
 
-- Underdetermined direction, first-candidate fixation or shallow alternatives: [areas/creative/search.md](search.md). Explore genuinely different concepts and return rationale
-- Binding reference conflict or consequential human-owned taste choice: [core/intent.md](../../core/intent.md). Resolve within actual authority
-- Direction is coherent and whole composition is the assigned next result here, not owned by caller: [areas/creative/composition.md](composition.md). Externalize the whole; otherwise return direction
-- Material grounded expressive lesson is useful in future: [environment/knowledge.md](../../environment/knowledge.md). Preserve evidence/limits; not a universal style rule
-- Material direction is already authorized or a delegated decision is settled: `.combo/specs/ or existing canonical design/spec/GDD/Art Bible`. Write at canonical design owner before dependent work; human taste approval remains separate
-- Direction still provisional but important to next session or decision: `.combo/work/<work>/WORK.md`. Retain hypothesis, candidate references and next question in existing work
+## Example
+
+- **Wrong:** a research portfolio on a standard grid decorated with laboratory icons (swap the icons and it fits any topic).
+- **Right:** a research portfolio laid out as an evolving investigation, where each result sits beside the question, evidence and doubts that led to it.
+
+## Done when
+
+You return one governing idea, what follows from it, what remains free to vary, and any limits to the caller.
+- Authorized direction or a settled delegated decision → record it in `.combo/specs/` or existing canonical design/spec/GDD/Art Bible before dependent work (human taste approval of the finished piece still stays separate).
+- Provisional direction needed next session → record the hypothesis, candidate references and next question in `.combo/work/<work>/WORK.md`.
+- Grounded expressive lesson useful later → [knowledge](../../environment/knowledge.md), with its limits (not a universal style rule).
+- Only if whole composition is assigned here and no coordinating caller owns the next step → continue to [composition](composition.md).

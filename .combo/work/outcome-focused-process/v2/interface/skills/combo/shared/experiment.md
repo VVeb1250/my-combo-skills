@@ -1,14 +1,31 @@
-# Faithful bounded probe or candidate comparison
+# Experiment: try it to find out
 
-Name caller's decision, competing hypothesis and observation that would change it. Before producing candidates establish the consequential difference you intend to learn about, preserve an applicable baseline and specify a discriminating observation. For creative comparisons allow meaningful expression to vary while preserving subject and intent; for causal claims control the variables that matter. For open-ended concept search do not demand a numerical success metric or pretend an aesthetic judgment is controlled scientific proof. Use a single discriminating probe when enough. Compare materially different actual candidates only when meaningful uncertainty remains. Choose question-driven fidelity: real mechanism, representative whole artifact, actual interaction/play, simulation, or bounded prototype. Preserve baseline and comparable inputs/seeds/settings/conditions, independence of criteria, and isolation of mutable data/ports/side effects. Use authorized disposable outputs; do not promote scaffolding to production by default.
+**Use when:** reasoning alone cannot settle a question, two genuinely different options both look viable, or the user needs real examples before choosing.
+**Skip when:** no result would change the decision.
 
-Observe actual result, including meaningful negative or contrasting cases. Distinguish measured observation from inference, artifact quality from performance, and automated behavior from human taste/enjoyment. For spatial/generative output use relevant multiple seeds and integrated views, not a single favorable example. If comparing candidates keep strongest coherent base; do not blend incompatible designs. Caller owns interpretation/selection. Return actual artifacts or executable paths when required, not merely descriptions of proposed candidates. If the experiment yields an ambiguous result, name the specific remaining question rather than silently making the first candidate the winner. Return result, method, conditions, limits and actual artifact references. Preserve consequential evidence and clean up only owned disposable material after needed evidence is recoverable.
+## Do
 
-## At the point of need
+1. **Name the decision and what would change it.** Write the caller's decision, the competing hypotheses, and the observation that would swing it. One discriminating probe is often enough; build multiple candidates only when genuine uncertainty remains.
+2. **Isolate and keep conditions fair.** Preserve a baseline and comparable inputs, seeds, settings and conditions; isolate mutable data, ports, shared services and side effects. Risky or competing code needs isolation → [git](../environment/git.md).
+3. **Match fidelity to the question:** real mechanism for feasibility, real content for layout, controllable moment for feel, representative whole artifact for integrated behavior.
+   - Probe needs a bounded real mechanism and is authorized → [implementation](../areas/engineering/implementation.md) (return a prototype, not production work).
+   - Cannot create or observe a faithful probe → [capability](capability.md).
+4. **Match method to claim.** For cause and effect, change one variable and hold the rest constant. For creative comparisons, keep subject and intent fixed while letting expression vary — never pretend aesthetic judgment is a controlled numeric proof.
+5. **Observe honestly.** Include a negative or contrasting case. For spatial or generated outputs, test several fixed seeds and whole views, never one favorable example. Keep observation apart from inference, artifact quality apart from speed, and automated runs apart from human enjoyment.
 
-- Cannot create or observe faithful probe: [shared/capability.md](capability.md). Acquire actual operation
-- Risky candidate or competing implementations need isolation: [environment/git.md](../environment/git.md). Preserve owned baseline and side-effect isolation
-- Probe requires bounded real mechanism and authorized construction: [areas/engineering/implementation.md](../areas/engineering/implementation.md). Create actual prototype; return, not production progression
-- Comparable measured performance/cost is consequential: [techniques/benchmark.md](../techniques/benchmark.md). Run valid measurement
-- Comparator/criteria or metric validity uncertain: [techniques/evaluation-validity.md](../techniques/evaluation-validity.md). Repair evaluation design
-- Consequential experiment evidence needed later: `Actual artifacts / tests / evidence / Git`. Persist actual observation and references, conditions and limits
+## Candidate comparison
+
+Fix one shared contract and criteria first, independent of any candidate. Build genuinely different candidates from the same grounding in isolated outputs — two slight variants of the same idea teach nothing. Compare actual outputs against the same criteria. Keep the strongest coherent base and graft only compatible improvements; never blend incompatible designs. The caller owns selection. If the result stays ambiguous, name the remaining question instead of defaulting to the first candidate. An experiment never picks a user-owned choice.
+
+## Example
+
+- **Wrong:** build only your preferred onboarding layout, describe an alternative in prose, and call the choice validated.
+- **Right:** build two genuinely different layouts using real copy under the same brief in isolated previews, note what each sacrifices, and hand both to the user to choose.
+
+## Done when
+
+You return actual artifact references (never descriptions of unbuilt candidates), method, conditions, limits, and what is and is not settled. Do not promote experiment scaffolding to production; clean up only your own disposable material once the evidence is safe.
+
+- Comparable measured speed or cost matters → [benchmark](../techniques/benchmark.md).
+- Comparator, criteria or metric validity is uncertain → [evaluation validity](../techniques/evaluation-validity.md).
+- Evidence that later decisions will depend on → record observations, references, conditions and limits in `Actual artifacts / tests / evidence / Git`.

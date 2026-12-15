@@ -1,18 +1,35 @@
-# Problem-first shelf
+# Techniques: one focused method for one consequential problem
 
-Find only the technique that answers the current consequential problem. Do not load every technique; if exact path is known open it directly. Use project evidence and version-specific sources where needed. Return to caller; an index is not a new work process.
+**Use when:** a specific specialist problem needs a proven method and you do not already know the leaf path. If you know the leaf path, skip this index and go straight to it.
 
-## At the point of need
+## How to use this shelf
 
-- Stale state, concurrency, cancellation or lifetime: [techniques/state-lifetime.md](state-lifetime.md). State/lifetime check
-- Slow data access, row counts or query-plan issue: [techniques/query-diagnosis.md](query-diagnosis.md). Query diagnosis
-- Versioned callers or persistent state migration: [techniques/contract-migration.md](contract-migration.md). Contract migration
-- Geometry, contact, motion or spatial output may be wrong: [techniques/spatial-verification.md](spatial-verification.md). Spatial verification
-- Noisy evaluation, leakage, misleading metric or comparison: [techniques/evaluation-validity.md](evaluation-validity.md). Evaluation validity
-- Consequential invariant beyond examples: [techniques/formal-verification.md](formal-verification.md). Formal proof
-- Measured performance/cost: [techniques/benchmark.md](benchmark.md). Benchmark integrity
-- Real user path or state observation: [techniques/runtime-verification.md](runtime-verification.md). Runtime verification
-- Visual layout, hierarchy, typography or 2D composition: [techniques/visual-layout.md](visual-layout.md). Focused visual practice
-- Motion, sequence, timing or audiovisual continuity: [techniques/temporal-craft.md](temporal-craft.md). Focused temporal craft
-- Spatial form, massing, materials, lighting or 3D expression: [techniques/spatial-craft.md](spatial-craft.md). Focused spatial craft
-- Playable moment lacks intended weight, response or feedback: [techniques/game-feel.md](game-feel.md). Focused game-feel practice
+- Open only the leaf that answers the current consequential problem, then return to the page that sent you with the finding and its limits.
+- A technique answers a question or shapes a bounded practice; it does not grant authority to edit, deploy or widen scope.
+- Use project evidence and version-specific sources where needed.
+
+## Open next at the point of need
+
+### Something is broken, slow or spatially wrong
+
+- Stale state, concurrency, cancellation or lifetime → [state and lifetime](state-lifetime.md): isolate the broken invariant, owner and minimal fix.
+- Slow data access, row counts or query-plan issue → [query diagnosis](query-diagnosis.md): trace query count, plan, cardinality and measured bottleneck.
+- Geometry, contact, motion or spatial output may be wrong → [spatial verification](spatial-verification.md): pair structured measurements with views and contrast cases.
+
+### Something must not break
+
+- Versioned callers or persistent state migration → [contract migration](contract-migration.md): design mixed-version phases, backfill safety and recovery.
+- Consequential invariant beyond examples → [formal verification](formal-verification.md): return scoped proof, bounds, counterexamples and limits.
+
+### You need trustworthy measurement or live observation
+
+- Real user path or state observation → [runtime verification](runtime-verification.md): drive the real surface and return observations, limits or a validated control loop.
+- Measured performance or cost → [benchmark](benchmark.md): return fair comparison, variation, limiter and trade-offs.
+- Noisy evaluation, leakage, misleading metric or comparison → [evaluation validity](evaluation-validity.md): ground the evaluation design, judge validity and limits.
+
+### Quality of form, motion, space or play
+
+- Visual layout, hierarchy, typography or 2D composition → [visual layout](visual-layout.md): strengthen arrangement, hierarchy and type at real viewing scale.
+- Motion, sequence, timing or audiovisual continuity → [temporal craft](temporal-craft.md): tune beats, timing and continuity at real playback speed.
+- Spatial form, massing, materials, lighting or 3D expression → [spatial craft](spatial-craft.md): work from coarse massing and multiple viewpoints to coherent form.
+- Playable moment lacks intended weight, response or feedback → [game feel](game-feel.md): separate tuning, amplification and intention support on a real playable moment.

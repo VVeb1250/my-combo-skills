@@ -1,16 +1,33 @@
-# Mental model, scenario, action/feedback/recovery
+# Interaction: can they reach their goal and recover?
 
-Recover a meaningful user goal, context, starting state, abilities and relevant constraints. Walk the scenario end to end from the user's actual starting point. Before exposing the intended action or inspecting the solution's internal route, predict the next action from only what is visible to the user. At consequential steps check whether the user has a reason to form the right goal, can find the action, can associate it with the intended effect and can recognize progress afterward. A failure story should name the visible cue or missing cue, likely wrong interpretation and consequence, not merely count clicks. Do not use private implementation knowledge as evidence of discoverability. Identify whether difficulty is accidental, protective or deliberately meaningful. Model errors, recovery and state continuity when relevant.
+**Use when:** a screen, flow or interface must be clear, discoverable or recoverable — new workflows, confusing steps, error states or interrupted tasks.
+**Skip when:** the interaction flow is already clear and only visual polish or underlying code behavior needs work.
 
-Choose an intervention at the cause: information architecture, affordance, feedback, workflow, language, state or interaction model. If the user fails because two actions imply the same result, fix the discriminating cue or interaction model rather than adding explanatory text everywhere. If a task is interrupted, check whether the person can recover where they were. Include an error, alternative path or contrasting starting state when it could expose a consequential hidden dependency. Preserve expressive identity and legitimate constraints; state what users must be able to do rather than prescribe a familiar component prematurely. Use a faithful actual interaction or prototype to test the question; compare the affected path before and after and inspect whether the original confusion is resolved without moving it elsewhere. Inspect different states and relevant accessibility surfaces. Agent walkthrough is provisional evidence, not a human study. Return scenario decision and actual observations/limits.
+## Do
 
-## At the point of need
+1. **Set the scenario.** Recover a real user goal, context, starting state, abilities and constraints.
+2. **Run a cognitive walkthrough without inside knowledge.** Start from the user's real entry point. At each step, look only at what is visible and predict what they will do before checking the code or intended route — knowing where you put the button is not evidence that they can find it. Ask four questions:
+   - Do they have a reason to aim for this step now?
+   - Can they find the control?
+   - Can they tell it produces the effect they want?
+   - Can they see that it worked?
+3. **Tell each failure as a causal story.** Name the cue that is present or missing, what the user believes because of it, and what it costs — never just a click count. Decide whether the friction is accidental, protective or deliberate. Test an error, an alternate path, an interruption and returning later to verify recovery.
+4. **Fix the cause, not the symptoms.** Repair information architecture, affordance, wording, feedback, state or the underlying interaction model. If two actions imply the same outcome, change the discriminating cue or model instead of scattering helper text. Define what the user must be able to do before picking a UI component, and preserve expressive identity.
+   - Visual hierarchy or feedback hides the cue → [craft](../creative/craft.md), keeping the scenario intact.
+   - Mechanism or feasibility limits the flow → [design](../engineering/design.md): return constraints or options.
+   - The problem may be that nobody needs this flow, not the interface → [product](../product/PROCESS.md): check the value premise.
+   - Specialist interaction or accessibility practice is missing → [expertise](../../shared/expertise.md).
+5. **Re-walk on a real surface.** Verify the confusion is gone and has not simply moved to the next step; check empty/error states, small viewports, keyboard and screen reader paths where relevant.
+   - Uncertain between interaction models → [experiment](../../shared/experiment.md): walk through comparable prototypes.
+   - Need a repeatable check of actual paths, state persistence and recovery → [runtime verification](../../techniques/runtime-verification.md).
 
-- Uncertain interaction model requires a prototype or discriminating test: [shared/experiment.md](../../shared/experiment.md). Observe the actual scenario
-- Need repeatable actual path/state/recovery walkthrough: [techniques/runtime-verification.md](../../techniques/runtime-verification.md). Drive actual interface; inspect relevant user-visible channel
-- Bounded visual hierarchy or feedback deficit causes scenario failure: [areas/creative/craft.md](../creative/craft.md). Refine actual artifact while preserving scenario
-- Bounded mechanism or feasibility issue affects interaction: [areas/engineering/design.md](../engineering/design.md). Return design constraint or option
-- Value premise rather than interface may be wrong; bounded question: [areas/product/PROCESS.md](../product/PROCESS.md). Ground assumption; substantial change transfers through work
-- Specific interaction/accessibility domain expertise missing: [shared/expertise.md](../../shared/expertise.md). Acquire applicable guidance
-- Claim requires additional accessibility, behavior or human evidence: [core/evidence.md](../../core/evidence.md). Obtain appropriate proof or state limits
-- Interaction hypothesis, material walkthrough result or unresolved human validation affects later work: `.combo/work/<work>/WORK.md`. Preserve actual scenario/evidence and provisional status in existing work
+## Example
+
+- **Wrong:** "Saving takes too many clicks."
+- **Right:** "The editor shows `Save` and `Export` side by side; both cues imply 'keep my work', so users press `Export` and lose edits. Autosaving and renaming `Export` to `Download image` removes the ambiguity."
+
+## Done when
+
+You return the scenario decision, what changed, what you observed, and what remains unverified. An agent walkthrough is provisional evidence, never a human study.
+- Accessibility, runtime behavior or human claims need more proof → [evidence](../../core/evidence.md).
+- An interaction hypothesis, walkthrough finding or pending human validation affects later work → record the scenario, observations and provisional status in `.combo/work/<work>/WORK.md`.

@@ -1,9 +1,18 @@
-# Survey ownership/locality/seams across modules
+# Architecture: see who owns what across seams
 
-Survey actual architecture for a specific change or maintenance question. Inspect ownership, dependencies, real call/data/state flows, boundaries, configuration, lifecycle and recurring change hotspots. Distinguish observed friction from preference. Trace affected consumers, contracts and evidence, including indirect/persisted dependencies when material. Identify a bounded structural intervention only when it improves requested outcome, reduces credible risk or recurring cost. Prefer existing seams and staged migration where required; do not prescribe a fashionable architecture by default. Return findings or a design question; review-only stops at findings.
+**Use when:** a structural survey was requested, or a specific change or bug keeps forcing edits across several modules.
+**Skip when:** a change stays cleanly inside one owner — never run a general tour of the whole codebase.
 
-## At the point of need
+## Do
 
-- Evidence supports a scoped intervention and further design assigned here within authority: [areas/engineering/design.md](design.md). Design responsible mechanism; otherwise return findings
-- Independent deployed callers or persistent data create migration risk: [techniques/contract-migration.md](../../techniques/contract-migration.md). Ground transition constraints
-- Structural safety claim needs discriminating proof: [core/evidence.md](../../core/evidence.md). Verify actual dependency risk
+1. **Scope to real friction.** Start from a concrete change, defect or hotspot. Check recent Git history to see which files change together instead of scanning everything.
+2. **Trace actual paths.** Follow real calls, data flows, state ownership, configuration and lifetimes — including indirect consumers such as saved files, scheduled jobs, scripts and external callers.
+3. **Separate observed friction from preference.** Ask of each part: what does it hide, who depends on it, and what gets harder if it were gone? Distinguish evidence (*"the same three files change for every feature; one bug fix touched two owners"*) from stylistic dislike.
+   - Independent deployed callers or persisted data create migration risk → [contract migration](../../techniques/contract-migration.md): return the safe sequence.
+   - A structural safety claim needs discriminating proof → [evidence](../../core/evidence.md): return what you checked and its limits.
+4. **Recommend only what pays.** Propose a bounded intervention only when it improves the requested outcome or cuts recurring cost or risk. Show before and after, affected callers, benefit, risk and confidence. Prefer existing seams and staged moves over fashionable rewrites.
+
+## Done when
+
+You return the ownership map, observed friction with real examples, and one bounded recommendation (or the finding that no change is warranted). A review-only survey stops here; changing code requires separate authorization.
+- Only if evidence justifies a scoped intervention and further design is assigned here within authority → continue to [design](design.md).

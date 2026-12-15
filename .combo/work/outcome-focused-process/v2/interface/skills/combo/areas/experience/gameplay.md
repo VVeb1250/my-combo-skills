@@ -1,17 +1,36 @@
-# Player fantasy, dynamics, choices, game feel
+# Gameplay: test whether the rules create real play
 
-Start with intended player fantasy, experience and actual play, not feature count. Work at the scale of the question: session, core loop, encounter or moment. Identify meaningful decisions, rules, dynamics, incentives, feedback, counterplay, learning and emergent interactions. Translate intended experience into a playable hypothesis: what situation the player encounters, what they can perceive and decide, what rules change as a result, and why the resulting dynamics could support the intended experience. Trace one real cycle from intention through action to state and feedback. Ask whether a trivial or dominant strategy erases the intended choice, whether another strategy has a meaningful cost, and whether failure teaches something actionable. Use only the questions relevant to the game. Technical correctness alone is not fun. For game feel consider input response and tuning, feedback/juicing, and streamlining player intention; choose based on desired weight, clarity and challenge, not generic polish.
+**Use when:** the question is about player choices, balance, challenge, economy, encounter dynamics or how play feels.
+**Skip when:** the game rules and feel are settled and only an engineering bug or art asset remains.
 
-Use the smallest playable probe with enough fidelity to answer the question. Establish a specific contrasting play situation before tuning: e.g. committing to an attack versus deliberately holding position, or responding to a fast versus slow enemy. Tune an identifiable cause and observe the resulting timing, decisions and feedback, not only whether the game runs. Preserve a baseline and compare real play rather than stacking arbitrary changes. If a simulated trace can answer a balance question, use it; if the question is embodied feel, a real controllable moment is essential. Some experience questions need motion/audio/visual feedback, others need simulation or paper rules. Observe actual behavior across relevant contrasting cases and sessions; inspect unintended dynamics such as runaway feedback or shallow choices. If inputs and feedback work but the intended behavior still does not arise, reconsider the rule, incentive or encounter arrangement rather than adding effects. Adapt the hypothesis or tune within delegated ranges; do not change binding experience pillars without authority. Preserve best candidate and evidence. Automated play may reveal behavior or reachability, not enjoyment. Return playable finding, settled decision or hypothesis with limits; human playtest remains pending when absent.
+Technical correctness does not make a game worth playing. Keep game-feel tuning, feedback clarity and intention support distinct from whether the underlying rules actually create a choice.
 
-## At the point of need
+## Do
 
-- Dynamics, economy, balance or feel hypothesis needs empirical playable probe: [shared/experiment.md](../../shared/experiment.md). Observe real play or simulation; interpret here
-- Bounded mechanism feasibility blocks probe: [areas/engineering/design.md](../engineering/design.md). Return mechanism or constraints
-- Minimal actual playable implementation needed and authorized: [areas/engineering/implementation.md](../engineering/implementation.md). Create faithful probe, not production by default
-- Visual/audio/motion craft required for faithful feel or readability: [areas/creative/craft.md](../creative/craft.md). Refine feedback, then return to gameplay question
-- Specialist game/domain practice missing: [shared/expertise.md](../../shared/expertise.md). Find applicable knowledge, not a generic mechanic list
-- Changing binding pillars or consequential human-owned tradeoff: [core/intent.md](../../core/intent.md). Resolve scope and authority
-- Actual play or behavior claim needs scoped evidence: [core/evidence.md](../../core/evidence.md). Distinguish simulation, playthrough and human enjoyment
-- Playable hypothesis, tuning observation or meaningful candidate affects future play/design decisions: `.combo/work/<work>/WORK.md`. Preserve actual prototype, accepted pillars pointer, conditions and unresolved judgment
-- The playable question specifically concerns responsiveness, physicality, feedback or intention support: [techniques/game-feel.md](../../techniques/game-feel.md). Isolate and tune actual feel-related cause; return to gameplay
+1. **Anchor in the player fantasy and scale.** Name who the player gets to be, what moment they came for, and the scale of the question: session, core loop, encounter or moment-to-moment control.
+2. **State a falsifiable playable hypothesis.** Write what situation the player meets, what they perceive and decide, which rules change, and why that dynamic should produce the intended moment (*"when ammo is low, the player must choose between holding the bridge and saving the squad"*). Trace one cycle from intention through action to state and feedback.
+3. **Check where play goes flat:**
+   - One dominant option always wins, erasing the choice.
+   - The alternative carries no real cost, making the choice hollow.
+   - Failure teaches nothing actionable for the next attempt.
+   - Early advantage snowballs until later decisions stop mattering.
+4. **Probe the smallest faithful version with two contrasting cases.** Pick two opposing playstyles or situations before tuning (such as rushing vs turtling, or fast vs slow enemies). Balance can start in numbers or simulation; embodied feel requires real controls with the motion and sound that carry it.
+   - Rule, economy, balance or feel hypothesis needs a real trial → [experiment](../../shared/experiment.md): return what play or simulation showed.
+   - Mechanism feasibility blocks the probe → [design](../engineering/design.md): return what is possible.
+   - A minimal playable slice is needed and authorized → [implementation](../engineering/implementation.md): build a probe, not production.
+   - Responsiveness, weight, feedback timing or intention support is the issue → [game feel](../../techniques/game-feel.md): tune the specific cause.
+   - Visuals, audio or motion hide readability or feel → [craft](../creative/craft.md), then return.
+   - Specialist game design practice is missing → [expertise](../../shared/expertise.md) (not a generic list of mechanics).
+5. **Tune one cause against a saved baseline.** Watch actual decisions, timing and feedback — not just whether the build runs. If controls respond and feedback is clear yet the intended choice still does not emerge, change the rule, reward or encounter; effects cannot rescue a missing decision.
+   - Changing a binding game pillar or user-owned trade-off → [intent](../../core/intent.md): return the user's decision.
+
+## Example
+
+- **Wrong:** Turtling always wins in an RTS, so you add heavier projectile impacts and screen shake to make attacking feel punchier.
+- **Right:** Run a fixed-seed attacker vs turtler probe across several sessions and test resource incentives for map expansion so attacking carries real upside.
+
+## Done when
+
+You return the playable finding, what it means for the rules, and what still requires a human player. Automated runs show reachability and dynamics, never enjoyment — never claim fun without human playtesting.
+- Play or behavior claims need scoped proof → [evidence](../../core/evidence.md), keeping simulation, agent playthrough and human playtesting strictly separate.
+- A playable hypothesis, tuning observation or candidate affects future decisions → record the build, pillars pointer, conditions and pending human judgment in `.combo/work/<work>/WORK.md`.

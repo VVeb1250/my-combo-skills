@@ -1,6 +1,6 @@
-# Combo v2.10 | current design review
+# Combo v2.12 | hybrid design and runtime candidate
 
-Design candidate only; no runtime approval.
+Synced with `focus/` (PR #27 observable-trigger voice + PR #28 Choice Map, decision-local routing and specialist depth).
 
 | Reader question | Start here |
 |---|---|
