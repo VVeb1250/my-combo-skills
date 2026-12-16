@@ -4,7 +4,7 @@
 
 ## Do
 
-1. **State expected vs observed.** Name what should have happened and what happened instead. If a trace, profile, dump or log already exists, inspect it before paying to reproduce ([capture forensics](#capture-forensics)).
+1. **State expected vs observed.** Name what should have happened and what happened instead. Take "should" from the written rule, not from the code; when the result runs but looks or behaves wrong and no rule says how it should → [specification](specification.md#when-the-user-says-something-is-wrong): return one sentence to check against. If a trace, profile, dump or log already exists, inspect it before paying to reproduce ([capture forensics](#capture-forensics)).
 2. **See it happen on the real surface.** Reproduce or inspect with the tightest faithful loop: an existing test, a direct call, a real user journey, a seeded replay or targeted instrumentation. For intermittent failures, measure the rate and pin order, timing, inputs and state. Mark what is confirmed, inferred and unknown. If you cannot reproduce it, say so — never invent a cause.
 3. **Trace backward to the owner.** Follow `input → state → decisions → output` to the first broken invariant and the component that owns it.
 4. **Suspect more than one cause.** Write down at least two explanations that would produce this symptom, and run the observation that rules one out. When competing causes both fit → [experiment](experiment.md).

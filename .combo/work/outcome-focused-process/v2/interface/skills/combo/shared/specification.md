@@ -1,7 +1,7 @@
 # Specification: write down a reviewable contract
 
-**Use when:** the user asks for a spec, people must agree on a design in writing before building, a spec is under review, or an accepted spec has to change.
-**Skip when:** you are still exploring or doing ordinary local design that needs no formal contract. A finished spec is not permission to build — if only a spec was asked for, stop there.
+**Use when:** the user asks for a spec, people must agree on a design in writing before building, a spec is under review, an accepted spec has to change, or the user says something in existing work is wrong.
+**Skip when:** you are still exploring or doing ordinary local design that needs no formal contract (a one-sentence rule is not a formal contract). A finished spec is not permission to build — if only a spec was asked for, stop there.
 
 ## Do
 
@@ -27,6 +27,25 @@
 
 - **Wrong:** *"Generate suitable terrain for settlements and connect every base to the road network."* (Passes with a graph that merely touches each base on an unbuildable cliff.)
 - **Right:** *"Each settlement site needs flat connected ground for 12 buildings and water within two minutes' walk; roads must be traversable under the vehicle's slope and width limits, verified by pathing the largest unit between every base pair. Elsewhere the terrain shape is free."*
+
+## When the user says something is wrong
+
+A complaint is a sample of a broken rule, not only a spot to touch up. Repairing the spot can pass every check you have and break the same rule somewhere else. A spec may start as one sentence, so find the rule in `.combo/specs/` (or the existing canonical design/spec/GDD/Art Bible) before the first edit:
+
+- **A rule covers it** → the work broke the rule. Repair the cause, then check that rule everywhere it applies, not only where the user pointed.
+- **No rule covers it** → write one sentence that explains this complaint and any earlier one like it, and show it to the user. If a different sentence would mean redoing the fix, end the turn and wait. Otherwise fix it, keep the rule `open`, and put the sentence first in your report. It becomes `required` only when the user agrees.
+- **It contradicts a rule** → ask which one stands.
+- **It gives the exact value or wording, or it is a crash, an error message or a control that does nothing** → repair it directly. No rule needed, unless the same thing has come back.
+
+Write the rule so the user can check it without reading code, in their language:
+
+> **A slot shown as free can really be booked.**
+> Wrong when you see: a free slot that gives an error, or two customers holding the same time.
+> Check: two people book the last slot at the same moment; exactly one gets it.
+
+Before you show it, try to satisfy the sentence in a way the user would still reject. *"Hide a slot after it is booked"* passes a page refresh and still double-books, so it is too shallow. Do the same to the check: one that cannot fail, or that measures something easier than the sentence says, proves nothing. A second complaint of the same kind means the rule was too shallow: replace it with a deeper one instead of adding another beside it.
+
+If the request is diagnosis-only or review-only, return the rule in your reply and edit nothing.
 
 ## Changing an accepted contract
 

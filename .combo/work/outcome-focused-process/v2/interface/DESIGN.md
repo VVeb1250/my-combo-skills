@@ -1,6 +1,6 @@
-# Current Combo design candidate | v2.10
+# Current Combo design | v2.13 candidate
 
-Design-only, not accepted runtime or installed behavior. Read [WORK.md](WORK.md) for active question, authority and blockers. The current [agent-facing drafts](skills/combo/SKILL.md) and [authored graph](graph.json) describe proposed behavior; they are not the active runtime. Historical proposals are rationale, not competing current specifications.
+Read [WORK.md](WORK.md) for active question, authority, blockers and what is installed. The [agent-facing pages](skills/combo/SKILL.md) are kept byte-identical to `focus/`; the [authored graph](graph.json) describes their routes. Historical proposals are rationale, not competing current specifications.
 
 ## Purpose and governing relationship
 
@@ -16,6 +16,18 @@ A governing quality question can couple several areas (e.g. game feel links phys
 - Local methods and specialist techniques support the current question and return evidence/limits to the actual caller. Forward progression stays within caller scope; same-question reciprocal calls must not recurse. Expertise includes opportunity beyond basic working solutions, capability means actual creation/observation leverage, and evidence includes integrated outcome as well as independent mechanism checks.
 
 See [Adaptive Focus](ADAPTIVE-FOCUS.md) and [Decision Frontier](DECISION-FRONTIER.md) for design rationale and desk examples, not a second runtime contract.
+
+## Rules from complaints and visible state
+
+**Problem.** The user could not tell which parts of a piece were still a draft and which were safe to build on, and neither could the agent. Past map work shows why a better stage label alone would not help. The user said water looked wrong; the agent raised river banks to hold it, its checks passed, and it reported the fix as done. The next generator again had rules that raised ground to hold water, and the user again found bulging ground. It ended only when the rule itself was written down (ground is never raised to hold water) and given a check. A later report still called every map passing while one water balance was off by 6% against a written limit of 2%, because an easier measure had replaced it.
+
+**Decision.** A complaint starts a search for the rule, not for the spot. [Specification](skills/combo/shared/specification.md#when-the-user-says-something-is-wrong) owns how a rule is found, written and confirmed. [Work](skills/combo/core/work.md) owns the per-part state, which is read from rules and reuses `active`, `verified` and `accepted`. [Evidence](skills/combo/core/evidence.md) reports by rule and treats an easier substitute measure as a failed rule. The trigger sits in POLICY and SKILL because it is something the user visibly does, unlike "this is still a prototype", which the agent would have to judge.
+
+**Alternatives set aside.**
+- *Five stages from talk to final:* mixed what the user is asking for now (talk, try something) with how solid a part is, and let the agent declare its own stage.
+- *Playing back the finished picture before each edit:* depends on the agent noticing that readings differ, and leaves nothing behind that the user can check later.
+
+**Known weak points.** A first rule can be too shallow; attacking the sentence and its check, then deepening on a second complaint, is the countermeasure. Rules judged by eye wait for the user. Nothing here has been run with an agent yet.
 
 ## Prompt and AX design
 

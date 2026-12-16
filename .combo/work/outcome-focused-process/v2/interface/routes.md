@@ -1,4 +1,4 @@
-# Authored interface routes v2.12
+# Authored interface routes v2.13
 
 Review inventory, not runtime router. Local calls return to actual caller. Read only decision-relevant links. See [INDEX](INDEX.md).
 
@@ -38,6 +38,7 @@ Native bootstrap, direct action, resume and conditional decision context
 - DIRECT → SP (shared/specification.md): Reviewable specification or contract requested. Draft or amend within scope; no implied build.
 - DIRECT → IN (shared/intake.md): A raw external issue, report or PR. Verify claim and readiness; no implementation.
 - DIRECT → ON (environment/onboarding.md): Onboard an existing project (combo-init). Cold-tested project navigation and open questions; no product edits.
+- DIRECT → SP (shared/specification.md): User says something in existing work is wrong, looks off or is not it yet; not an exact value, crash, error message or dead control. Return the rule it breaks before the first edit.
 
 ## W | core/work.md
 
@@ -254,6 +255,7 @@ Implement and check real behavioral slices
 - HOP → KN (environment/knowledge.md): Established mechanism, failure mode or ownership changed materially. Reconcile canonical project knowledge.
 - TRANSFER → W (core/work.md): Earlier binding premise/dependency invalidated. Reopen affected work and evidence only.
 - WRITE → RA (Actual artifacts / tests / evidence / Git): Consequential independent observation or behavior verification needed for later work. Preserve real scoped evidence, revision and applicable conditions.
+- READ → RS (.combo/specs/ or existing canonical design/spec/GDD/Art Bible): Slice must keep existing rules. Rules from the canonical design govern the slice.
 
 ## EG | areas/engineering/gardening.md
 
@@ -311,6 +313,7 @@ Causal finding without repair ownership
 - HOP → E (core/evidence.md): Failure may be in verifier or claim. Compare independent expectation and real surface.
 - HOP → TS (techniques/state-lifetime.md): Symptom involves conflicting state, races, cancellation, resource lifetime or invalid transitions. Trace actual writer/owner and adversarial ordering.
 - HOP → TQ (techniques/query-diagnosis.md): Slow operation may arise from database round trips, query execution or data distribution. Trace actual callers and compare faithful plans/measurements.
+- HOP → SP (shared/specification.md): Result runs but looks or behaves wrong and no written rule says how it should. Return one sentence to check against.
 
 ## SP | shared/specification.md
 
