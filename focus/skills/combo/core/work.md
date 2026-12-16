@@ -32,6 +32,11 @@ Pick by dependency, user priority, cost of being wrong, quality/information gain
 - Slice by observable outcome, not activity — prefer thin vertical slices. When a wide interface or schema change cannot stay green slice by slice: **expand → migrate consumers in batches → contract** (if coexistence is impossible, make integration verification an explicit blocker).
 - Keep distant results coarse and the next one exact: observable outcome, binding constraints (including cross-domain), baseline/owners, and how it will be checked.
 - Track state clearly: `pending`, `ready`, `active`, `verified` (local evidence), `accepted` (scope met), `blocked`, `superseded`. A verified slice may still need integration or human judgment.
+- Show state per part, because one piece of work is rarely all draft or all final. When the user will look at the result or other work will build on it, keep one table in `WORK.md` (part, state, because) and show only the rows that changed. Read each state from evidence; never declare it:
+  - `active` (say "draft"): a rule is missing, still `open`, or failing. A rule only eyes can judge has not passed until the user looks, so write "waiting for you".
+  - `verified` (say "safe to build on"): every `required` rule for that part passed its check on the current version.
+  - `accepted` (say "final"): the user looked at that part and said so. Only the user moves a part here.
+  - A complaint, or a change to a verified part, returns it to `active` until its checks pass again.
 
 ## Area maps (when the area's practice helps)
 

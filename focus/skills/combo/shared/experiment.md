@@ -24,7 +24,7 @@ Fix one shared contract and criteria first, independent of any candidate. Build 
 
 ## Done when
 
-You return actual artifact references (never descriptions of unbuilt candidates), method, conditions, limits, and what is and is not settled. Do not promote experiment scaffolding to production; clean up only your own disposable material once the evidence is safe.
+You return actual artifact references (never descriptions of unbuilt candidates), method, conditions, limits, and what is and is not settled. When the user picks a probe, or other work is about to build on it, it stops being disposable: tell the caller which parts are faked or unchecked, so the ones that work needs get a rule and are made real first. Do not promote experiment scaffolding to production; clean up only your own disposable material once the evidence is safe.
 
 - Comparable measured speed or cost matters → [benchmark](../techniques/benchmark.md).
 - Comparator, criteria or metric validity is uncertain → [evaluation validity](../techniques/evaluation-validity.md).

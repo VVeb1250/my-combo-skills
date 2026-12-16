@@ -36,6 +36,7 @@ Two failures matter most: polished work built on a choice the user never got to 
 
 ## 3. Before committing
 
+- User says something in existing work is wrong, looks off or is not it yet (ยังไม่ใช่, ตรงนี้ผิด, แก้ตรงนี้) → [specification](shared/specification.md#when-the-user-says-something-is-wrong): return the rule it breaks before the first edit. Skip when they gave the exact value or wording, or it is a crash, an error message or a control that does nothing.
 - User has not decided something only they can decide (who it is for, sharing, storage, scope, look and feel) or two sources disagree → [intent](core/intent.md). Ask and end the turn.
 - You can name only one approach, or what makes this good is still unwritten → [focus](core/focus.md)
 - Several results depend on each other, work spans sessions, or an earlier premise broke → [work](core/work.md)

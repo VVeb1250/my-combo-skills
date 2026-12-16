@@ -1,5 +1,5 @@
 {
-  "status": "v2.12 hybrid candidate (PR #27 observable-trigger voice + PR #28 Choice Map, decision-local routing and specialist depth); synced with focus/.",
+  "status": "v2.13 candidate: v2.12 plus rules that grow from complaints and per-part state; synced with focus/.",
   "base": "interface/skills/combo/ (POLICY.md at interface root)",
   "nodes": [
     {
@@ -1620,6 +1620,13 @@
       "result": "Preserve real scoped evidence, revision and applicable conditions"
     },
     {
+      "from": "EI",
+      "to": "RS",
+      "type": "read",
+      "when": "Slice must keep existing rules",
+      "result": "Rules from the canonical design govern the slice"
+    },
+    {
       "from": "EG",
       "to": "EA",
       "when": "Cross-module ownership/dependency friction not yet understood",
@@ -1807,6 +1814,13 @@
       "when": "Slow operation may arise from database round trips, query execution or data distribution",
       "result": "Trace actual callers and compare faithful plans/measurements",
       "type": "hop"
+    },
+    {
+      "from": "DX",
+      "to": "SP",
+      "type": "hop",
+      "when": "Result runs but looks or behaves wrong and no written rule says how it should",
+      "result": "Return one sentence to check against"
     },
     {
       "from": "SP",
@@ -2444,6 +2458,13 @@
       "when": "Onboard an existing project (combo-init)",
       "result": "Cold-tested project navigation and open questions; no product edits",
       "type": "direct"
+    },
+    {
+      "from": "SK",
+      "to": "SP",
+      "type": "direct",
+      "when": "User says something in existing work is wrong, looks off or is not it yet; not an exact value, crash, error message or dead control",
+      "result": "Return the rule it breaks before the first edit"
     },
     {
       "from": "PR",

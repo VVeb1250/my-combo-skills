@@ -21,6 +21,7 @@ Paths below are inside [Combo](skills/combo/SKILL.md). Open a page when its mome
 - Linked user choices, or "grill me" → `shared/grilling.md`
 - Interdependent results, multi-session work, or broken premise → `core/work.md`
 - About to say "done", "works", "fixed" or "verified" → `core/evidence.md`
+- User says something in existing work is wrong, off or not it yet → `shared/specification.md`, "When the user says something is wrong"
 - Unexplained failure or slowdown → `shared/diagnosis.md`
 - Visual look, identity or reading quality matters → `areas/creative/PROCESS.md`
 - User flow or gameplay feel is open → `areas/experience/PROCESS.md`

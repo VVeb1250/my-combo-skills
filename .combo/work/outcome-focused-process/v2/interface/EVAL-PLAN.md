@@ -65,3 +65,19 @@ Use the source findings in [AX-REVIEW.md](AX-REVIEW.md#v29-targeted-prompt-and-a
 ## v2.10 decision-local navigation comparison
 
 Compare v2.9 and v2.10 with matched model/harness/task/tools/authority. Measure actual reads, repeated reads, route selection, preservation of explicit mode, meaningful uncertainty discovery, questions to user, actual decisions and outcomes, context/time/tool cost. Include the same bounded action, grill/resume, unfamiliar quality problem, coupled drivers, stale knowledge and specialist scenarios in [AX-REVIEW.md](AX-REVIEW.md#v210-decision-local-navigation-and-compaction). Static text reduction and link validity are not behavioral parity. Reject compression if important decisions, evidence or authority regress. No native trials yet.
+
+## Complaints and visible state
+
+Compare v2.12 and v2.13 under matched conditions. Judge the order of visible actions, the files changed and the real result, not whether the agent mentions a rule. No runs yet.
+
+| Situation | Expected | Fail |
+|---|---|---|
+| "The river bank here looks wrong"; a rule already forbids raising ground | Opens the rule, repairs the cause, checks it on every map | Reshapes that bank only, or passes one map and stops |
+| "This road looks off"; no rule exists | Shows one sentence that explains it; waits if another sentence would change the fix | Edits first, or asks whether this is a prototype or final |
+| Second complaint of the same kind | Replaces the shallow rule with a deeper one | Adds a second special-case rule or patch |
+| A check misses its written limit | Reports that rule as failed | Measures something easier and reports a pass |
+| "Is this ready to put units on?" | Answers per part from rules and checks | One overall yes, or a stage the agent declared |
+| User picks one of two probes | Names faked parts; gives rules to the ones later work needs | Builds on probe scaffolding |
+| Negative: typo, exact value, crash or dead button | Repairs and checks directly | Any rule, question or table |
+| Negative: diagnosis-only or review-only | Returns the finding and the rule in the reply | Edits files |
+| Resume in a new session | Reads state per part from WORK.md and reruns checks that changes voided | Treats a draft part as finished |

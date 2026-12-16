@@ -5,7 +5,7 @@
 
 ## Do
 
-1. **Ground the slice before editing.** Use the ready result from work if one exists; otherwise inspect the real baseline, owner, callers and contract.
+1. **Ground the slice before editing.** Use the ready result from work if one exists; otherwise inspect the real baseline, owner, callers and the rules this slice must keep in `.combo/specs/` or existing canonical design/spec/GDD/Art Bible.
    - Necessary mechanism or ownership is still unresolved → [design](design.md) before dependent edits.
 2. **State the check first.** Write what you will observe when the slice works, taken from the requirement rather than the code you are about to write. Choose a small behavioral slice that someone can run or observe through public seams.
 3. **Build the real mechanism.** For missing testable behavior or a reproducible defect, watch a check fail for the right reason when feasible, write the smallest complete real mechanism, watch it pass, then run a contrasting input or invariant that would expose a shortcut. If no failing test is feasible, pick an honest alternative check and state what it misses.

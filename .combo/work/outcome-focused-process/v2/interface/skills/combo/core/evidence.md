@@ -15,7 +15,7 @@
 
 ## When a check fails
 
-Treat failure as evidence. Work out which is wrong: the result, the decision behind it, or the verifier. Never weaken a valid check or edit a test to match broken behavior. Report a reachable failing case, the owner, the consequence and how strong the evidence is. Unexplained contradiction needing a cause → [diagnosis](../shared/diagnosis.md); only the authorized owner repairs.
+Treat failure as evidence. Work out which is wrong: the result, the decision behind it, or the verifier. Never weaken a valid check or edit a test to match broken behavior. Swapping in an easier measure than the rule states is weakening too: the rule stays failed until it passes as written or the user changes it. Report a reachable failing case, the owner, the consequence and how strong the evidence is. Unexplained contradiction needing a cause → [diagnosis](../shared/diagnosis.md); only the authorized owner repairs.
 
 ## Cross-boundary risk
 
@@ -27,7 +27,7 @@ Use only when a reference appearance must be preserved. Capture the baseline fir
 
 ## Done when
 
-Every claim is sorted into `accepted`, `verified (pending integration or human judgment)`, `partial`, `blocked` or `unverified` — with exact checks run and what was not checked. If evidence cannot be obtained, report the exact limit, never a pass. Read-only review never authorizes repair. Re-check only claims affected by later changes.
+Every claim is sorted into `accepted`, `verified (pending integration or human judgment)`, `partial`, `blocked` or `unverified` — with exact checks run and what was not checked. If evidence cannot be obtained, report the exact limit, never a pass. When the work has written rules, report by rule: passed and how, failed, or waiting for the user's eyes. Read-only review never authorizes repair. Re-check only claims affected by later changes.
 
 - **Wrong:** "All features implemented and tested."
 - **Right:** "Booking and cancelling work; I ran both in the browser, including two users picking the same slot. Not checked on a phone, and reminder email is untested because it needs your account."
