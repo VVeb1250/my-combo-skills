@@ -9,7 +9,7 @@
 2. **Bootstrap or update routes.** Update `.combo/INDEX.md` + active-work shelf or existing tracker only on authorized bootstrap, stable route changes, or work lifecycle changes — never on routine edits:
    - **First index (writable user project only):** write one minimal `.combo/INDEX.md` (purpose, fixed constraints, owner routes, active-work pointer). Create `.combo/work/` and a shelf (e.g. `.combo/work/INDEX.md`) only when state must survive turns; never pre-create empty folders.
    - **Separate lifetimes:** keep mutable work on the active-work shelf, not inside `.combo/INDEX.md`.
-   - **Generated indexes (`project_kb.py` or native tool):** never hand-edit; edit sources and regenerate after canonical edits (not work-only edits). Preserve generator, schema, metadata, IDs, and links; check consumers before migrating. Index freshness is not truth.
+   - **Hand-written by default:** edit `.combo/INDEX.md` directly. If the project already generates an index with its own tool, edit the sources and rerun that tool instead; keep its metadata, IDs, and links. A fresh index is not proof that its content is true.
    - **Retiring or moving records:** follow [knowledge](knowledge.md) so IDs and history stay reachable and active links point to replacements.
    - **Choose-ready signposts:** state each area's purpose and cross-domain boundaries, not a bare link list. Check cold: can a newcomer reach the next open question and one settled decision from `.combo/INDEX.md`?
 
@@ -27,8 +27,8 @@
 
 A minimal index is not onboarding. For "combo-init" / "onboard an existing project", open [onboarding](onboarding.md) (fact gaps → [inquiry](../areas/inquiry/PROCESS.md) or [experiment](../shared/experiment.md); user-owned gaps → [intent](../core/intent.md) or [grilling](../shared/grilling.md); tangled spaces → [wayfinding](../shared/wayfinding.md)).
 
-- **Wrong:** copy `docs/spec.md` into `.combo/specs/`, pre-create empty folders, and hand-edit a `project_kb.py` index.
-- **Right:** link `docs/spec.md` from `.combo/INDEX.md` with its boundary noted, and regenerate via the tool.
+- **Wrong:** copy `docs/spec.md` into `.combo/specs/`, pre-create empty folders, and list bare file links in `.combo/INDEX.md`.
+- **Right:** link `docs/spec.md` from `.combo/INDEX.md` with its boundary noted, and create a folder only when it has something to hold.
 
 ## Done when
 
