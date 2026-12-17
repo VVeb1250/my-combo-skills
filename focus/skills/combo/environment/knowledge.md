@@ -21,7 +21,7 @@ Write when a decision settles, a mechanism changes, or you uncover a non-obvious
 
 - **Write for a reader who has only this page.** Put the current answer and where it applies first: purpose, roles or states, relationships, constraints, consequences, limits, and the plausible wrong idea it rules out. Put reasons and evidence pointers next to the claims they support. Prose, a scenario, a diagram, or a trace all work; no fixed schema.
 - **Label certainty honestly.** Keep intended/agreed, observed, inferred, guessed/candidate, and tested claims distinct. Task-local guesses stay in `.combo/work/<work>/WORK.md`.
-- **Link at the decision point.** Explain why to follow the link (*"before editing indexed records, check the generator contract to know when to rebuild"*, not *"Related: compiler"*). No bare link dumps or universal backlinks.
+- **Link at the decision point.** Explain why to follow the link (*"before changing spawn order, read terrain loading to see what must finish first"*, not *"Related: terrain"*). No bare link dumps or universal backlinks.
 - Durable owner or route is missing from navigation → [project](project.md).
 
 ### 3. Never launder a claim
@@ -51,7 +51,7 @@ Act on concrete reader friction — never age, length, or low traffic (rare crit
 | Re-route | Readers miss an owner or hit irrelevant pages | Fix the nearest signpost |
 | Supersede, reject, archive | Replaced, disproven, or historical only | History, evidence, stable IDs, pointer to replacement |
 
-Use only inactive states the record kind supports; a replacement pointer does not prove equivalence; never archive binding intent because code diverged. Fix small issues that affect current work and note larger ones in existing work. Regenerate generated/indexed views through their own tool after canonical edits (not work-only edits). Read-only mode reports without writing; a hard stop forbids all writes.
+Use only inactive states the record kind supports; a replacement pointer does not prove equivalence; never archive binding intent because code diverged. Fix small issues that affect current work and note larger ones in existing work. If the project generates an index, rerun its own tool after editing the sources. Read-only mode reports without writing; a hard stop forbids all writes.
 
 ## Example
 
